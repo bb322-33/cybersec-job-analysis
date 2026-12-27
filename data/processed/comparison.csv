@@ -1,0 +1,2 @@
+﻿predictor,precision,recall,f1,tp,fp,fn
+regex,0.9111,0.7931,0.848,5439,531,1419

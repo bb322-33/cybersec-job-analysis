@@ -1,0 +1,218 @@
+# ============================================================
+# 网络工程 / 网络安全 JD 技能分类词典（正则 baseline 与 LLM 归一化共用）
+# patterns 缺省时使用 name 的字面量（大小写不敏感）；
+# 以 re: 开头的条目按正则处理（同样大小写不敏感）。
+# 所有含反斜杠/正则的标量统一使用 YAML 单引号，反斜杠原样保留。
+# 维护原则：LLM 抽取结果归一化、技能聚类的类别映射都以本表 canonical name 为准。
+# ============================================================
+version: '1.0'
+
+categories:
+  - {code: network,    name: '网络基础'}
+  - {code: sysops,     name: '系统与运维'}
+  - {code: security,   name: '安全通用能力'}
+  - {code: pentest,    name: '渗透与攻防'}
+  - {code: soc,        name: '安全运营/SOC'}
+  - {code: compliance, name: '等保合规与治理'}
+  - {code: cloudsec,   name: '云与容器安全'}
+  - {code: binary,     name: '二进制/逆向/研究'}
+  - {code: devai,      name: '开发/数据/AI'}
+  - {code: cert,       name: '认证证书'}
+  - {code: soft,       name: '软技能'}
+
+skills:
+  # ---------------- 网络基础 ----------------
+  - {name: 'TCP/IP协议栈', category: network, patterns: ['TCP/IP', 'TCP/IP协议']}
+  - {name: '路由与交换', category: network, patterns: ['路由交换', '路由器', '交换机', '数通']}
+  - {name: 'VLAN', category: network}
+  - {name: 'OSPF', category: network}
+  - {name: 'BGP', category: network, patterns: ['re:\bBGP\b']}
+  - {name: 'NAT', category: network, patterns: ['re:\bNAT\b']}
+  - {name: 'DHCP', category: network}
+  - {name: 'VPN', category: network, patterns: ['re:\bVPN\b', 'IPSec', 'SSL VPN']}
+  - {name: '防火墙技术', category: network, patterns: ['防火墙', 'firewall']}
+  - {name: '负载均衡', category: network, patterns: ['负载均衡', 'F5', 'LVS']}
+  - {name: 'SD-WAN', category: network}
+  - {name: '无线网络', category: network, patterns: ['无线', 'WLAN', 'Wi-Fi', 'WiFi']}
+  - {name: 'DNS', category: network, patterns: ['re:\bDNS\b', '域名解析']}
+  - {name: 'HTTP/HTTPS', category: network, patterns: ['HTTP', 'HTTPS']}
+
+  # ---------------- 系统与运维 ----------------
+  - {name: 'Linux', category: sysops, patterns: ['re:\bLinux\b', 'CentOS', 'Ubuntu', 'RedHat', '麒麟']}
+  - {name: 'Windows Server', category: sysops, patterns: ['Windows Server', 'Windows服务器', 'AD域', '活动目录']}
+  - {name: 'Shell脚本', category: sysops, patterns: ['Shell', 'Bash脚本']}
+  - {name: 'PowerShell', category: sysops}
+  - {name: 'Docker', category: sysops}
+  - {name: 'Kubernetes', category: sysops, patterns: ['Kubernetes', 'K8s', 'k8s']}
+  - {name: 'VMware虚拟化', category: sysops, patterns: ['VMware', 'vSphere', 'ESXi', '虚拟化']}
+  - {name: 'Nginx', category: sysops}
+  - {name: 'MySQL', category: sysops}
+  - {name: 'Redis', category: sysops}
+  - {name: 'Zabbix', category: sysops}
+  - {name: 'Prometheus', category: sysops}
+  - {name: 'Grafana', category: sysops}
+  - {name: 'Ansible', category: sysops}
+  - {name: '自动化运维', category: sysops, patterns: ['自动化运维', 'DevOps', 'CICD', 'CI/CD']}
+  - {name: '云计算基础', category: sysops, patterns: ['云计算', '公有云', '私有云', '混合云']}
+  - {name: '阿里云', category: sysops}
+  - {name: '华为云', category: sysops}
+  - {name: 'AWS', category: sysops, patterns: ['re:\bAWS\b', 'Amazon Web Services']}
+  - {name: 'Azure', category: sysops}
+
+  # ---------------- 安全通用能力 ----------------
+  - {name: '网络安全基础', category: security, patterns: ['网络安全', '信息安全', '网络与信息安全']}
+  - {name: '等级保护2.0', category: security, patterns: ['等保2.0', '等级保护2.0', '等保二级', '等保三级', '等保']}
+  - {name: '纵深防御', category: security}
+  - {name: '零信任架构', category: security, patterns: ['零信任', 'Zero Trust']}
+  - {name: '安全域划分', category: security, patterns: ['安全域', '域划分', '网络隔离', '访问控制策略']}
+  - {name: '风险评估', category: security, patterns: ['风险评估', '风险识别', '风险分析']}
+  - {name: '漏洞管理', category: security, patterns: ['漏洞管理', '漏洞跟踪', '漏洞修复', '漏洞生命周期']}
+  - {name: '安全基线核查', category: security, patterns: ['基线核查', '安全基线', '基线检查', '配置核查']}
+  - {name: '应急响应', category: security, patterns: ['应急响应', '应急处置', '安全事件响应']}
+  - {name: '数字取证', category: security, patterns: ['数字取证', '电子取证', '取证分析']}
+  - {name: '恶意代码分析', category: security, patterns: ['恶意代码', '木马分析', '病毒分析', '样本分析']}
+  - {name: '日志分析', category: security, patterns: ['日志分析', '日志审计', '日志收集']}
+  - {name: 'SIEM', category: security, patterns: ['re:\bSIEM\b', '态势感知平台', '安全大数据分析平台']}
+  - {name: '态势感知', category: security}
+  - {name: '攻防演练', category: security, patterns: ['攻防演练', '护网', 'HW行动', '红蓝对抗', '重保']}
+  - {name: '渗透测试', category: security, patterns: ['渗透测试', '渗透', 'Penetration Test', 'pentest']}
+  - {name: '代码审计', category: security, patterns: ['代码审计', '代码安全审查']}
+  - {name: '漏洞扫描', category: security, patterns: ['漏洞扫描', '漏扫', 'Nessus', 'AWVS', 'AppScan', 'Xray']}
+  - {name: 'IDS/IPS', category: security, patterns: ['re:\bIDS\b', 're:\bIPS\b', '入侵检测', '入侵防御']}
+  - {name: 'EDR', category: security, patterns: ['re:\bEDR\b', '终端检测响应', '主机安全']}
+  # 负向前瞻避免把专有名词“数据安全法”误切为“数据安全”（两者是不同 canonical 技能）
+  - {name: '数据安全', category: security, patterns: ['re:数据安全(?!法)']}
+  - {name: '数据分类分级', category: security, patterns: ['分类分级', '数据分级', '数据资产梳理']}
+  - {name: 'DLP', category: security, patterns: ['re:\bDLP\b', '数据防泄漏']}
+  - {name: '隐私合规', category: security, patterns: ['隐私保护', 're:个人信息保护(?!法)', '隐私计算', 'GDPR']}
+  - {name: '密码学应用', category: security, patterns: ['密码学', '加密算法', 'PKI', 'CA证书', '国密', 'SM2', 'SM4']}
+  - {name: '身份与访问管理', category: security, patterns: ['IAM', '4A', '统一身份认证', '权限管理', '访问控制']}
+  - {name: '安全运营', category: security, patterns: ['安全运营', '安全运维']}
+
+  # ---------------- 渗透与攻防 ----------------
+  - {name: 'Web安全', category: pentest, patterns: ['Web安全', 'WEB漏洞', '网站安全', 'Web渗透']}
+  - {name: 'OWASP Top 10', category: pentest, patterns: ['OWASP Top 10', 'OWASP Top10', 'OWASP十大']}
+  - {name: 'OWASP LLM Top10', category: security, patterns: ['OWASP LLM Top 10', 'OWASP LLM Top10', 'LLM Top 10', 'LLM Top10']}
+  - {name: 'SQL注入', category: pentest}
+  - {name: 'XSS', category: pentest, patterns: ['re:\bXSS\b', '跨站脚本']}
+  - {name: 'CSRF', category: pentest, patterns: ['re:\bCSRF\b', '跨站请求伪造']}
+  - {name: 'SSRF', category: pentest}
+  - {name: '文件上传漏洞', category: pentest, patterns: ['文件上传漏洞', '任意文件上传']}
+  - {name: '反序列化漏洞', category: pentest, patterns: ['反序列化']}
+  - {name: 'Burp Suite', category: pentest, patterns: ['Burp Suite', 'Burpsuite', 'Burp']}
+  - {name: 'Metasploit', category: pentest, patterns: ['Metasploit', 'MSF框架', 'MSF']}
+  - {name: 'Nmap', category: pentest}
+  - {name: 'Cobalt Strike', category: pentest, patterns: ['Cobalt Strike']}
+  - {name: '内网渗透', category: pentest, patterns: ['内网渗透', '域渗透', '横向移动']}
+  - {name: '权限提升', category: pentest, patterns: ['权限提升', '提权']}
+  - {name: '红队评估', category: pentest, patterns: ['红队', 'Red Team']}
+  - {name: '蓝队防御', category: pentest, patterns: ['蓝队', 'Blue Team']}
+  - {name: 'CVE漏洞复现', category: pentest, patterns: ['CVE', '漏洞复现', 'PoC', 'EXP编写']}
+  - {name: 'Kali Linux', category: pentest, patterns: ['Kali']}
+  - {name: 'Python安全开发', category: pentest, patterns: ['安全工具开发', '编写PoC', 'Python脚本开发安全工具']}
+
+  # ---------------- 安全运营 / SOC ----------------
+  - {name: '告警研判', category: soc, patterns: ['告警分析', '告警研判', '告警运营', '事件研判']}
+  - {name: '安全事件处置', category: soc, patterns: ['事件处置', '应急处置流程', '安全告警处置']}
+  - {name: '威胁情报', category: soc, patterns: ['威胁情报', 'IOC', '情报运营']}
+  - {name: '威胁狩猎', category: soc, patterns: ['威胁狩猎', 'Threat Hunting', '主动狩猎']}
+  - {name: 'SOAR', category: soc, patterns: ['re:\bSOAR\b', '安全编排自动化']}
+  - {name: 'Sigma规则', category: soc, patterns: ['Sigma规则', 'Sigma']}
+  - {name: 'YARA规则', category: soc, patterns: ['YARA']}
+  - {name: 'MITRE ATT&CK', category: soc, patterns: ['ATT&CK', 'MITRE']}
+  - {name: '安全设备运营', category: soc, patterns: ['安全设备运维', '设备策略调优', 'WAF策略', '防火墙策略运维']}
+
+  # ---------------- 等保合规与治理 ----------------
+  - {name: '等保测评', category: compliance, patterns: ['等保测评', '等级测评', '测评机构']}
+  - {name: '差距分析', category: compliance, patterns: ['差距分析', '合规差距', '差距评估']}
+  - {name: '安全整改', category: compliance, patterns: ['安全整改', '整改方案', '整改跟进']}
+  - {name: 'ISO27001', category: compliance, patterns: ['ISO27001', 'ISO 27001', '信息安全管理体系']}
+  - {name: 'NIST CSF', category: compliance, patterns: ['NIST CSF', 'NIST框架']}
+  - {name: '数据安全法', category: compliance}
+  - {name: '个人信息保护法', category: compliance, patterns: ['个人信息保护法', '个保法', 'PIPL']}
+  - {name: '关键信息基础设施保护', category: compliance, patterns: ['关基保护', '关键信息基础设施', 'CIIP']}
+  - {name: '安全审计', category: compliance, patterns: ['安全审计', 'IT审计', '日志审计合规']}
+
+  # ---------------- 云与容器安全 ----------------
+  - {name: '云安全配置管理', category: cloudsec, patterns: ['CSPM', '云安全配置', '云平台安全配置']}
+  - {name: '容器安全', category: cloudsec, patterns: ['容器安全', 'Docker安全', '镜像安全']}
+  - {name: 'Kubernetes安全', category: cloudsec, patterns: ['K8s安全', 'Kubernetes安全', '容器编排安全']}
+  - {name: '云身份权限治理', category: cloudsec, patterns: ['IAM策略', '云账号安全', 'RAM权限', '最小权限云']}
+  - {name: '云原生安全平台', category: cloudsec, patterns: ['CNAPP', 'CWPP', '云原生安全']}
+  - {name: '安全组与网络ACL', category: cloudsec, patterns: ['安全组', '网络ACL', 'VPC安全']}
+
+  # ---------------- 二进制 / 逆向 / 研究 ----------------
+  - {name: 'C/C++', category: binary, patterns: ['C/C++', 'C++', 're:\bC语言\b']}
+  - {name: '汇编语言', category: binary, patterns: ['汇编', 'x86汇编', 'ARM汇编']}
+  - {name: 'IDA Pro', category: binary, patterns: ['IDA Pro', 'IDA']}
+  - {name: 'Ghidra', category: binary}
+  - {name: 'x64dbg', category: binary, patterns: ['x64dbg', 'OllyDbg', 'OD调试']}
+  - {name: '逆向工程', category: binary, patterns: ['逆向工程', '逆向分析', '软件逆向']}
+  - {name: '二进制漏洞挖掘', category: binary, patterns: ['二进制漏洞', '栈溢出', '堆溢出', 'UAF', '漏洞挖掘']}
+  - {name: 'Fuzzing', category: binary, patterns: ['Fuzzing', '模糊测试', 'AFL', 'libFuzzer']}
+  - {name: '恶意样本分析', category: binary, patterns: ['恶意样本', '样本动态分析', '沙箱分析']}
+  - {name: '脱壳分析', category: binary, patterns: ['脱壳', '加壳']}
+  - {name: '漏洞利用开发', category: binary, patterns: ['漏洞利用', 'Exploit开发', 'EXP开发']}
+
+  # ---------------- 开发 / 数据 / AI ----------------
+  - {name: 'Python', category: devai, patterns: ['re:\bPython\b']}
+  - {name: 'Java', category: devai, patterns: ['re:\bJava(?!Script)\b']}
+  - {name: 'Go', category: devai, patterns: ['re:\bGo(?:lang)?\b', 'Golang']}
+  - {name: 'C#', category: devai}
+  - {name: 'JavaScript', category: devai, patterns: ['JavaScript', 're:\bJS\b', 'Node.js', 'TypeScript']}
+  - {name: 'SQL', category: devai, patterns: ['re:(?<![A-Za-z])SQL(?![A-Za-z])', '数据库查询']}
+  - {name: 'Git', category: devai, patterns: ['re:\bGit\b', 'GitHub', 'GitLab']}
+  - {name: 'DevSecOps', category: devai}
+  - {name: 'SAST', category: devai, patterns: ['re:\bSAST\b', '静态应用安全测试', '代码安全扫描']}
+  - {name: 'DAST', category: devai, patterns: ['re:\bDAST\b', '动态应用安全测试']}
+  - {name: '大语言模型', category: devai, patterns: ['大语言模型', '大模型', 'LLM', 'GPT', 'Qwen', '通义千问', 'DeepSeek', 'Llama']}
+  - {name: 'Prompt工程', category: devai, patterns: ['Prompt', '提示词工程', '提示工程']}
+  - {name: 'RAG检索增强', category: devai, patterns: ['RAG', '检索增强生成', '知识库问答']}
+  - {name: 'AI智能体', category: devai, patterns: ['Agent', '智能体', 'AI Agent']}
+  - {name: 'LangChain', category: devai}
+  - {name: '机器学习', category: devai, patterns: ['机器学习', 'ML']}
+  - {name: '深度学习', category: devai, patterns: ['深度学习', '神经网络', 'PyTorch', 'TensorFlow']}
+  - {name: '数据分析', category: devai, patterns: ['数据分析', '数据统计', 'SQL取数']}
+  - {name: '大数据技术', category: devai, patterns: ['Hadoop', 'Spark', 'Flink', 'Kafka', '数据仓库']}
+
+  # ---------------- 认证证书 ----------------
+  - {name: 'CISP', category: cert, patterns: ['re:\bCISP\b(?!-PTE|-IRE)']}
+  - {name: 'CISSP', category: cert}
+  - {name: 'CISA', category: cert, patterns: ['re:\bCISA\b']}
+  - {name: 'CISP-PTE', category: cert}
+  - {name: 'OSCP', category: cert}
+  - {name: 'CEH', category: cert, patterns: ['CEH', '道德黑客']}
+  - {name: 'Security+', category: cert, patterns: ['Security+', 'CompTIA Security']}
+  - {name: 'HCIA-Security', category: cert, patterns: ['HCIA-Security', 'HCIA安全']}
+  - {name: 'HCIP-Security', category: cert, patterns: ['HCIP-Security', 'HCIP安全']}
+  - {name: 'HCIE-Security', category: cert, patterns: ['HCIE-Security', 'HCIE安全']}
+  - {name: 'CCNA', category: cert}
+  - {name: 'CCNP', category: cert}
+  - {name: '软考信息安全工程师', category: cert, patterns: ['软考信息安全', '信息安全工程师（中级）', '软考']}
+  - {name: 'CISP-IRE', category: cert}
+  - {name: 'CCSK', category: cert}
+
+  # ---------------- 软技能 ----------------
+  - {name: '沟通表达', category: soft, patterns: ['沟通能力', '表达能力', '跨部门沟通', '沟通协调']}
+  - {name: '文档撰写', category: soft, patterns: ['文档撰写', '报告编写', '技术文档', '输出报告']}
+  - {name: '团队协作', category: soft, patterns: ['团队合作', '团队协作', '协作精神']}
+  - {name: '抗压能力', category: soft, patterns: ['抗压', '能承受工作压力']}
+  - {name: '学习能力', category: soft, patterns: ['学习能力', '自主学习', '对安全技术有热情']}
+  - {name: '责任心', category: soft, patterns: ['责任心', '责任感', '严谨细致']}
+
+# ============================================================
+# 岗位族归类规则（按标题/正文关键词，按顺序优先匹配）
+# ============================================================
+role_families:
+  # 关键词同时用于清洗阶段 classify_role（标题命中权重高于正文），覆盖合成数据与
+  # 政府公共招聘网真实岗位的常见标题/措辞；顺序仅在加权打平时作为优先级。
+  - {code: security_research, name: '安全研究/二进制', keywords: ['安全研究', '二进制', '逆向工程', '漏洞研究', '病毒分析', '恶意代码分析', '安全研究员']}
+  - {code: pentest,           name: '渗透测试/攻防', keywords: ['渗透测试', '渗透工程师', '渗透', '攻防演练', '网络攻防', '红队', '蓝队攻防', '安全服务工程师', '安服工程师', 'web安全', '漏洞扫描', '漏洞挖掘', '安全测评工程师']}
+  - {code: soc,               name: '安全运营/SOC', keywords: ['安全运营', 'SOC分析师', 'SOC', '安全分析', '安全监测', '安全监控', '应急响应', '应急工程师', '蓝队', '安全运维', '安全管理员', '网络安全工程师', '信息安全工程师', '安全工程师', '态势感知', '日志分析', '安全设备运维', '驻场安全']}
+  - {code: compliance,        name: '等保合规/治理', keywords: ['等保测评', '等级保护', '等保', '合规审计', '合规工程师', '合规', '安全审计', '审计师', '测评', '风险评估', '安全治理', '数据安全顾问', '个人信息保护', '隐私合规', '安全咨询顾问']}
+  - {code: cloudsec,          name: '云安全', keywords: ['云安全', '容器安全', '云原生安全', '云计算安全']}
+  - {code: devsecops,         name: '安全开发/DevSecOps', keywords: ['安全开发', 'DevSecOps', '安全研发', '应用安全', '代码审计', '安全测试开发']}
+  - {code: ai_security,       name: 'AI/数据安全(新兴)', keywords: ['大模型安全', 'AI安全', '人工智能安全', '数据安全工程师', '数据安全', '算法安全', '大语言模型安全']}
+  - {code: network,           name: '网络工程/数通', keywords: ['网络工程师', '数通工程师', '数通', '网络运维', '网络管理', '网络管理员', '网管', '网络技术工程师', '网络技术', '网络维护', '网络优化工程师', '网络优化', '网络实施', '网络规划', '路由交换', '交换机', '路由器', 'TCP/IP', '弱电工程师', '弱电', '综合布线', '安防监控', '监控运维', '通信工程师', '数据通信']}
+  - {code: it_ops,            name: 'IT运维/技术支持', keywords: ['IT运维', 'IT工程师', 'IT担当', 'IT专员', 'IT助理', '信息技术专员', '信息化工程师', '信息化', '系统运维', '运维工程师', '运维助理', '桌面运维', '桌面支持', '技术支持工程师', '技术支持', '系统管理员', '实施工程师', '计算机维护', '软硬件维护', '机房运维', '驻场运维', '售后工程师', '售前工程师', '售后技术支持', '售前技术支持']}
+  - {code: software_dev,      name: '软件开发/算法/数据', keywords: ['软件工程师', '软件开发工程师', '软件开发', '软件设计', '嵌入式软件', '嵌入式开发', '嵌入式linux', '单片机软件', '上位机软件', '算法工程师', '后端开发', '前端开发', '全栈开发', '数据库管理员', 'DBA', '云计算工程师', 'AI应用开发', '应用开发工程师', '开发工程师', '测试工程师', 'Java开发', 'C++软件', '数据工程师', '大数据开发', '软件助理']}

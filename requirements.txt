@@ -1,0 +1,24 @@
+# ===== 网络工程/网络安全 JD 分析项目依赖 =====
+# Python 3.10+（开发与验证环境：Python 3.14 + Windows 11）
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.0
+PyYAML>=6.0
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+scikit-learn>=1.4
+jieba>=0.42.1
+openpyxl>=3.1
+
+# ===== 本地开源大模型（二选一，代码自动探测，不强制安装）=====
+# 路线 A（推荐，Windows 最省事）：安装 Ollama for Windows（https://ollama.com/download）
+#   ollama pull qwen2.5:7b-instruct      # RTX 4060 8GB 可跑，Q4 量化约 4.7GB 显存
+#   ollama pull qwen2.5:3b-instruct      # 显存紧张或追求速度时
+#
+# 路线 B（原生 transformers）：
+#   pip install torch transformers accelerate
+#   并在 config/model.yaml 把 backend 改为 transformers、填写本地模型路径
+#
+# 路线 C（OpenAI 兼容云端 API，如 DeepSeek/通义/Kimi，作为无本地环境时的替代）：
+#   设置环境变量 OPENAI_API_KEY，并在 config/model.yaml 配置 base_url 与 model

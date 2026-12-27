@@ -1,0 +1,25 @@
+{
+  "source_note": "本文件为课程项目虚构的本地示例招聘 API 响应，公司与职位均为虚构，仅用于演示 JSON 适配器。",
+  "items": [
+    {
+      "id": "demo-json-001",
+      "title": "网络安全运维工程师（示例）",
+      "company": "示例云安科技有限公司",
+      "city": "杭州",
+      "salary": "12-18K·13薪",
+      "experience": "3-5年",
+      "education": "本科",
+      "description": "1. 负责安全运营中心日常告警监测与研判，运营防火墙、WAF、IDS/IPS、EDR 与 SIEM 态势感知平台；\n2. 开展安全事件处置、应急响应与复盘，编写 Sigma 检测规则并参与威胁狩猎；\n3. 要求熟悉 TCP/IP、HTTP/HTTPS、DNS，熟练使用 Linux 与 Python/Shell 脚本；\n4. 了解等保2.0、日志审计要求，持有 CISP、Security+ 或 HCIP-Security 证书者优先；\n5. 参与护网行动重保值守，具备良好的抗压能力与文档撰写能力。"
+    },
+    {
+      "id": "demo-json-002",
+      "title": "网络工程师（示例）",
+      "company": "示例数通信息技术有限公司",
+      "city": "成都",
+      "salary": "9-14K",
+      "experience": "1-3年",
+      "education": "大专",
+      "description": "负责园区网络与数据中心交换机、路由器、防火墙、无线设备运维；完成 VLAN、OSPF、BGP、NAT、VPN 配置与故障排查；使用 Zabbix、Prometheus、Grafana 建设监控，编写 Python/Shell 巡检脚本，熟悉 DHCP、DNS、负载均衡；持有 CCNA/HCIA 优先，了解 Linux、Windows Server 与虚拟化技术。"
+    }
+  ]
+}

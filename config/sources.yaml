@@ -1,0 +1,185 @@
+# ============================================================
+# 数据采集源配置（合规优先）
+# 1) 所有 HTTP 采集自动遵守 robots.txt（RFC 9309）、按域名限速、失败退避重试
+# 2) 仅采集公开可见信息；不登录、不绕过验证码/反爬、不采集个人隐私
+# 3) 采集内容仅用于课程研究，不得商用；公开数据集遵循其原始许可
+# ============================================================
+
+http:
+  user_agent: "cybersec-job-research/1.0 (+course-research; contact: your-email@example.com)"
+  obey_robots: true
+  # robots.txt 不可达（网络错误）时按 RFC9309 视为无规则，但仍保持限速；
+  # 若 robots 返回 401/403 则严格禁止抓取对应路径
+  strict_robots_on_error: false
+  min_interval_sec_per_host: 3.0
+  timeout_sec: 15
+  max_retries: 3
+  backoff_factor: 2.0
+  use_cache: true
+
+# ---------- 1. 合成数据（明确标注 simulated，仅用于开发/演示/流水线验证） ----------
+synthetic:
+  enabled: true
+  n_records: 240
+  seed: 42
+
+# ---------- 2. 本地示例站点适配器（离线，演示“定向网站采集器”如何工作） ----------
+# 运行：python scripts/01_collect.py --source demo-fixture
+demo_fixture:
+  enabled: true
+  json_file: "data/sample_sites/demo_jobs.json"
+  html_file: "data/sample_sites/demo_careers.html"
+
+# ---------- 2b. 中国公共招聘网（人社部主办）专用采集器 ----------
+# 入口：http://job.mohrss.gov.cn （注意：实测 https 连接超时，使用 http）
+# 合规：/robots.txt 为 200 空文件（无禁止规则）；仍沿用上面的 3 秒/主机限速。
+# 仅采集岗位公开信息，不写入单位联系人/电话；默认 42 个网工/网安/IT 运维关键词、
+# 每词最多 4 页（每页 20 条）、总量上限 900，跨关键词按岗位 ID 去重并增量合并，
+# 清洗时再经 relevance.py 规则筛出相关岗位，目标 200-400 条有效课程样本。
+# 运行：python scripts/01_collect.py --source mohrss
+mohrss:
+  enabled: true
+  base_url: "http://job.mohrss.gov.cn"
+  list_path: "/cjobs/jobinfolist/listJobinfolist"
+  page_size: 20
+  max_pages_per_keyword: 5
+  max_total_records: 1200       # 课程研究规模上限，不做全站抓取
+  relevance_min_jd_chars: 30    # 正文短于该字数视为证据不足，相关性筛选排除
+  keywords:
+    # —— 网络安全方向（精准词优先） ——
+    - "网络安全"
+    - "信息安全"
+    - "网络安全工程师"
+    - "信息安全工程师"
+    - "渗透测试"
+    - "安全运维"
+    - "安全运营"
+    - "安全服务工程师"
+    - "数据安全"
+    - "等保"
+    - "等级保护"
+    - "应急响应"
+    - "漏洞"
+    - "防火墙"
+    - "安全测评"
+    - "网络攻防"
+    # —— 网络工程 / IT 运维方向 ——
+    - "网络工程师"
+    - "网络运维"
+    - "网络管理"
+    - "网络技术"
+    - "网络维护"
+    - "网络优化"
+    - "网管"
+    - "系统运维"
+    - "运维工程师"
+    - "IT运维"
+    - "桌面运维"
+    - "技术支持工程师"
+    - "系统集成"
+    - "弱电工程师"
+    - "智能化工程师"
+    - "安防监控"
+    - "通信工程师"
+    - "数据库管理员"
+    - "云计算工程师"
+    - "云运维"
+    - "计算机"
+    - "软件工程师"
+    - "网络安全技术"
+    - "安全运维工程师"
+    - "渗透测试工程师"
+    - "等保测评"
+    - "网络安全管理"
+    - "系统管理员"
+    - "实施工程师"
+    - "IT助理"
+    - "IT专员"
+    - "信息化"
+    - "计算机维护"
+    - "驻场运维"
+    - "运维助理"
+    - "售前工程师"
+    - "售后工程师"
+    - "技术支持"
+    - "安全实习"
+    # —— 宽口径词（噪声由 relevance.py 规则筛选与审计表控制） ——
+    - "安全工程师"
+    - "安全服务"
+
+# ---------- 3. 公开数据集导入（需自行下载放到 data/external/，代码不替你绕过许可） ----------
+# 推荐来源（课程研究使用，引用时注明来源与许可）：
+#  - ModelScope 数据集 mungeryang/boss_zhipin（BOSS直聘互联网岗位 JD，CSV）
+#    https://www.modelscope.cn/datasets/mungeryang/boss_zhipin/
+#  - 阿里云天池数据集 221302《岗位数据》jobs.csv（5000 条结构化岗位）
+#    https://tianchi.aliyun.com/dataset/221302
+# 下载后把文件放入 data/external/，按实际列名调整 column_map（不填则按候选列名自动识别）
+external_datasets:
+  - name: "modelscope_boss_zhipin"
+    enabled: false
+    file: "data/external/boss_zhipin.csv"
+    format: "csv"
+    source_url: "https://www.modelscope.cn/datasets/mungeryang/boss_zhipin/"
+    column_map:            # 左侧=标准字段，右侧=该数据集中的实际列名（按真实表头修改）
+      jd_text: "job_description"
+      title: "job_title"
+      company: "company_name"
+      city: "city"
+      salary_text: "salary"
+      experience: "experience"
+      education: "education"
+
+  - name: "tianchi_jobs"
+    enabled: false
+    file: "data/external/jobs.csv"
+    format: "csv"
+    source_url: "https://tianchi.aliyun.com/dataset/221302"
+    # 注意：天池该数据集以结构化字段为主，若不含 JD 正文，jd_text 可留空，
+    # 仅用于薪资/城市/学历等结构化统计；技能抽取需要含岗位描述的数据集。
+    column_map:
+      jd_text: "job_description"
+      title: "job_title"
+      company: "company_name"
+      city: "city"
+      salary_text: "salary"
+      experience: "experience"
+      education: "education"
+
+# ---------- 4. 定向网站采集（通用 JSON API / HTML 适配器模板） ----------
+# 使用前必须：a) 人工阅读目标网站 robots.txt 与用户协议；b) 确认允许采集；
+# c) 将 enabled 置为 true 并按真实响应结构填写选择器。
+# 下列 target 默认 enabled:false，且域名仅为示例，不构成对任何真实平台的采集建议。
+targets:
+  - name: "example_json_careers"
+    enabled: false
+    type: "json_api"
+    url: "https://careers.example.com/api/jobs?page={page}&size=20"
+    page_start: 1
+    max_pages: 5
+    list_json_path: "data.items"          # 点分路径；列表所在数组
+    fields:
+      jd_id: "id"
+      title: "name"
+      company: "company.name"
+      city: "city"
+      salary_text: "salary"
+      jd_text: "description"
+      experience: "experience"
+      education: "education"
+    detail_url_template: ""                # 若列表不含正文，可填 https://careers.example.com/jobs/{jd_id}
+
+  - name: "example_html_careers"
+    enabled: false
+    type: "html_list"
+    list_url: "https://careers.example.com/jobs?page={page}"
+    page_start: 1
+    max_pages: 5
+    item_selector: "div.job-card"
+    fields:
+      title: {selector: "a.job-title", attr: "text"}
+      detail_url: {selector: "a.job-title", attr: "href"}
+      company: {selector: ".company", attr: "text"}
+      city: {selector: ".city", attr: "text"}
+    detail:                                # 进入详情页抽取正文
+      jd_text: {selector: "div.job-detail", attr: "text"}
+      salary_text: {selector: ".salary", attr: "text"}

@@ -1,0 +1,915 @@
+﻿jd_id,title,company,city,relevant,tier,reasons,it_hits,ehs_hits,jd_chars,source_url
+mohrss_81885233,IT担当,贵弥功(无锡)有限公司,江苏省,1,title_strong_it,标题命中强IT/网安信号:IT担当,0,0,204,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81885233
+mohrss_77685853,商务助理,广西网信信息技术有限公司,南宁市,1,body_cyber_override,标题含非IT词 助理，但正文含强网安信号:信息安全,0,0,317,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77685853
+mohrss_81710599,IT专员,江西宇林实业有限公司,江西省,1,title_strong_it,标题命中强IT/网安信号:IT专员,0,0,660,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81710599
+mohrss_81883087,IT主管,浙江康莱宝体育用品股份有限公司,浙江省,1,body_cyber_context,正文网安信号 2 次、IT信号 9 次,9,0,739,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81883087
+mohrss_81885656,项目助理,南京玄武高新技术产业集团有限公司,江苏省,1,body_cyber_override,标题含非IT词 助理，但正文含强网安信号:网络安全,0,0,392,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81885656
+mohrss_81697753,服务人员1,马鞍山市花山区麻曙乐棋牌中心,马鞍山市,1,body_cyber_context,正文网安信号 4 次、IT信号 18 次,18,0,263,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81697753
+mohrss_81753046,新能源运维,大唐（内蒙古）能源开发有限公司,内蒙古自治区,1,body_cyber_context,正文网安信号 1 次、IT信号 2 次,2,3,109,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81753046
+mohrss_81919875,网络工程师,辽宁荣科智维云科技有限公司,沈阳市,1,title_strong_it,标题命中强IT/网安信号:网络工程师,0,0,196,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81919875
+mohrss_81890781,网络工程师,广西智瑞计算机技术有限公司,南宁市,1,title_strong_it,标题命中强IT/网安信号:网络工程师,0,0,547,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81890781
+mohrss_77685646,网络工程师,广西南宁东亚糖业集团,南宁市,1,title_strong_it,标题命中强IT/网安信号:网络工程师,0,0,460,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77685646
+mohrss_81855973,IT工程师,福建安顺变压器有限公司,莆田市,1,title_strong_it,标题命中强IT/网安信号:IT工程师,0,0,240,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81855973
+mohrss_82003688,网络工程师,通辽科尔沁区一丁数码科技推广中心(个体工商户),内蒙古自治区,1,title_strong_it,标题命中强IT/网安信号:网络工程师,0,0,91,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82003688
+mohrss_77684174,测评工程师,广西数字国信安全技术服务有限公司,南宁市,1,body_cyber_context,正文网安信号 7 次、IT信号 11 次,11,0,543,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77684174
+mohrss_82021155,网络工程师,陕西盘龙石科技有限公司,陕西省,1,title_strong_it,标题命中强IT/网安信号:网络工程师,0,0,859,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82021155
+mohrss_82006033,算法工程师,太极计算机股份有限公司,北京市,1,title_strong_it,标题命中强IT/网安信号:算法工程师,0,0,234,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82006033
+mohrss_81641922,IT工程师,福建安顺变压器有限公司,莆田市,1,title_strong_it,标题命中强IT/网安信号:IT工程师,0,0,240,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81641922
+mohrss_81983795,运维工程师,航天极创物联网研究院（南京）有限公司,江苏省,1,body_cyber_context,正文网安信号 1 次、IT信号 5 次,5,0,230,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81983795
+mohrss_81902092,信息网络专员,沈阳华晨专用车有限公司,沈阳市,1,body_cyber_context,正文网安信号 3 次、IT信号 12 次,12,0,516,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81902092
+mohrss_81909279,信息网络专员,沈阳华晨专用车有限公司,沈阳市,1,body_cyber_context,正文网安信号 3 次、IT信号 12 次,12,0,521,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81909279
+mohrss_81907835,IT日常维护员,阜新市恒诚系统集成有限公司,辽宁省,1,body_cyber_context,正文网安信号 2 次、IT信号 11 次,11,0,150,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81907835
+mohrss_81918180,IT日常维护员,阜新市恒诚系统集成有限公司,辽宁省,1,body_cyber_context,正文网安信号 2 次、IT信号 11 次,11,0,150,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81918180
+mohrss_77684087,渗透测试工程师,广西数字国信安全技术服务有限公司,南宁市,1,title_strong_it,标题命中强IT/网安信号:渗透测试,0,0,555,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77684087
+mohrss_77683331,渗透测试工程师,广西网信信息技术有限公司,南宁市,1,title_strong_it,标题命中强IT/网安信号:渗透测试,0,0,359,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77683331
+mohrss_81906716,数字化推进专员,沈阳顶益食品有限公司,沈阳市,1,body_cyber_context,正文网安信号 1 次、IT信号 15 次,15,2,401,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81906716
+mohrss_81919565,数字化推进专员,沈阳顶益食品有限公司,沈阳市,1,body_cyber_context,正文网安信号 1 次、IT信号 15 次,15,2,401,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81919565
+mohrss_81882848,阿里国际站运营,美新源环保产业有限公司,浙江省,1,body_cyber_context,正文网安信号 1 次、IT信号 1 次,1,0,73,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81882848
+mohrss_77683698,等级保护咨询顾问,广西数字国信安全技术服务有限公司,南宁市,1,title_strong_it,标题命中强IT/网安信号:等级保护,0,0,323,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77683698
+mohrss_77683676,网络安全服务工程师,广西数字国信安全技术服务有限公司,南宁市,1,title_strong_it,标题命中强IT/网安信号:网络安全,0,0,783,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77683676
+mohrss_81882856,网络推广新媒体运营,美新源环保产业有限公司,浙江省,1,body_cyber_context,正文网安信号 1 次、IT信号 1 次,1,0,73,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81882856
+mohrss_81768084,招聘信息化工作人员,上饶市方广劳务有限公司,江西省,1,body_cyber_context,正文网安信号 2 次、IT信号 13 次,13,1,227,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81768084
+mohrss_77683170,商务外勤专员（急）,广西网信信息技术有限公司,南宁市,1,body_cyber_context,正文网安信号 2 次、IT信号 1 次,1,0,365,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77683170
+mohrss_79994574,网络安全行业销售经理,江西渝融云安全科技有限公司,江西省,1,title_strong_it,标题命中强IT/网安信号:网络安全,0,0,235,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=79994574
+mohrss_81924627,IT运维(2026.12),天能集团有限公司,阜阳市,1,title_strong_it,标题命中强IT/网安信号:IT运维,0,0,446,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81924627
+mohrss_81924631,IT运维(2026.12),天能集团有限公司,阜阳市,1,title_strong_it,标题命中强IT/网安信号:IT运维,0,0,446,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81924631
+mohrss_81924635,IT运维(2026.12),天能集团有限公司,阜阳市,1,title_strong_it,标题命中强IT/网安信号:IT运维,0,0,446,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81924635
+mohrss_81924607,IT运维(2026.12),天能集团有限公司,阜阳市,1,title_strong_it,标题命中强IT/网安信号:IT运维,0,0,446,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81924607
+mohrss_81925023,IT运维(2026.12),天能集团有限公司,阜阳市,1,title_strong_it,标题命中强IT/网安信号:IT运维,0,0,446,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81925023
+mohrss_77685497,网络安全服务工程师(数据安全岗),广西网信信息技术有限公司,南宁市,1,title_strong_it,标题命中强IT/网安信号:网络安全,0,0,265,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77685497
+mohrss_77685495,网络安全服务工程师（检测评估岗）,广西网信信息技术有限公司,南宁市,1,title_strong_it,标题命中强IT/网安信号:网络安全,0,0,413,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77685495
+mohrss_77684439,网络安全服务工程师（密码测评岗）,广西网信信息技术有限公司,南宁市,1,title_strong_it,标题命中强IT/网安信号:网络安全,0,0,388,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77684439
+mohrss_81966854,IT专员,上海晟予半导体材料有限公司,上海市,1,title_strong_it,标题命中强IT/网安信号:IT专员,0,0,669,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81966854
+mohrss_81876757,产品精英,福州新盈宝汽车服务有限公司,福州市,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,0,547,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81876757
+mohrss_81888932,生产文员,九江仁实人力资源服务有限公司,江西省,1,body_cyber_override,标题含非IT词 文员，但正文含强网安信号:信息安全,0,0,269,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81888932
+mohrss_81927630,运维工程师,安徽云森物联网科技有限公司,合肥市,1,body_cyber_context,正文网安信号 1 次、IT信号 10 次,10,0,248,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81927630
+mohrss_81908816,信息化主管,辽宁银捷装备科技股份有限公司,沈阳市,1,body_cyber_context,正文网安信号 1 次、IT信号 1 次,1,0,77,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81908816
+mohrss_81982369,信息管理员,浙江朗翔实业有限公司,温岭市,1,body_cyber_context,正文网安信号 2 次、IT信号 14 次,14,0,311,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81982369
+mohrss_81930093,工艺工程师,中国贝卡尔特钢帘线有限公司,江阴市,1,body_cyber_context,正文网安信号 2 次、IT信号 0 次,0,0,588,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81930093
+mohrss_69322387,云计算工程师,上海华讯网络系统有限公司,江苏省,1,title_strong_it,标题命中强IT/网安信号:云计算,0,0,239,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=69322387
+mohrss_81986472,总机预定文员,南宁华润酒店管理有限公司第一分公司南宁香格里拉,南宁市,1,body_cyber_override,标题含非IT词 文员，但正文含强网安信号:信息安全,0,0,321,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81986472
+mohrss_81920710,车险续保客服,中国人寿保险股份有限公司永春县支公司,福建省,0,title_non_it,标题命中明确非IT信号:客服,0,0,130,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81920710
+mohrss_81920709,车险续保客服,中国人寿保险股份有限公司永春县支公司,福建省,0,title_non_it,标题命中明确非IT信号:客服,0,0,130,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81920709
+mohrss_81229134,售前技术工程师,广西新豪智云技术股份有限公司,南宁市,1,body_cyber_context,正文网安信号 1 次、IT信号 7 次,7,0,446,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81229134
+mohrss_81747909,信息安全实习生,江西网凝信息科技有限公司,江西省,1,title_strong_it,标题命中强IT/网安信号:信息安全,0,0,21,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81747909
+mohrss_81900998,嵌入式软件开发,斯凯瑞利（北京）科技有限公司,北京市,1,title_strong_it,标题命中强IT/网安信号:软件开发,0,0,298,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81900998
+mohrss_81994455,IT运维校招生,辽宁昊明禽业有限公司,沈阳市,1,title_strong_it,标题命中强IT/网安信号:IT运维,0,0,182,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81994455
+mohrss_81983419,商务部政企服务,江苏智檬智能科技有限公司,江苏省,1,body_cyber_context,正文网安信号 1 次、IT信号 2 次,2,0,773,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81983419
+mohrss_81970798,公检法信息化销售,欣荣惠信息技术有限公司,呼和浩特市,1,body_cyber_context,正文网安信号 1 次、IT信号 5 次,5,0,698,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81970798
+mohrss_81901760,认证体系管理工程师,东软睿驰汽车技术（沈阳）有限公司,沈阳市,1,body_cyber_context,正文网安信号 2 次、IT信号 0 次,0,0,315,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81901760
+mohrss_78704136,IT运维安全工程师,永丰航盛电子有限公司,江西省,1,title_strong_it,标题命中强IT/网安信号:IT运维,0,0,126,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=78704136
+mohrss_81929262,网络工程师（主管）,上海斯波特体育发展有限公司天平路分公司,上海市,1,title_strong_it,标题命中强IT/网安信号:网络工程师,0,0,1514,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81929262
+mohrss_81758372,舆情分析师（综合岗）,福建后方信息科技有限公司,福州市,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,0,454,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81758372
+mohrss_81885295,技术支持/维护工程师,南通业驰标准件有限公司,江苏省,1,body_cyber_context,正文网安信号 3 次、IT信号 20 次,20,1,651,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81885295
+mohrss_81782030,综合行政（兼公务司机）,广西恒茂农业科技有限公司,南宁市,0,title_non_it,标题命中明确非IT信号:行政,0,0,732,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81782030
+mohrss_77686810,个人信息保护合规审计师,广西网信信息技术有限公司,南宁市,1,body_cyber_context,正文网安信号 15 次、IT信号 0 次,0,0,315,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77686810
+mohrss_80971464,销售岗（安全产品方向）,广西新豪智云技术股份有限公司,南宁市,1,title_strong_it,标题命中强IT/网安信号:安全产品,0,0,367,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=80971464
+mohrss_81979907,信息维护专员（2026.12）,安徽强旺调味食品有限公司,阜阳市,1,body_cyber_context,正文网安信号 1 次、IT信号 8 次,8,0,87,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81979907
+mohrss_81979680,信息维护专员（2026.12）,安徽强旺调味食品有限公司,阜阳市,1,body_cyber_context,正文网安信号 1 次、IT信号 8 次,8,0,87,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81979680
+mohrss_81979710,信息维护专员（2026.12）,安徽强旺调味食品有限公司,阜阳市,1,body_cyber_context,正文网安信号 1 次、IT信号 8 次,8,0,87,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81979710
+mohrss_81979650,信息维护专员（2026.12）,安徽强旺调味食品有限公司,阜阳市,1,body_cyber_context,正文网安信号 1 次、IT信号 8 次,8,0,87,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81979650
+mohrss_77683086,信息系统监理工程师（软件方向）,广西联信科技顾问有限责任公司,南宁市,1,body_cyber_context,正文网安信号 4 次、IT信号 6 次,6,0,592,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77683086
+mohrss_81979700,信息维护专员（2026.12）,安徽强旺调味食品有限公司,阜阳市,1,body_cyber_context,正文网安信号 1 次、IT信号 8 次,8,0,87,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81979700
+mohrss_81979690,信息维护专员（2026.12）,安徽强旺调味食品有限公司,阜阳市,1,body_cyber_context,正文网安信号 1 次、IT信号 8 次,8,0,87,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81979690
+mohrss_81856738,电商管理培训生、会计助理、总经理助理、助理AI应用开发工程师,晋江米足鞋业有限公司,晋江市,1,body_cyber_override,标题含非IT词 会计，但正文含强网安信号:信息安全,0,0,73,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81856738
+mohrss_81865199,安全员,江西邦浦医药化工有限公司,江西省,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=4）",0,4,69,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81865199
+mohrss_81949891,安全员,阜新昌源环保科技有限公司,辽宁省,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=1, EHS=11）",1,11,385,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81949891
+mohrss_81898685,安全员,广西盛旭新材料有限公司,防城港市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=8）",0,8,104,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81898685
+mohrss_81893855,安环专员,广西金穗生态科技集团股份有限公司,南宁市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=11）",0,11,420,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81893855
+mohrss_82011762,安全专员,安徽中清智慧光伏科技有限公司,淮北市,0,body_ehs_context,"EHS信号占优（IT=0, EHS=6）",0,6,297,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82011762
+mohrss_82001738,环保专员,江西雄屹皮业有限公司,江西省,0,body_ehs_context,"EHS信号占优（IT=0, EHS=6）",0,6,273,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82001738
+mohrss_81883112,安环经理,浙江格源新材料科技有限公司,浙江省,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=3）",0,3,144,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81883112
+mohrss_81898718,安全总监,广西盛旭新材料有限公司,防城港市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=11）",0,11,206,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81898718
+mohrss_81587912,安全总监,浙江辰阳建设工程有限公司,浙江省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=23）",0,23,1426,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81587912
+mohrss_81933997,安环经理,九江仁实人力资源服务有限公司,江西省,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=14）",0,14,318,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81933997
+mohrss_81983045,安全助理,浙江必利夫检测科技有限公司,浙江省,0,title_non_it,标题命中明确非IT信号:助理,0,0,306,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81983045
+mohrss_82027694,安环主管,江西沃氟化工科技有限公司,德兴市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=1, EHS=4）",1,4,287,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82027694
+mohrss_81909668,安全主管,鞍山大重机电设备服务有限公司,沈阳市,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,89,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81909668
+mohrss_81889771,储备干部,江西天行化工有限责任公司,江西省,0,body_ehs_context,"EHS信号占优（IT=0, EHS=2）",0,2,97,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81889771
+mohrss_81908681,安全工程师,辽宁鑫达滑石集团有限公司,沈阳市,0,body_ehs_context,"EHS信号占优（IT=0, EHS=3）",0,3,78,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81908681
+mohrss_81977301,安全工程师,辽宁众辉生物科技有限公司,辽宁省,0,body_ehs_context,"EHS信号占优（IT=0, EHS=11）",0,11,465,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81977301
+mohrss_81976921,安全工程师,辽宁众辉生物科技有限公司,辽宁省,0,body_ehs_context,"EHS信号占优（IT=0, EHS=11）",0,11,465,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81976921
+mohrss_74043059,安全工程师,玉山县三山矿业有限公司,江西省,0,body_ehs_context,"EHS信号占优（IT=0, EHS=1）",0,1,35,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=74043059
+mohrss_81983266,安全工程师,康辉南通新材料科技有限公司,江苏省,0,body_ehs_context,"EHS信号占优（IT=0, EHS=12）",0,12,553,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81983266
+mohrss_81106653,安全副部长,连云港启创铝制品制造有限公司,江苏省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=1）",0,1,80,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81106653
+mohrss_77684819,安全工程师,广西瑞安安全检验有限公司,南宁市,0,body_ehs_context,"EHS信号占优（IT=0, EHS=3）",0,3,272,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77684819
+mohrss_77685097,安环工程师,广西华芯振邦半导体有限公司,南宁市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=14）",0,14,566,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77685097
+mohrss_81908586,安全工程师,阜新睿光氟化学有限公司,沈阳市,0,too_short,正文少于 30 字，证据不足,0,0,22,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81908586
+mohrss_81976948,安全工程师,阜新睿光氟化学有限公司,沈阳市,0,too_short,正文少于 30 字，证据不足,0,0,22,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81976948
+mohrss_81976954,安全工程师,阜新睿光氟化学有限公司,沈阳市,0,too_short,正文少于 30 字，证据不足,0,0,22,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81976954
+mohrss_81948340,安全工程师,阜新睿光氟化学有限公司,沈阳市,0,too_short,正文少于 30 字，证据不足,0,0,22,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81948340
+mohrss_81908548,安全工程师,阜新睿光氟化学有限公司,沈阳市,0,too_short,正文少于 30 字，证据不足,0,0,22,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81908548
+mohrss_81948334,安全工程师,阜新睿光氟化学有限公司,沈阳市,0,too_short,正文少于 30 字，证据不足,0,0,22,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81948334
+mohrss_81948755,安全工程师,阜新睿光氟化学有限公司,沈阳市,0,too_short,正文少于 30 字，证据不足,0,0,22,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81948755
+mohrss_81948761,安全工程师,阜新睿光氟化学有限公司,沈阳市,0,too_short,正文少于 30 字，证据不足,0,0,22,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81948761
+mohrss_81965141,安全管理员,浙江中捷缝纫科技有限公司,玉环市,0,body_ehs_context,"EHS信号占优（IT=0, EHS=1）",0,1,49,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81965141
+mohrss_81965901,安全工程师,浙江鑫泰检测技术有限公司,浙江省,0,body_ehs_context,"EHS信号占优（IT=0, EHS=4）",0,4,203,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81965901
+mohrss_81967095,安全工程师,江苏天眷建设集团有限公司常熟分公司,常熟市,0,too_short,正文少于 30 字，证据不足,0,0,16,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81967095
+mohrss_81670966,安全工程师,内蒙古蒙牛乳业(集团)股份有限公司,乌海市,0,body_ehs_context,"EHS信号占优（IT=0, EHS=4）",0,4,353,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81670966
+mohrss_79519164,安全评价师,无锡市安平安全技术服务有限公司,江苏省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=4）",0,4,315,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=79519164
+mohrss_81898605,安全工程师,梧州市永达钢铁有限公司,梧州市,0,body_ehs_context,"EHS信号占优（IT=0, EHS=2）",0,2,34,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81898605
+mohrss_79561684,EHS经理,江西蚺晟制药有限公司,江西省,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=9）",0,9,337,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=79561684
+mohrss_81681780,安全工程师,南通科卫安全技术服务有限公司,海安市,0,body_ehs_context,"EHS信号占优（IT=0, EHS=4）",0,4,245,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81681780
+mohrss_81883574,安环工程师,浙江钱江摩托股份有限公司,温岭市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=21）",0,21,597,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81883574
+mohrss_81883386,专职安全员,浙江四兄绳业有限公司,临海市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=8）",0,8,389,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81883386
+mohrss_80507843,安全工程师,广西德高仕安全技术有限公司,南宁市,0,body_ehs_context,"EHS信号占优（IT=0, EHS=2）",0,2,249,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=80507843
+mohrss_81847979,安全工程师,江苏吉鑫风能科技股份有限公司,江阴市,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,8,640,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81847979
+mohrss_81884162,专职安全员,常熟市化工轻工有限责任公司,常熟市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=18）",0,18,522,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81884162
+mohrss_81696956,安环工程师,福建永荣锦江股份有限公司,福州市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=24）",0,24,514,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81696956
+mohrss_81839170,安环部部长,内蒙古天皓玻纤有限责任公司,呼和浩特市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=6）",0,6,173,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81839170
+mohrss_81885069,总监理工程师,江苏天眷建设集团有限公司常熟分公司,常熟市,0,body_ehs_context,"EHS信号占优（IT=0, EHS=1）",0,1,229,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81885069
+mohrss_81889758,安环管理人员,江西天行化工有限责任公司,江西省,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=4）",0,4,113,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81889758
+mohrss_81934191,招聘安全总监,江西华涌建设工程有限公司,江西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=12）",0,12,750,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81934191
+mohrss_81983725,总监理工程师,江苏天眷建设集团有限公司常熟分公司,常熟市,0,body_ehs_context,"EHS信号占优（IT=0, EHS=1）",0,1,229,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81983725
+mohrss_80508318,注册安全工程师,广西君鹏安全技术有限公司,南宁市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=5）",0,5,308,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=80508318
+mohrss_81854227,注册安全工程师,乌海市鑫华凯焱城煤焦化有限责任公司,乌海市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=0）",0,0,47,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81854227
+mohrss_77683904,软件测试工程师,广西数字国信安全技术服务有限公司,南宁市,1,title_strong_it,标题命中强IT/网安信号:测试工程师,0,0,696,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77683904
+mohrss_81966990,机电工程师,苏州阿斯特拉科技装备制造有限公司,江苏省,1,body_cyber_override,标题含非IT词 电工，但正文含强网安信号:安全运维,0,0,976,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81966990
+mohrss_82021153,会计,陕西盘龙石科技有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:会计,0,0,848,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82021153
+mohrss_82021159,业务员,陕西盘龙石科技有限公司,陕西省,1,body_cyber_context,正文网安信号 1 次、IT信号 1 次,1,0,824,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82021159
+mohrss_82001385,IT专员,江苏吉鑫风能科技股份有限公司,江阴市,1,title_strong_it,标题命中强IT/网安信号:IT专员,0,0,753,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82001385
+mohrss_82021160,销售经理,陕西盘龙石科技有限公司,陕西省,1,body_cyber_override,标题含非IT词 销售经理，但正文含强网安信号:数据安全,0,0,863,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82021160
+mohrss_81966089,ERP文员,浙江瑞康日用品有限公司,浙江省,1,body_cyber_override,标题含非IT词 文员，但正文含强网安信号:数据安全,0,0,282,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81966089
+mohrss_81526019,数据工程师,金东纸业（江苏）股份有限公司,江苏省,1,body_cyber_context,正文网安信号 1 次、IT信号 5 次,5,0,256,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81526019
+mohrss_81890489,数据工程师,金东纸业（江苏）股份有限公司,贵州省,1,body_cyber_context,正文网安信号 1 次、IT信号 5 次,5,0,351,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81890489
+mohrss_81970796,教育市场销售,欣荣惠信息技术有限公司,呼和浩特市,1,body_cyber_context,正文网安信号 2 次、IT信号 10 次,10,0,994,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81970796
+mohrss_80508531,数据治理工程师,广西新豪智云技术股份有限公司,南宁市,1,body_cyber_context,正文网安信号 1 次、IT信号 2 次,2,1,546,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=80508531
+mohrss_81276335,软件开发工程师,广西新豪智云技术股份有限公司,南宁市,1,title_strong_it,标题命中强IT/网安信号:软件开发,0,0,808,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81276335
+mohrss_81642144,后台软件管理员,福建众旺人才服务有限公司,福鼎市,1,body_cyber_context,正文网安信号 1 次、IT信号 4 次,4,0,189,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81642144
+mohrss_81967422,AI技术研发人员,金陵药业技术中心,江苏省,1,body_cyber_context,正文网安信号 2 次、IT信号 2 次,2,0,313,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81967422
+mohrss_82016570,AI应用开发工程师,上海讯照科技有限公司,上海市,1,body_cyber_context,正文网安信号 1 次、IT信号 2 次,2,0,302,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82016570
+mohrss_80508532,高级数据治理工程师,广西新豪智云技术股份有限公司,南宁市,1,body_cyber_context,正文网安信号 3 次、IT信号 1 次,1,0,568,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=80508532
+mohrss_77684967,数据开发与应用工程师,广西南宁东亚糖业集团,南宁市,1,body_cyber_context,正文网安信号 1 次、IT信号 9 次,9,0,1076,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77684967
+mohrss_81908575,数据合规工程师（数据合规方向）,东软睿驰汽车技术（沈阳）有限公司,沈阳市,1,body_cyber_context,正文网安信号 3 次、IT信号 4 次,4,0,304,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81908575
+mohrss_81884168,就医绿通客服专员（橙薏健康科技（苏州）有限公司）,常熟同济科技园有限公司,常熟市,0,title_non_it,标题命中明确非IT信号:客服,0,0,870,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81884168
+mohrss_81746914,保洁员,乐奥生活服务集团有限公司奉新分公司,江西省,0,title_non_it,标题命中明确非IT信号:保洁,0,0,132,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81746914
+mohrss_81931512,行政内勤,西安慕月霜商贸有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:行政,0,0,322,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81931512
+mohrss_74217873,活动专员,会昌县独好文化发展有限责任公司,江西省,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,0,425,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=74217873
+mohrss_82008325,弱电技工,厦门象屿物业服务有限公司,福建省,1,title_strong_it,标题命中强IT/网安信号:弱电,0,0,356,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82008325
+mohrss_80820644,业务经理,中国平安人寿保险股份有限公司瑞金支公司,瑞金市,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,0,437,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=80820644
+mohrss_81509053,仓库管理员,江西省建宇汽车有限公司,江西省,0,title_non_it,标题命中明确非IT信号:库管,0,0,318,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81509053
+mohrss_78497893,中医保健医生,永丰县乐育林教育咨询有限公司,江西省,0,title_non_it,标题命中明确非IT信号:医生,0,0,330,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=78497893
+mohrss_78526486,机械设计人员,连云港步升机械有限公司,江苏省,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,0,225,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=78526486
+mohrss_81929941,电子/硬件工程师,苏州微科特电机有限公司,常熟市,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,0,215,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81929941
+mohrss_82016608,CNC加工中心操作技师,南通富创精密制造有限公司,江苏省,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,0,168,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82016608
+mohrss_81983171,船舶食品供应清单报价制单员,上海斯瑞科海洋工程设备有限公司,上海市,1,body_cyber_context,正文网安信号 2 次、IT信号 0 次,0,0,719,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81983171
+mohrss_78461862,招聘岗位：客户经理/储备支局长,中国电信股份有限公司黎川分公司,江西省,0,title_non_it,标题命中明确非IT信号:客户经理,0,0,228,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=78461862
+mohrss_81500425,中控,大庆市沃立吉科技股份有限公司,大庆市,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,0,149,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81500425
+mohrss_81865188,电工,江西科伦药业有限公司,江西省,0,title_non_it,标题命中明确非IT信号:电工,0,0,217,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81865188
+mohrss_81520287,中控,大庆市沃立吉科技股份有限公司,大庆市,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,0,149,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81520287
+mohrss_81947217,设备维修,岑溪市锦创纺织科技有限公司,梧州市,1,body_cyber_context,正文网安信号 1 次、IT信号 1 次,1,4,610,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81947217
+mohrss_81883901,机修电工,江苏永葆环保科技股份有限公司,江苏省,0,title_non_it,标题命中明确非IT信号:电工,0,0,487,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81883901
+mohrss_81718787,保安经理,北京振远特卫保安服务有限公司,北京市,0,title_non_it,标题命中明确非IT信号:保安,0,0,93,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81718787
+mohrss_81883767,通信技术人员,上海亿特网络通信有限公司,上海市,1,body_cyber_context,正文网安信号 1 次、IT信号 2 次,2,0,335,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81883767
+mohrss_81858304,管网作业岗（校招）,上海城投水务（集团）有限公司管网分公司,上海市,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,0,177,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81858304
+mohrss_81858303,管网作业岗（社招）,上海城投水务（集团）有限公司管网分公司,上海市,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,0,177,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81858303
+mohrss_81556051,物业消防弱电工程师,吉安市锦华物业服务有限公司永丰县分公司,江西省,1,title_strong_it,标题命中强IT/网安信号:弱电,0,0,129,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81556051
+mohrss_82016558,监控消控员（688广场）,上海星卓物业管理有限公司,上海市,1,body_cyber_context,正文网安信号 1 次、IT信号 1 次,1,4,443,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82016558
+mohrss_81989120,机电工程师（包装设备维保）,南宁博源尚科技有限公司,南宁市,1,body_cyber_override,标题含非IT词 电工，但正文含强网安信号:应急响应,0,0,1147,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81989120
+mohrss_82001734,网络工程师,江西雄屹皮业有限公司,江西省,1,title_strong_it,标题命中强IT/网安信号:网络工程师,0,0,270,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82001734
+mohrss_79063825,网络工程师,广西中泽工程技术有限公司,南宁市,1,title_strong_it,标题命中强IT/网安信号:网络工程师,0,0,261,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=79063825
+mohrss_81902183,计算机工程师,辽宁鑫达滑石集团有限公司,沈阳市,1,title_strong_it,标题命中强IT/网安信号:计算机,0,0,289,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81902183
+mohrss_81830867,酒店网络工程师,延安市人众人力资源开发有限责任公司,陕西省,1,title_strong_it,标题命中强IT/网安信号:网络工程师,0,0,290,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81830867
+mohrss_81890444,电信网络工程师,江苏基久网络科技有限公司南通分公司,贵州省,1,title_strong_it,标题命中强IT/网安信号:网络工程师,0,0,221,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81890444
+mohrss_80050943,电信网络工程师,江苏基久网络科技有限公司南通分公司,江苏省,1,title_strong_it,标题命中强IT/网安信号:网络工程师,0,0,156,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=80050943
+mohrss_81667110,数智化规划与治理岗,南宁轨道地产集团有限责任公司,南宁市,1,body_it_context,"无标题信号，正文IT证据充分（IT=10, EHS=1）",10,1,513,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81667110
+mohrss_81930072,移动宽带网络工程师,湖北赢在起点企业管理有限公司江阴分公司,江阴市,1,title_strong_it,标题命中强IT/网安信号:网络工程师,0,0,39,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81930072
+mohrss_81893783,软件开发,广西和泰投资集团有限公司,南宁市,1,title_strong_it,标题命中强IT/网安信号:软件开发,0,0,324,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81893783
+mohrss_81885389,网络运维,昆山万禾精密电子有限公司,昆山市,1,title_strong_it,标题命中强IT/网安信号:网络运维,0,0,52,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81885389
+mohrss_81916882,企业网管,阜新全一万成汽车销售服务有限公司,阜新市,1,title_strong_it,标题命中强IT/网安信号:网管,0,0,36,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81916882
+mohrss_81903101,企业网管,阜新全一万成汽车销售服务有限公司,阜新市,1,title_strong_it,标题命中强IT/网安信号:网管,0,0,36,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81903101
+mohrss_81859143,网络管理员,榆林市世纪精华大酒店有限公司,陕西省,1,title_strong_it,标题命中强IT/网安信号:网络管理,0,0,38,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81859143
+mohrss_81825426,网络管理员,榆林市世纪精华大酒店有限公司,陕西省,1,title_strong_it,标题命中强IT/网安信号:网络管理,0,0,38,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81825426
+mohrss_81791022,网络管理员,榆林市世纪精华大酒店有限公司,陕西省,1,title_strong_it,标题命中强IT/网安信号:网络管理,0,0,38,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81791022
+mohrss_81738080,网络管理员,榆林市世纪精华大酒店有限公司,陕西省,1,title_strong_it,标题命中强IT/网安信号:网络管理,0,0,38,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81738080
+mohrss_82017531,网络管理员,榆林市世纪精华大酒店有限公司,陕西省,1,title_strong_it,标题命中强IT/网安信号:网络管理,0,0,38,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82017531
+mohrss_81545663,网络管理员,榆林市世纪精华大酒店有限公司,陕西省,1,title_strong_it,标题命中强IT/网安信号:网络管理,0,0,38,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81545663
+mohrss_82022670,网络管理员,榆林市世纪精华大酒店有限公司,陕西省,1,title_strong_it,标题命中强IT/网安信号:网络管理,0,0,38,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82022670
+mohrss_81947685,网络管理员,北京樾缘科技有限公司,北京市,1,title_strong_it,标题命中强IT/网安信号:网络管理,0,0,21,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81947685
+mohrss_81931437,招聘顾问,陕西鼎信博思人力资源有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:招聘顾问,0,0,283,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81931437
+mohrss_82025560,党建专员,陕西鼎信博思人力资源有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:党建,0,0,274,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82025560
+mohrss_82025553,行政内勤,陕西鼎信博思人力资源有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:行政,0,0,214,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82025553
+mohrss_81985212,智家工程师,中国联合网络通信有限公司贵溪市分公司,贵溪市,1,body_it_context,"IT信号占优（IT=4, EHS=0）",4,0,193,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81985212
+mohrss_79063699,软件工程师,广西英特康药业集团有限公司,南宁市,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,402,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=79063699
+mohrss_82020417,业务客户经理,陕西鼎信博思人力资源有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:客户经理,0,0,283,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82020417
+mohrss_81932322,人力资源专员,陕西鼎信博思人力资源有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:人力资源,0,0,285,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81932322
+mohrss_81906514,通信技术工程,沈阳威创森科技有限公司,沈阳市,1,body_it_context,"无标题信号，正文IT证据充分（IT=4, EHS=0）",4,0,228,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81906514
+mohrss_81902215,通信技术工程,沈阳威创森科技有限公司,沈阳市,1,body_it_context,"无标题信号，正文IT证据充分（IT=4, EHS=0）",4,0,228,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81902215
+mohrss_79063942,技术支撑工程师,广西世臻科技有限公司,南宁市,1,body_it_context,"IT信号占优（IT=2, EHS=0）",2,0,369,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=79063942
+mohrss_72355638,一、C语言软件研发工程师,南京贝伦思网络科技股份有限公司,江苏省,1,body_it_context,"IT信号占优（IT=7, EHS=0）",7,0,177,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=72355638
+mohrss_82016673,HCIA/CCNA网络技术工程师,苏州万邦电脑系统有限公司,江苏省,1,title_strong_it,标题命中强IT/网安信号:网络技术,0,0,184,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82016673
+mohrss_81919861,物业主管,摩纬工业服务（上海）有限公司沈阳分公司,沈阳市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=2, EHS=3, cyber=0）",2,3,284,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81919861
+mohrss_81884284,运维工程师,常熟风范电力设备股份有限公司,常熟市,1,body_it_context,"IT信号占优（IT=26, EHS=2）",26,2,780,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81884284
+mohrss_81982780,信息管理员,衢州南孔中药有限公司,浙江省,1,body_it_context,"IT信号占优（IT=10, EHS=0）",10,0,135,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81982780
+mohrss_81670852,IT工程师,清陶（乌海）能源科技有限公司,乌海市,1,title_strong_it,标题命中强IT/网安信号:IT工程师,0,0,63,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81670852
+mohrss_81929377,信息技术专员,江苏万淇生物科技股份有限公司,海安市,1,title_strong_it,标题命中强IT/网安信号:信息技术,0,0,197,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81929377
+mohrss_71902031,运行维护工程师,宝信软件（南京）有限公司,江苏省,1,body_it_context,"IT信号占优（IT=6, EHS=0）",6,0,224,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=71902031
+mohrss_81815420,设备管理部主管,安徽城市药业股份有限公司,蚌埠市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=5, EHS=19, cyber=0）",5,19,1615,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81815420
+mohrss_77685647,财务实施工程师,广西南宁东亚糖业集团,南宁市,0,title_non_it,标题命中明确非IT信号:财务,0,0,1062,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77685647
+mohrss_82016670,给排水/暖通工程,衡所华威电子有限公司,江苏省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=6）",1,6,560,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82016670
+mohrss_81776707,综合管理部副部长,凯盛石英材料（黄山）有限公司,黄山市,1,body_it_context,"无标题信号，正文IT证据充分（IT=4, EHS=0）",4,0,312,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81776707
+mohrss_81929380,上位机开发工程师,苏州大阳机器人有限公司,常熟市,1,body_it_context,"IT信号占优（IT=6, EHS=0）",6,0,527,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81929380
+mohrss_81520367,LNG工厂仪表工程师,中晟国金（大庆）国际贸易有限公司,大庆市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=1, EHS=1）",1,1,66,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81520367
+mohrss_81500508,LNG工厂仪表工程师,中晟国金（大庆）国际贸易有限公司,大庆市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=1, EHS=1）",1,1,66,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81500508
+mohrss_80521250,德育主任（兼团委书记）,南宁高新技术产业开发区东师实验学校,南宁市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=0）",1,0,441,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=80521250
+mohrss_81716106,电脑/系统运维信息化专员,广西恒宁检验检测有限公司,南宁市,1,title_strong_it,标题命中强IT/网安信号:系统运维,0,0,1028,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81716106
+mohrss_69318905,运维工程师,南京成奥声光技术有限公司,江苏省,0,ambiguous_insufficient,"歧义标题且证据不足（IT=2, EHS=3, cyber=0）",2,3,355,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=69318905
+mohrss_81883772,运维工程师,溟翼科技（上海）有限公司,上海市,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,278,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81883772
+mohrss_81525075,运维工程师,盐城高周波热炼有限公司,江苏省,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,56,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81525075
+mohrss_80597760,实施运维工程师,鄱阳县黑金刚钓具有限责任公司,江西省,1,body_it_context,"IT信号占优（IT=10, EHS=2）",10,2,438,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=80597760
+mohrss_81529747,弱电运维工程师,分宜县开物人力资源有限公司,江西省,1,title_strong_it,标题命中强IT/网安信号:弱电,0,0,36,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81529747
+mohrss_81543068,硬件运维工程师,漳州万利达科技有限公司,漳州市,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,231,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81543068
+mohrss_81543067,硬件运维工程师,漳州万利达科技有限公司,漳州市,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,231,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81543067
+mohrss_81543066,硬件运维工程师,漳州万利达科技有限公司,漳州市,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,231,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81543066
+mohrss_81543044,硬件运维工程师,漳州万利达科技有限公司,漳州市,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,231,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81543044
+mohrss_81543062,硬件运维工程师,漳州万利达科技有限公司,漳州市,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,231,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81543062
+mohrss_81543065,硬件运维工程师,漳州万利达科技有限公司,漳州市,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,231,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81543065
+mohrss_81543064,硬件运维工程师,漳州万利达科技有限公司,漳州市,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,231,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81543064
+mohrss_81543043,硬件运维工程师,漳州万利达科技有限公司,漳州市,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,231,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81543043
+mohrss_81543034,硬件运维工程师,漳州万利达科技有限公司,漳州市,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,231,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81543034
+mohrss_81543033,硬件运维工程师,漳州万利达科技有限公司,漳州市,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,231,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81543033
+mohrss_81543032,硬件运维工程师,漳州万利达科技有限公司,漳州市,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,231,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81543032
+mohrss_81543088,硬件运维工程师,漳州万利达科技有限公司,漳州市,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,231,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81543088
+mohrss_81543041,硬件运维工程师,漳州万利达科技有限公司,漳州市,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,231,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81543041
+mohrss_81543040,硬件运维工程师,漳州万利达科技有限公司,漳州市,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,231,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81543040
+mohrss_81543038,硬件运维工程师,漳州万利达科技有限公司,漳州市,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,231,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81543038
+mohrss_81543037,硬件运维工程师,漳州万利达科技有限公司,漳州市,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,231,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81543037
+mohrss_81541861,硬件运维工程师,漳州万利达科技有限公司,漳州市,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,231,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81541861
+mohrss_81541858,硬件运维工程师,漳州万利达科技有限公司,漳州市,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,231,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81541858
+mohrss_81541887,硬件运维工程师,漳州万利达科技有限公司,漳州市,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,231,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81541887
+mohrss_81541886,硬件运维工程师,漳州万利达科技有限公司,漳州市,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,231,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81541886
+mohrss_81541857,硬件运维工程师,漳州万利达科技有限公司,漳州市,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,231,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81541857
+mohrss_81936270,电气运维工程师,江苏嘉通能源有限公司,贵州省,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=0）",0,0,64,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81936270
+mohrss_81936273,设备运维工程师,江苏嘉通能源有限公司,贵州省,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=0）",0,0,63,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81936273
+mohrss_80734848,电气运维工程师,江苏嘉通能源有限公司,江苏省,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=0）",0,0,54,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=80734848
+mohrss_80734853,设备运维工程师,江苏嘉通能源有限公司,江苏省,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=0）",0,0,53,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=80734853
+mohrss_81949225,风电运维工程师,辽宁尚行电力科技研究有限公司,沈阳市,0,title_non_it,标题命中明确非IT信号:风电,0,0,297,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81949225
+mohrss_80884988,设备运维工程师,福建圆通速递有限公司,石狮市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=1）",0,1,101,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=80884988
+mohrss_79248455,设备运维工程师,福建圆通速递有限公司,石狮市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=1）",0,1,104,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=79248455
+mohrss_81967102,软件运维工程师,苏州君合科技有限公司,常熟市,1,body_it_context,"IT信号占优（IT=5, EHS=0）",5,0,328,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81967102
+mohrss_81885504,运维专员,连云港开发区人力资源开发有限公司,江苏省,1,body_cyber_context,正文网安信号 2 次、IT信号 5 次,5,4,485,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81885504
+mohrss_80609316,实施工程师,江苏中矿安华科技发展有限公司,江苏省,1,body_cyber_context,正文网安信号 1 次、IT信号 8 次,8,1,437,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=80609316
+mohrss_81830333,安全服务员,延安珩煦泽酒店管理有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:安全服务员,0,0,131,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81830333
+mohrss_81863382,安全服务员,延安珩煦泽酒店管理有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:安全服务员,0,0,131,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81863382
+mohrss_82021521,安全服务员,延安珩煦泽酒店管理有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:安全服务员,0,0,131,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82021521
+mohrss_82026660,安全服务员,延安珩煦泽酒店管理有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:安全服务员,0,0,131,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82026660
+mohrss_81796046,安全服务员,延安珩煦泽酒店管理有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:安全服务员,0,0,131,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81796046
+mohrss_81859065,人事招聘专员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:人事,0,0,543,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81859065
+mohrss_81825342,企业专职消防,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1128,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81825342
+mohrss_81825335,人事招聘专员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:人事,0,0,543,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81825335
+mohrss_81738013,企业专职消防,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1128,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81738013
+mohrss_81790957,企业专职消防,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1128,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81790957
+mohrss_81655834,企业专职消防,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1128,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81655834
+mohrss_81648958,企业专职消防,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1128,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81648958
+mohrss_81683207,企业专职消防,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1128,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81683207
+mohrss_81859072,企业专职消防,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1128,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81859072
+mohrss_81859074,人事招聘专员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:人事,0,0,1047,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81859074
+mohrss_82017417,人事招聘专员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:人事,0,0,543,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82017417
+mohrss_82017424,企业专职消防,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1128,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82017424
+mohrss_82022556,人事招聘专员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:人事,0,0,543,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82022556
+mohrss_82022563,企业专职消防,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1128,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82022563
+mohrss_82022549,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1132,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82022549
+mohrss_82022548,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,892,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82022548
+mohrss_82022541,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,787,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82022541
+mohrss_82022542,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,909,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82022542
+mohrss_82022547,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1143,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82022547
+mohrss_82022559,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1127,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82022559
+mohrss_82022551,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1130,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82022551
+mohrss_82022550,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1131,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82022550
+mohrss_82022544,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,891,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82022544
+mohrss_82022555,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,826,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82022555
+mohrss_82022543,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,909,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82022543
+mohrss_82022561,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1132,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82022561
+mohrss_82022554,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1054,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82022554
+mohrss_82022545,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1010,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82022545
+mohrss_82022553,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1130,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82022553
+mohrss_82022552,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1132,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82022552
+mohrss_82022564,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,624,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82022564
+mohrss_82017422,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1132,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82017422
+mohrss_82017415,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1054,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82017415
+mohrss_82017414,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1130,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82017414
+mohrss_82017405,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,891,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82017405
+mohrss_82017413,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1132,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82017413
+mohrss_82017404,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,909,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82017404
+mohrss_82017403,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,909,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82017403
+mohrss_82017412,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1130,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82017412
+mohrss_82017410,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1132,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82017410
+mohrss_82017402,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,787,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82017402
+mohrss_82017408,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1143,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82017408
+mohrss_82017409,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,892,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82017409
+mohrss_82017420,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1127,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82017420
+mohrss_82017406,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1010,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82017406
+mohrss_82017425,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,624,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82017425
+mohrss_82017416,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,826,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82017416
+mohrss_82017411,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1131,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82017411
+mohrss_81859070,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1132,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81859070
+mohrss_81859059,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1131,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81859059
+mohrss_81859052,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,909,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81859052
+mohrss_81859058,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1132,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81859058
+mohrss_81859068,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1127,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81859068
+mohrss_81859061,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1132,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81859061
+mohrss_81859060,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1130,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81859060
+mohrss_81965301,运营,浙江东部塑胶股份有限公司,浙江省,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,0,752,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81965301
+mohrss_81660441,店长,西安体之悦餐饮服务有限公司,陕西省,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,0,564,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81660441
+mohrss_82026305,店长,西安体之悦餐饮服务有限公司,陕西省,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,0,564,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82026305
+mohrss_81829891,店长,西安体之悦餐饮服务有限公司,陕西省,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,0,564,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81829891
+mohrss_81687725,店长,西安体之悦餐饮服务有限公司,陕西省,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,0,564,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81687725
+mohrss_81653565,店长,西安体之悦餐饮服务有限公司,陕西省,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,0,564,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81653565
+mohrss_81863036,店长,西安体之悦餐饮服务有限公司,陕西省,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,0,564,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81863036
+mohrss_81742292,店长,西安体之悦餐饮服务有限公司,陕西省,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,0,564,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81742292
+mohrss_81795545,店长,西安体之悦餐饮服务有限公司,陕西省,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,0,564,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81795545
+mohrss_82021166,店长,西安体之悦餐饮服务有限公司,陕西省,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,0,564,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82021166
+mohrss_81220429,生产班长,江西九岭锂业股份有限公司,江西省,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,3,531,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81220429
+mohrss_81881189,仓库主管,浙江巨跃齿轮有限公司,温岭市,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,1,660,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81881189
+mohrss_81630898,民宿主理人,吉安市臻福旅游开发有限责任公司,江西省,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,0,436,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81630898
+mohrss_81851410,物业项目经理,凯越弘丰实业集团有限公司,鄂尔多斯市,1,body_cyber_context,正文网安信号 1 次、IT信号 1 次,1,0,167,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81851410
+mohrss_81687722,NPC/DM,西安体之悦餐饮服务有限公司,陕西省,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,0,1844,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81687722
+mohrss_81653562,NPC/DM,西安体之悦餐饮服务有限公司,陕西省,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,0,1844,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81653562
+mohrss_81660438,NPC/DM,西安体之悦餐饮服务有限公司,陕西省,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,0,1844,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81660438
+mohrss_81795542,NPC/DM,西安体之悦餐饮服务有限公司,陕西省,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,0,1844,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81795542
+mohrss_81742289,NPC/DM,西安体之悦餐饮服务有限公司,陕西省,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,0,1844,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81742289
+mohrss_81829888,NPC/DM,西安体之悦餐饮服务有限公司,陕西省,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,0,1844,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81829888
+mohrss_81863033,NPC/DM,西安体之悦餐饮服务有限公司,陕西省,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,0,1844,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81863033
+mohrss_82021163,NPC/DM,西安体之悦餐饮服务有限公司,陕西省,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,0,1844,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82021163
+mohrss_82026302,NPC/DM,西安体之悦餐饮服务有限公司,陕西省,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,0,1844,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82026302
+mohrss_81917863,自加工售货员,营口大家购甄选超市有限公司,辽宁省,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,0,161,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81917863
+mohrss_81889761,游乐项目安全员,永修云居之巅生态旅游开发有限公司,江西省,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,1,221,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81889761
+mohrss_81889760,游乐项目安全员,永修云居之巅生态旅游开发有限公司,江西省,1,body_cyber_context,正文网安信号 1 次、IT信号 0 次,0,1,221,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81889760
+mohrss_81984297,机器人运营客服专员,无锡原子跳动科技有限公司,江苏省,1,body_cyber_override,标题含非IT词 客服，但正文含强网安信号:安全运营,0,0,623,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81984297
+mohrss_81984240,机器人运营客服主管,无锡原子跳动科技有限公司,江苏省,1,body_cyber_override,标题含非IT词 客服，但正文含强网安信号:安全运营,0,0,898,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81984240
+mohrss_77685117,电梯安全运营管理专员,广西世合机电工程有限公司,南宁市,1,title_strong_it,标题命中强IT/网安信号:安全运营,0,0,563,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77685117
+mohrss_81933227,设计师,江西两寸科技有限公司,江西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=0）",0,0,180,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81933227
+mohrss_81947214,财务总监,岑溪市锦创纺织科技有限公司,梧州市,0,title_non_it,标题命中明确非IT信号:财务,0,0,379,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81947214
+mohrss_81893792,合同专员,广西明益投资集团有限公司,南宁市,0,body_ehs_context,"EHS信号占优（IT=0, EHS=2）",0,2,473,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81893792
+mohrss_81887976,督学老师,于都县枢合巧学匠智能科技中心,江西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=0）",1,0,285,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81887976
+mohrss_82016790,仓库经理,江苏天明机械集团有限公司,江苏省,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,688,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82016790
+mohrss_81984237,运营质控,无锡原子跳动科技有限公司,江苏省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=0）",0,0,814,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81984237
+mohrss_80772668,合同成本岗,广西明益投资集团有限公司,南宁市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=2）",0,2,473,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=80772668
+mohrss_82007618,仓储库管员,营口环洋国际船舶代理有限责任公司,辽宁省,0,title_non_it,标题命中明确非IT信号:仓储,0,0,251,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82007618
+mohrss_81462660,软件工程师,南京云航智慧科技有限公司,江苏省,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,297,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81462660
+mohrss_81947461,财务主管：,广西兴业司马岭矿业有限公司,玉林市,0,title_non_it,标题命中明确非IT信号:财务,0,0,1037,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81947461
+mohrss_78259643,企业融资顾问,广西众传企业管理有限公司,南宁市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=0）",0,0,300,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=78259643
+mohrss_80509077,高级总裁助理,广西联洋数智节能科技有限公司,南宁市,0,title_non_it,标题命中明确非IT信号:助理,0,0,1258,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=80509077
+mohrss_81716099,后端开发工程师,南宁年盈航空客货服务有限责任公司,南宁市,1,title_strong_it,标题命中强IT/网安信号:后端,0,0,730,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81716099
+mohrss_81480220,高级软件工程师,南京博镭科技有限公司,江苏省,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,281,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81480220
+mohrss_81929455,合规主管/专员,江苏康缘药业股份有限公司,江苏省,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,504,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81929455
+mohrss_81728199,AI软体工程师,冠捷电子科技（福建）有限公司,福州市,1,body_it_context,"IT信号占优（IT=2, EHS=0）",2,0,396,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81728199
+mohrss_82027696,原料采购及调度员,江西沃氟化工科技有限公司,德兴市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=4）",0,4,470,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82027696
+mohrss_81930344,高低压成套盘厂技术员,江苏暨阳电力科技发展有限公司,江阴市,0,body_ehs_context,"EHS信号占优（IT=0, EHS=2）",0,2,548,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81930344
+mohrss_80741891,审计会计师6000-8000,广西朗玛企业管理有限公司,南宁市,0,title_non_it,标题命中明确非IT信号:会计,0,0,633,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=80741891
+mohrss_77684321,密码测评师,广西数字国信安全技术服务有限公司,南宁市,1,body_cyber_context,正文网安信号 1 次、IT信号 4 次,4,1,340,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77684321
+mohrss_81830997,网络维护员,延安市人众人力资源开发有限责任公司,陕西省,1,title_strong_it,标题命中强IT/网安信号:网络维护,0,0,22,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81830997
+mohrss_81983573,网络维护工程师,中国移动通信集团江苏有限公司太仓分公司牌楼营业厅,太仓市,1,title_strong_it,标题命中强IT/网安信号:网络维护,0,0,26,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81983573
+mohrss_81770854,计算机网络维护专员,内蒙古及第人力资源有限公司,呼和浩特市,1,title_strong_it,标题命中强IT/网安信号:计算机,0,0,20,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81770854
+mohrss_81950602,爱家工程师,中移铁通有限公司泉州分公司泉港经营部,福建省,1,body_it_context,"IT信号占优（IT=2, EHS=0）",2,0,131,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81950602
+mohrss_81950947,网络优化仓管,晋江市诺特新材料科技有限公司,晋江市,1,title_strong_it,标题命中强IT/网安信号:网络优化,0,0,10,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81950947
+mohrss_82019904,IT交付工程师,西安长河通讯责任公司,陕西省,1,body_it_context,"IT信号占优（IT=10, EHS=1）",10,1,688,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82019904
+mohrss_81951379,网管,泉州市安溪县电竞蜂网吧,福建省,1,title_strong_it,标题命中强IT/网安信号:网管,0,0,11,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81951379
+mohrss_81540311,网管,鸡西市鸡冠区零叁叁电竞网咖,鸡西市,1,title_strong_it,标题命中强IT/网安信号:网管,0,0,23,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81540311
+mohrss_81850696,网管片区负责人,江西运乾快运有限公司,江西省,1,title_strong_it,标题命中强IT/网安信号:网管,0,0,154,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81850696
+mohrss_81784683,设备运维工程师,瑞亚智控科技（甘肃）有限责任公司,甘肃省,1,body_it_context,"IT信号占优（IT=4, EHS=0）",4,0,134,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81784683
+mohrss_81898322,变电运维工程师,广西凌桂风电科技有限公司,南宁市,0,body_ehs_context,"EHS信号占优（IT=1, EHS=7）",1,7,367,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81898322
+mohrss_81902002,宽带运维工程师,辽宁聚联信息技术有限公司,沈阳市,1,body_it_context,"IT信号占优（IT=2, EHS=0）",2,0,31,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81902002
+mohrss_81984158,环保运维工程师,江苏宏众百德生物科技有限公司,江苏省,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,180,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81984158
+mohrss_82025128,软件实施运维工程师,西安睿翌信息科技有限公司,陕西省,1,body_it_context,"IT信号占优（IT=3, EHS=0）",3,0,250,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82025128
+mohrss_81908705,污水处理运维工程师,沈阳工大蓝金环保产业技术研究院有限公司,沈阳市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=2, EHS=6, cyber=0）",2,6,513,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81908705
+mohrss_81898306,海上风电运维工程师,广西凌桂风电科技有限公司,南宁市,0,title_non_it,标题命中明确非IT信号:风电,0,0,354,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81898306
+mohrss_81898310,陆上风电运维工程师,广西凌桂风电科技有限公司,南宁市,0,title_non_it,标题命中明确非IT信号:风电,0,0,354,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81898310
+mohrss_81799409,软件交付运维工程师,欣荣惠信息技术有限公司,呼和浩特市,1,body_it_context,"IT信号占优（IT=17, EHS=0）",17,0,606,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81799409
+mohrss_81741137,软件实施运维工程师,西安睿翌信息科技有限公司,陕西省,1,body_it_context,"IT信号占优（IT=3, EHS=0）",3,0,250,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81741137
+mohrss_81828525,软件实施运维工程师,西安睿翌信息科技有限公司,陕西省,1,body_it_context,"IT信号占优（IT=3, EHS=0）",3,0,250,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81828525
+mohrss_81861851,软件实施运维工程师,西安睿翌信息科技有限公司,陕西省,1,body_it_context,"IT信号占优（IT=3, EHS=0）",3,0,250,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81861851
+mohrss_82019989,软件实施运维工程师,西安睿翌信息科技有限公司,陕西省,1,body_it_context,"IT信号占优（IT=3, EHS=0）",3,0,250,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82019989
+mohrss_81906477,污水处理运维工程师,沈阳工大蓝金环保产业技术研究院有限公司,沈阳市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=2, EHS=6, cyber=0）",2,6,513,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81906477
+mohrss_69319760,自动化设备运维工程师,无锡埃姆维工业控制设备有限公司,江苏省,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=0）",0,0,313,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=69319760
+mohrss_69318460,信息化开发/运维工程师,昆山厚声电子工业有限公司,江苏省,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,50,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=69318460
+mohrss_82000782,IT运维技术专员,安徽尤品新材料有限公司,安庆市,1,title_strong_it,标题命中强IT/网安信号:IT运维,0,0,261,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82000782
+mohrss_82000838,IT运维技术专员,安徽尤品新材料有限公司,安庆市,1,title_strong_it,标题命中强IT/网安信号:IT运维,0,0,261,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82000838
+mohrss_81929257,IT运维工程师（Java开发）,上海杰世腾连接器有限公司,上海市,1,title_strong_it,标题命中强IT/网安信号:IT运维,0,0,860,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81929257
+mohrss_81418018,IT专员,江西富德士服装有限公司,江西省,1,title_strong_it,标题命中强IT/网安信号:IT专员,0,0,175,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81418018
+mohrss_81707698,信息化行政专员1名,江西星驰电子科技有限公司,江西省,0,title_non_it,标题命中明确非IT信号:行政,0,0,227,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81707698
+mohrss_81679500,技术支持工程师,安徽笙音科技有限公司,马鞍山市,0,too_short,正文少于 30 字，证据不足,0,0,10,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81679500
+mohrss_71305668,技术支持工程师,南京佳力图机房环境技术股份有限公司,江苏省,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,163,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=71305668
+mohrss_81930340,技术支持工程师,江阴长江电器股份有限公司,江阴市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,97,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81930340
+mohrss_81908684,技术支持工程师,山西国惠光电科技有限公司,沈阳市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,44,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81908684
+mohrss_81582526,技术支持工程师,合肥美亚光电技术股份有限公司,合肥市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,34,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81582526
+mohrss_81783120,技术支持工程师,内蒙古自治区良创智能科技有限责任公司,呼和浩特市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,51,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81783120
+mohrss_81966967,技术支持工程师,长广溪智能制造（无锡）有限公司,江苏省,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,213,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81966967
+mohrss_75714432,售后技术支持工程师,江苏弘琪工业自动化有限公司,海安市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,459,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=75714432
+mohrss_82001311,售前技术支持工程师,英吉森安全消防系统（上海）有限公司,上海市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,383,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82001311
+mohrss_81858284,售前技术支持工程师,拓帕实业（上海）有限公司,上海市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,240,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81858284
+mohrss_81715891,面向台湾籍学生招聘,福建新大陆自动识别技术有限公司,福州市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=0）",1,0,352,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81715891
+mohrss_81749271,售后技术支持工程师,江苏弘琪工业自动化有限公司,海安市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,757,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81749271
+mohrss_69323152,医疗技术支持工程师,南京恒新天朗电子科技有限公司,江苏省,1,body_it_context,"IT信号占优（IT=3, EHS=0）",3,0,216,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=69323152
+mohrss_81822054,售前售后技术支持工程师,无锡中微爱芯电子有限公司,江苏省,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,70,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81822054
+mohrss_81916466,海外售前技术支持工程师,卧龙电气集团辽宁荣信电气传动有限公司,辽宁省,0,too_short,正文少于 30 字，证据不足,0,0,10,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81916466
+mohrss_74192686,售前/售后技术支持工程师,徐州美丽伽斯高新科技有限公司,江苏省,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,40,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=74192686
+mohrss_81718304,售前/售后技术支持工程师,北京诚圣信息咨询服务有限公司,北京市,0,body_ehs_context,"EHS信号占优（IT=0, EHS=1）",0,1,69,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81718304
+mohrss_82006621,售前/售后技术支持工程师,北京睿薪信息技术有限公司,北京市,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,80,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82006621
+mohrss_81752543,售前/售后技术支持工程师,北京诚圣信息咨询服务有限公司,内蒙古自治区,0,body_ehs_context,"EHS信号占优（IT=0, EHS=1）",0,1,69,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81752543
+mohrss_78855394,售前/售后技术支持工程师,上海束泰电子科技有限公司北京分公司,北京市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,131,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=78855394
+mohrss_76973844,售前/售后技术支持工程师,江苏桐嘉智能科技有限公司,新沂市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,49,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=76973844
+mohrss_78855491,售前/售后技术支持工程师,北京鼎星科技有限公司,北京市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,120,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=78855491
+mohrss_81984098,售前/售后技术支持工程师,无锡灵泛智能科技有限公司,江苏省,0,too_short,正文少于 30 字，证据不足,0,0,12,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81984098
+mohrss_81784588,机修电工,兰州亿汇鑫食品有限公司,甘肃省,0,title_non_it,标题命中明确非IT信号:电工,0,0,69,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81784588
+mohrss_81997852,机械技术,黄山科东自控科技有限公司,黄山市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=0）",0,0,93,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81997852
+mohrss_81934776,项目经理,九江仁实人力资源服务有限公司,江西省,1,body_it_context,"IT信号占优（IT=2, EHS=0）",2,0,308,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81934776
+mohrss_81880819,技术总工,浙江展祥科技有限公司,浙江省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=0）",0,0,433,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81880819
+mohrss_81885730,销售经理,世地光伏科技（泰州）有限公司,江苏省,0,title_non_it,标题命中明确非IT信号:销售经理,0,0,364,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81885730
+mohrss_69318925,自控设计,湖南百利工程科技股份有限公司,江苏省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=4）",0,4,241,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=69318925
+mohrss_80509446,实施工程师,广西殊诚众服信息技术有限公司,南宁市,1,body_it_context,"IT信号占优（IT=5, EHS=0）",5,0,629,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=80509446
+mohrss_81966988,机械工程师,苏州阿斯特拉科技装备制造有限公司,江苏省,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=0）",0,0,506,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81966988
+mohrss_69322213,现场工程师,无锡威泰迅电力科技有限公司,江苏省,0,body_ehs_context,"EHS信号占优（IT=0, EHS=1）",0,1,283,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=69322213
+mohrss_81886012,电气工程师,陕西市政建筑设计研究院有限公司,陕西省,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=1）",0,1,270,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81886012
+mohrss_80542254,电气工程师,广西宏智科技有限公司,南宁市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=3, EHS=3, cyber=0）",3,3,342,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=80542254
+mohrss_81967368,生信工程师,南京数溪智能科技有限公司,江苏省,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,458,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81967368
+mohrss_81462673,销售工程师,南京博镭科技有限公司,江苏省,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,228,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81462673
+mohrss_81918623,航电工程师,辽宁中军翼无人机科技有限公司,沈阳市,0,title_non_it,标题命中明确非IT信号:电工,0,0,142,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81918623
+mohrss_81800658,工程资料员,中朵云建设有限公司,呼和浩特市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=0）",0,0,220,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81800658
+mohrss_78855314,电气工程师,北京中科信半导体股份有限公司,北京市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=0）",0,0,226,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=78855314
+mohrss_81983414,工艺工程师,南京真空泵厂有限公司,江苏省,0,body_ehs_context,"EHS信号占优（IT=0, EHS=3）",0,3,283,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81983414
+mohrss_81457290,项目技术人员,安徽中亨正鸿科技有限公司,合肥市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=3, EHS=9）",3,9,563,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81457290
+mohrss_81856043,软硬件工程师,利莱森玛电机科技（福州）有限公司,莆田市,1,body_it_context,"IT信号占优（IT=4, EHS=0）",4,0,116,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81856043
+mohrss_81984251,售前技术工程师,无锡灵泛智能科技有限公司,江苏省,1,body_it_context,"IT信号占优（IT=3, EHS=0）",3,0,844,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81984251
+mohrss_81890488,AI应用工程师,金东纸业（江苏）股份有限公司,贵州省,0,ambiguous_insufficient,"歧义标题且证据不足（IT=3, EHS=3, cyber=0）",3,3,359,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81890488
+mohrss_82006833,商务专员/助理,北京腾遥数字科技有限公司,北京市,0,title_non_it,标题命中明确非IT信号:商务专员,0,0,184,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82006833
+mohrss_81888890,项目专员&经理,永丰航盛电子有限公司,江西省,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,208,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81888890
+mohrss_81526018,AI应用工程师,金东纸业（江苏）股份有限公司,江苏省,0,ambiguous_insufficient,"歧义标题且证据不足（IT=3, EHS=3, cyber=0）",3,3,269,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81526018
+mohrss_78185812,工业机器人讲师,宜春硕德智能制造职业培训学校有限公司,江西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=2）",1,2,354,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=78185812
+mohrss_81967367,智慧农业研究员,南京数溪智能科技有限公司,江苏省,1,body_it_context,"无标题信号，正文IT证据充分（IT=3, EHS=0）",3,0,531,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81967367
+mohrss_81919366,电气设计研发岗,济南二机床集团有限公司,沈阳市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=1, EHS=1）",1,1,181,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81919366
+mohrss_81856041,系统集成工程师,利莱森玛电机科技（福州）有限公司,莆田市,1,title_strong_it,标题命中强IT/网安信号:系统集成,0,0,21,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81856041
+mohrss_81480219,系统集成工程师,南京云航智慧科技有限公司,江苏省,1,title_strong_it,标题命中强IT/网安信号:系统集成,0,0,192,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81480219
+mohrss_81856044,IT信息技术专员,利莱森玛电机科技（福州）有限公司,莆田市,1,title_strong_it,标题命中强IT/网安信号:信息技术,0,0,116,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81856044
+mohrss_77686681,供应链实施工程师,广西南宁东亚糖业集团,南宁市,1,body_it_context,"IT信号占优（IT=4, EHS=0）",4,0,1062,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77686681
+mohrss_81715876,PLC电气工程师,福州宏禧新能源科技有限公司,福州市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=2）",0,2,125,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81715876
+mohrss_82006221,区域销售专员/助理,北京佑仁天下网络科技有限公司,北京市,0,title_non_it,标题命中明确非IT信号:助理,0,0,204,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82006221
+mohrss_81929913,电气工程师（中级）,无锡精质视觉科技有限公司,江苏省,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=2）",0,2,238,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81929913
+mohrss_81715879,充\换电站运维技术员,福州宏禧新能源科技有限公司,福州市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,165,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81715879
+mohrss_81557488,信息中心软件管理干事,广西交通技师学院,南宁市,1,body_it_context,"无标题信号，正文IT证据充分（IT=10, EHS=0）",10,0,275,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81557488
+mohrss_81984047,具身智能机器人研发岗,江苏集萃智能制造技术研究所有限公司,江苏省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=0）",1,0,175,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81984047
+mohrss_81983215,销售工程师/销售经理,上海驷博自动化有限公司,上海市,0,title_non_it,标题命中明确非IT信号:销售经理,0,0,1026,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81983215
+mohrss_81881352,销售工程师（变频器）,浙江东音科技有限公司,温岭市,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,393,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81881352
+mohrss_81478436,导航规划控制算法工程师,合肥旋量科技有限公司,合肥市,1,title_strong_it,标题命中强IT/网安信号:算法工程师,0,0,247,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81478436
+mohrss_81817083,图像视觉应用算法工程师,合肥视展光电科技有限公司,合肥市,1,title_strong_it,标题命中强IT/网安信号:算法工程师,0,0,324,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81817083
+mohrss_81752999,集成工程师（兼售前技术）,通号空铁科技（内蒙古）有限公司,内蒙古自治区,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,190,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81752999
+mohrss_81909190,WMS/WCS后端工程师,太原福莱瑞达物流设备科技有限公司,沈阳市,1,title_strong_it,标题命中强IT/网安信号:后端,0,0,1112,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81909190
+mohrss_77684968,IT项目管理（技术类岗位）,广西南宁东亚糖业集团,南宁市,1,body_it_context,"无标题信号，正文IT证据充分（IT=4, EHS=0）",4,0,1380,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77684968
+mohrss_81931760,管培生（AI应用工程师方向）,西安巨凡科技有限公司,陕西省,1,body_it_context,"IT信号占优（IT=9, EHS=2）",9,2,1799,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81931760
+mohrss_80971437,系统软件开发工程师（OA/sap开发方向,南宁世尊商贸有限公司（鲁花）,南宁市,1,title_strong_it,标题命中强IT/网安信号:软件开发,0,0,602,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=80971437
+mohrss_81893817,工艺工程师/系统集成工程师（流式细胞仪）,广西诺亚源医学科技有限公司,南宁市,1,title_strong_it,标题命中强IT/网安信号:系统集成,0,0,485,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81893817
+mohrss_81885061,暖通技术工程师（江苏同悦人工环境有限公司）,常熟同济科技园有限公司,常熟市,0,body_ehs_context,"EHS信号占优（IT=0, EHS=3）",0,3,595,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81885061
+mohrss_81500515,弱电工程师,黑龙江昆仑啤酒有限公司,大庆市,1,title_strong_it,标题命中强IT/网安信号:弱电,0,0,100,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81500515
+mohrss_81520376,弱电工程师,黑龙江昆仑啤酒有限公司,大庆市,1,title_strong_it,标题命中强IT/网安信号:弱电,0,0,100,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81520376
+mohrss_82007756,弱电工程师,黑龙江泰比文具有限公司,黑龙江省,1,title_strong_it,标题命中强IT/网安信号:弱电,0,0,12,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82007756
+mohrss_77662259,弱电工程师,万载县信和科技有限公司,江西省,1,title_strong_it,标题命中强IT/网安信号:弱电,0,0,80,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77662259
+mohrss_81930698,弱电工程师,苏州昱曼科技有限公司,江苏省,1,title_strong_it,标题命中强IT/网安信号:弱电,0,0,116,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81930698
+mohrss_82007725,弱电工程师,哈尔滨市华锡尔医疗器械有限公司,黑龙江省,1,title_strong_it,标题命中强IT/网安信号:弱电,0,0,12,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82007725
+mohrss_82008322,智能化工程师,厦门象屿物业服务有限公司,福建省,1,title_strong_it,标题命中强IT/网安信号:智能化,0,0,390,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82008322
+mohrss_81323134,高低压电器及成套设备装配工,北京睿耀楼宇工程管理有限公司,北京市,0,title_non_it,标题命中明确非IT信号:装配工,0,0,322,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81323134
+mohrss_82008320,消控员,厦门象屿物业服务有限公司,福建省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=4）",1,4,297,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82008320
+mohrss_81529862,安防监控,赣州衡持科技有限公司,江西省,1,title_strong_it,标题命中强IT/网安信号:安防监控,0,0,44,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81529862
+mohrss_81966859,技术人员,上海先居实业有限公司,上海市,1,body_it_context,"无标题信号，正文IT证据充分（IT=5, EHS=0）",5,0,206,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81966859
+mohrss_81993538,社区保安员,北京振远特卫保安服务有限公司,北京市,0,title_non_it,标题命中明确非IT信号:保安,0,0,118,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81993538
+mohrss_81880195,弱电施工员,丽水数电智能信息工程有限公司,浙江省,1,title_strong_it,标题命中强IT/网安信号:弱电,0,0,348,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81880195
+mohrss_81545968,安防监控地磅,赣州衡持科技有限公司,江西省,1,title_strong_it,标题命中强IT/网安信号:安防监控,0,0,123,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81545968
+mohrss_81883013,CCTV监控员,仙居悦榕庄酒店有限公司,浙江省,1,body_it_context,"无标题信号，正文IT证据充分（IT=7, EHS=1）",7,1,479,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81883013
+mohrss_81966205,CCTV监控员,仙居悦榕庄酒店有限公司,浙江省,1,body_it_context,"无标题信号，正文IT证据充分（IT=7, EHS=1）",7,1,479,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81966205
+mohrss_81982602,CCTV监控员,仙居悦榕庄酒店有限公司,浙江省,1,body_it_context,"无标题信号，正文IT证据充分（IT=7, EHS=1）",7,1,479,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81982602
+mohrss_81880225,CCTV监控员,仙居悦榕庄酒店有限公司,浙江省,1,body_it_context,"无标题信号，正文IT证据充分（IT=7, EHS=1）",7,1,479,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81880225
+mohrss_81929900,弱电施工项目经理,苏州万邦电脑系统有限公司,江苏省,1,title_strong_it,标题命中强IT/网安信号:弱电,0,0,132,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81929900
+mohrss_81964866,智能家居安装工程师,温岭创翊网络科技有限公司,温岭市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=3, EHS=5, cyber=0）",3,5,225,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81964866
+mohrss_81982201,弱电智能化安装技术,合肥硕福智能科技有限公司,安徽省,1,title_strong_it,标题命中强IT/网安信号:弱电,0,0,120,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81982201
+mohrss_81199022,移动通信工程师,河南省通信工程局有限责任公司,北京市,1,title_strong_it,标题命中强IT/网安信号:通信工程师,0,0,16,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81199022
+mohrss_82006824,移动通信工程师,嘉环科技股份有限公司,北京市,1,title_strong_it,标题命中强IT/网安信号:通信工程师,0,0,49,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82006824
+mohrss_77640317,2027届启航生，本科及以上学历,中天科技集团有限公司,江苏省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=0）",1,0,517,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77640317
+mohrss_82005801,数据库管理员,北京鑫益华工贸有限公司,北京市,1,title_strong_it,标题命中强IT/网安信号:数据库管理,0,0,68,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82005801
+mohrss_81901392,数据库管理员,北京新泉志和汽车饰件系统有限公司,北京市,1,title_strong_it,标题命中强IT/网安信号:数据库管理,0,0,30,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81901392
+mohrss_69316208,护士,溧阳京华康复医院有限公司,江苏省,0,title_non_it,标题命中明确非IT信号:护士,0,0,78,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=69316208
+mohrss_82028159,生管,抚州山湖汽车部件有限公司,江西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=2）",1,2,560,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82028159
+mohrss_81642089,柜员,寿宁县创诚人力资源管理有限公司,福建省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=0）",1,0,95,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81642089
+mohrss_81984798,客服,瑞金市华腾电脑科技部,瑞金市,0,title_non_it,标题命中明确非IT信号:客服,0,0,125,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81984798
+mohrss_79958308,统计,营口赢通物流有限公司,辽宁省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=0）",1,0,297,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=79958308
+mohrss_81966129,巡检,浙江酷泓机械科技有限公司,浙江省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=1）",1,1,262,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81966129
+mohrss_81798011,会计,北京绿地京城商业管理有限公司,北京市,0,title_non_it,标题命中明确非IT信号:会计,0,0,585,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81798011
+mohrss_81542024,文员,漳州市兴越工艺品有限公司,漳州市,0,title_non_it,标题命中明确非IT信号:文员,0,0,101,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81542024
+mohrss_81542052,文员,漳州市兴越工艺品有限公司,漳州市,0,title_non_it,标题命中明确非IT信号:文员,0,0,101,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81542052
+mohrss_81542051,文员,漳州市兴越工艺品有限公司,漳州市,0,title_non_it,标题命中明确非IT信号:文员,0,0,101,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81542051
+mohrss_81542050,文员,漳州市兴越工艺品有限公司,漳州市,0,title_non_it,标题命中明确非IT信号:文员,0,0,101,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81542050
+mohrss_81542049,文员,漳州市兴越工艺品有限公司,漳州市,0,title_non_it,标题命中明确非IT信号:文员,0,0,101,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81542049
+mohrss_81542056,文员,漳州市兴越工艺品有限公司,漳州市,0,title_non_it,标题命中明确非IT信号:文员,0,0,101,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81542056
+mohrss_81542055,文员,漳州市兴越工艺品有限公司,漳州市,0,title_non_it,标题命中明确非IT信号:文员,0,0,101,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81542055
+mohrss_81542062,文员,漳州市兴越工艺品有限公司,漳州市,0,title_non_it,标题命中明确非IT信号:文员,0,0,101,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81542062
+mohrss_81542057,文员,漳州市兴越工艺品有限公司,漳州市,0,title_non_it,标题命中明确非IT信号:文员,0,0,101,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81542057
+mohrss_81542048,文员,漳州市兴越工艺品有限公司,漳州市,0,title_non_it,标题命中明确非IT信号:文员,0,0,101,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81542048
+mohrss_81542027,文员,漳州市兴越工艺品有限公司,漳州市,0,title_non_it,标题命中明确非IT信号:文员,0,0,101,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81542027
+mohrss_81542026,文员,漳州市兴越工艺品有限公司,漳州市,0,title_non_it,标题命中明确非IT信号:文员,0,0,101,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81542026
+mohrss_81542029,文员,漳州市兴越工艺品有限公司,漳州市,0,title_non_it,标题命中明确非IT信号:文员,0,0,101,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81542029
+mohrss_81542028,文员,漳州市兴越工艺品有限公司,漳州市,0,title_non_it,标题命中明确非IT信号:文员,0,0,101,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81542028
+mohrss_81542033,文员,漳州市兴越工艺品有限公司,漳州市,0,title_non_it,标题命中明确非IT信号:文员,0,0,101,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81542033
+mohrss_81859872,会计,陕西嘉品云市电子商务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:会计,0,0,519,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81859872
+mohrss_81826231,人事,陕西嘉品云市电子商务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:人事,0,0,519,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81826231
+mohrss_81887484,采购,江西田友生化有限公司,江西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=5）",1,5,603,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81887484
+mohrss_81931040,业务,连安科技(苏州)有限公司,江苏省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=0）",1,0,184,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81931040
+mohrss_81540575,库工,哈尔滨秋林里道斯食品有限责任公司,黑龙江省,0,too_short,正文少于 30 字，证据不足,0,0,27,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81540575
+mohrss_81999585,设计师,淮北市新秀灿广告传媒有限公司,淮北市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=2, EHS=1）",2,1,50,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81999585
+mohrss_81898628,仪表工,广西翅冀钢铁有限公司,梧州市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=1, EHS=0）",1,0,34,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81898628
+mohrss_82005765,收银员,北银英才科技（北京）有限责任公司,北京市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=0）",1,0,70,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82005765
+mohrss_81710069,见习生,赣州生一文化传播有限公司,江西省,1,body_it_context,"无标题信号，正文IT证据充分（IT=5, EHS=0）",5,0,800,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81710069
+mohrss_81645300,业务员,特业法兰管件（丽水）有限公司,浙江省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=0）",1,0,80,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81645300
+mohrss_81599486,技术员,江西万年芯微电子有限公司,江西省,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,50,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81599486
+mohrss_81850504,质检员,江西格兰斯医疗器械有限公司,江西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=0）",1,0,181,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81850504
+mohrss_81381775,销售员,江西鹏腾实业有限公司,江西省,0,title_non_it,标题命中明确非IT信号:销售员,0,0,296,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81381775
+mohrss_82014766,统计员,安徽雷利智能科技有限公司,六安市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=0）",1,0,43,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82014766
+mohrss_81079204,压合岗,江西省祺顺泰电路有限公司,江西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=0）",1,0,320,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81079204
+mohrss_81487209,业务员,江西安启港务有限公司,江西省,0,too_short,正文少于 30 字，证据不足,0,0,26,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81487209
+mohrss_81900717,质检员,鲁西人力资源（北京）有限公司,北京市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=0）",1,0,212,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81900717
+mohrss_81983502,质检员,南通泰胜蓝岛海洋工程有限公司,启东市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=0）",1,0,174,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81983502
+mohrss_81850415,仓管员,江西雄屹皮业有限公司,江西省,1,body_it_context,"无标题信号，正文IT证据充分（IT=3, EHS=0）",3,0,122,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81850415
+mohrss_81918128,检验员,鞍山泰利德电子有限公司,鞍山市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=0）",1,0,79,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81918128
+mohrss_81948953,检验员,鞍山泰利德电子有限公司,鞍山市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=0）",1,0,79,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81948953
+mohrss_81994085,检验员,鞍山泰利德电子有限公司,鞍山市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=0）",1,0,79,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81994085
+mohrss_81907393,检验员,鞍山泰利德电子有限公司,鞍山市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=0）",1,0,79,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81907393
+mohrss_81529639,采样员,鹰潭市天宏环保智能工程有限公司,江西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=1）",1,1,269,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81529639
+mohrss_81708275,工程师,渔库（江西）农业产业发展有限公司,江西省,0,ambiguous_insufficient,"歧义标题且证据不足（IT=2, EHS=21, cyber=0）",2,21,960,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81708275
+mohrss_81529770,机电工,赣州市东磁稀土有限公司,江西省,0,title_non_it,标题命中明确非IT信号:电工,0,0,80,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81529770
+mohrss_81709161,打字员,鹰潭市月湖区谦谦广告店,江西省,0,too_short,正文少于 30 字，证据不足,0,0,29,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81709161
+mohrss_81930828,工艺员,泰伦机械（苏州）有限公司,江苏省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=0）",1,0,145,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81930828
+mohrss_81783755,管培生,中国太平洋人寿保险股份有限公司内蒙古分公司,呼和浩特市,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,424,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81783755
+mohrss_81753293,管培生,中国太平洋人寿保险股份有限公司内蒙古分公司,呼和浩特市,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,424,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81753293
+mohrss_82018263,运营部,陕西嘉品云市电子商务有限公司,陕西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=0）",1,0,519,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82018263
+mohrss_81898721,收银员,广西海晴物业服务集团有限公司,防城港市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=0）",1,0,55,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81898721
+mohrss_81981531,软件设计,安徽应流机电股份有限公司,合肥市,1,body_it_context,"无标题信号，正文IT证据充分（IT=3, EHS=0）",3,0,69,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81981531
+mohrss_81998887,客服专员,滁州京硕科技有限公司,滁州市,0,title_non_it,标题命中明确非IT信号:客服,0,0,524,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81998887
+mohrss_81999589,广告制作,淮北市新秀灿广告传媒有限公司,淮北市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=2, EHS=1）",2,1,50,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81999589
+mohrss_81999588,广告创意,淮北市新秀灿广告传媒有限公司,淮北市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=2, EHS=1）",2,1,50,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81999588
+mohrss_81999591,市场策划,淮北市新秀灿广告传媒有限公司,淮北市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=2, EHS=1）",2,1,50,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81999591
+mohrss_79133616,测试专员,江西锐盟创新医疗科技有限公司,江西省,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,134,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=79133616
+mohrss_81865108,测试文员,江西钛矽芯能科技有限公司,江西省,0,title_non_it,标题命中明确非IT信号:文员,0,0,196,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81865108
+mohrss_81978154,总监助理,泉州市海拓新材料科技有限公司,晋江市,0,title_non_it,标题命中明确非IT信号:助理,0,0,75,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81978154
+mohrss_81978153,经理助理,泉州市海拓新材料科技有限公司,晋江市,0,title_non_it,标题命中明确非IT信号:助理,0,0,88,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81978153
+mohrss_72101042,软件工程师,扬州东博电子科技有限公司,江苏省,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,125,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=72101042
+mohrss_70345003,软件工程师,拏云智能科技（江苏）有限公司,江苏省,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,376,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=70345003
+mohrss_81999531,软件工程师,安徽东石软件科技有限公司,淮北市,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,526,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81999531
+mohrss_71304081,软件工程师,江苏普瑞尔特控制工程有限公司,江苏省,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,258,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=71304081
+mohrss_81966841,结构工程师,上海晴鹏能源科技有限公司,上海市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,1087,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81966841
+mohrss_82014626,软件工程师,芜湖国睿兆伏电子有限公司,芜湖市,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,244,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82014626
+mohrss_82014645,软件工程师,芜湖国睿兆伏电子有限公司,芜湖市,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,244,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82014645
+mohrss_81968587,电子工程师,康祝（南昌）智能技术有限公司,江西省,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,294,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81968587
+mohrss_78855724,软件工程师,北京中科信半导体股份有限公司,北京市,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,84,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=78855724
+mohrss_79703446,软件工程师,北京电子量检测装备有限责任公司,北京市,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,145,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=79703446
+mohrss_81830995,软件工程师,延安市人众人力资源开发有限责任公司,陕西省,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,291,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81830995
+mohrss_81929989,软件工程师,江苏德龙激光智能科技有限公司,江阴市,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,314,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81929989
+mohrss_81964014,软件工程师,浙江国振家具有限公司,浙江省,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,126,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81964014
+mohrss_81881831,软件工程师,台州福洁科技有限公司,浙江省,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,167,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81881831
+mohrss_81931394,软件工程师,明阳科技(苏州)股份有限公司,江苏省,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,93,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81931394
+mohrss_82006263,软件工程师,北京和利时系统工程有限公司,北京市,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,109,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82006263
+mohrss_81106722,软件工程师,无锡研平电子科技有限公司,江苏省,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,352,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81106722
+mohrss_81525092,软件工程师,吟飞科技（江苏）有限公司,江苏省,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,102,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81525092
+mohrss_81534964,软件工程师,北京集创北方科技股份有限公司,内蒙古自治区,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,24,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81534964
+mohrss_81782846,软件工程师,北京微链道爱科技有限公司,内蒙古自治区,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,530,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81782846
+mohrss_81901415,软件工程师,北京微链道爱科技有限公司,北京市,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,530,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81901415
+mohrss_81929616,软件工程师,镇江元理创新科技有限公司,江苏省,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,192,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81929616
+mohrss_81901806,软件工程师,沈阳顺义科技股份有限公司,沈阳市,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,101,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81901806
+mohrss_81919803,软件工程师,丹东东方测控技术股份有限公司,沈阳市,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,16,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81919803
+mohrss_82001405,软件工程师,如皋智周信息科技有限公司,如皋市,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,123,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82001405
+mohrss_82006582,软件工程师,华创建研（北京）工程软件科技有限公司,北京市,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,21,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82006582
+mohrss_81919314,软件工程师助理,辽宁育能科技有限公司,沈阳市,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,131,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81919314
+mohrss_79703464,高级软件工程师,北京电子量检测装备有限责任公司,北京市,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,162,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=79703464
+mohrss_81978085,电子硬件工程师,厦门炬研电子科技有限公司,福建省,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,434,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81978085
+mohrss_81919689,软件工程师助理,辽宁育能科技有限公司,沈阳市,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,136,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81919689
+mohrss_79186140,IT软件工程师,南通华祥医药科技有限公司,江苏省,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,421,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=79186140
+mohrss_81983203,外观结构工程师,上海驷博自动化有限公司,上海市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,649,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81983203
+mohrss_81909635,飞控软件工程师,辽宁中军翼无人机科技有限公司,沈阳市,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,215,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81909635
+mohrss_81728197,嵌入式软件工程师,冠捷电子科技（福建）有限公司,福州市,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,391,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81728197
+mohrss_81546707,嵌入式软件工程师,赣州尚行科技有限公司,江西省,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,540,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81546707
+mohrss_82025599,上位机软件工程师,安徽众合半导体科技有限公司,陕西省,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,77,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82025599
+mohrss_72268512,单片机软件工程师,神通半导体科技（南通）有限公司,江苏省,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,242,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=72268512
+mohrss_81908957,嵌入式软件工程师,汇航科技（辽宁）有限公司,沈阳市,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,349,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81908957
+mohrss_81984057,嵌入式软件工程师,江苏集萃智能制造技术研究所有限公司,江苏省,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,168,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81984057
+mohrss_81983202,C++软件工程师,上海驷博自动化有限公司,上海市,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,486,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81983202
+mohrss_79064698,软件工程师（双休）,广西达译科技有限公司,南宁市,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,663,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=79064698
+mohrss_81865175,爆破系统软件工程师,江西国泰集团股份有限公司,江西省,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,110,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81865175
+mohrss_79176430,电机控制软件工程师,淮安品向智能制造有限公司,江苏省,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,81,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=79176430
+mohrss_70827545,软件工程师（杭州）,江苏赛博空间科学技术有限公司,江苏省,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,290,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=70827545
+mohrss_81822026,电机驱动软件工程师,无锡中微爱芯电子有限公司,江苏省,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,397,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81822026
+mohrss_81966968,软件工程师（C++）,长广溪智能制造（无锡）有限公司,江苏省,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,206,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81966968
+mohrss_82021118,C蠅.net软件工程师,西安达升科技股份有限公司,陕西省,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,1863,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82021118
+mohrss_81883623,电子项目开发硬软件工程师,台州晟蓝智能科技有限公司,温岭市,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,93,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81883623
+mohrss_81883507,电子项目开发硬软件工程师,台州晟蓝智能科技有限公司,温岭市,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,93,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81883507
+mohrss_81976884,注册安全工程师,阜新中孚轻金属科技有限公司,阜新市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=6）",0,6,132,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81976884
+mohrss_81976966,注册安全工程师,阜新中孚轻金属科技有限公司,阜新市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=6）",0,6,132,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81976966
+mohrss_81977300,注册安全工程师,阜新中孚轻金属科技有限公司,阜新市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=6）",0,6,132,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81977300
+mohrss_77684478,矿山安全评价师,广西瑞安安全检验有限公司,南宁市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=1）",0,1,260,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77684478
+mohrss_77684258,化工安全评价师,广西瑞安安全检验有限公司,南宁市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=4）",0,4,415,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77684258
+mohrss_81691417,注册安全工程师,乌海市鑫华凯焱城煤焦化有限责任公司,乌海市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=0）",0,0,47,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81691417
+mohrss_81530473,招注册安全工程师,安远森泰建材有限公司,江西省,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=2）",0,2,32,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81530473
+mohrss_81931227,EHS安全工程师,苏州和信精密科技有限公司,江苏省,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=3）",0,3,106,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81931227
+mohrss_81994521,专业技术或管理人员,本溪龙新矿业有限公司,辽宁省,0,too_short,正文少于 30 字，证据不足,0,0,11,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81994521
+mohrss_81859054,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1010,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81859054
+mohrss_81859053,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,891,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81859053
+mohrss_81859051,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,909,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81859051
+mohrss_81859064,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,826,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81859064
+mohrss_81859057,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,892,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81859057
+mohrss_81859056,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1143,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81859056
+mohrss_81859063,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1054,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81859063
+mohrss_81859062,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1130,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81859062
+mohrss_81859050,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,787,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81859050
+mohrss_81825328,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1132,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81825328
+mohrss_81825323,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,891,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81825323
+mohrss_81825338,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1127,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81825338
+mohrss_81825329,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1131,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81825329
+mohrss_81825340,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1132,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81825340
+mohrss_81825327,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,892,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81825327
+mohrss_81825324,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1010,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81825324
+mohrss_81825330,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1130,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81825330
+mohrss_81825322,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,909,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81825322
+mohrss_81825321,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,909,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81825321
+mohrss_81825334,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,826,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81825334
+mohrss_69318490,信息化开发/运维工程师,昆山厚声电子工业有限公司,江苏省,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,50,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=69318490
+mohrss_82016550,环保监测设备运维工程师,上海广域信息网络有限公司,上海市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=1, EHS=1）",1,1,200,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82016550
+mohrss_81983128,地表水质自动监测站运维工程师,上海广域信息网络有限公司,上海市,0,body_ehs_context,"EHS信号占优（IT=0, EHS=1）",0,1,172,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81983128
+mohrss_81969867,IDC数据中心服务器运维工程师,一零二四（扬州）数据科技有限公司,仪征市,1,body_it_context,"IT信号占优（IT=8, EHS=0）",8,0,398,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81969867
+mohrss_79182370,IDC数据中心服务器运维工程师,一零二四（扬州）数据科技有限公司,仪征市,1,body_it_context,"IT信号占优（IT=8, EHS=0）",8,0,268,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=79182370
+mohrss_81902213,风电运维工程师/光伏运维工程师,中恒泰（辽宁）新能源有限公司,沈阳市,0,title_non_it,标题命中明确非IT信号:风电,0,0,36,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81902213
+mohrss_81949205,机械运维工程师，机械应用工程师,辽宁正信教育科技有限公司,沈阳市,0,too_short,正文少于 30 字，证据不足,0,0,15,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81949205
+mohrss_82005686,售前/售后技术支持工程师,北京英茂药业有限公司,北京市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,91,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82005686
+mohrss_80792617,售前/售后技术支持工程师,北京众合智能检测技术服务有限公司,北京市,0,body_ehs_context,"EHS信号占优（IT=0, EHS=1）",0,1,200,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=80792617
+mohrss_81106723,售前/售后技术支持工程师,无锡研平电子科技有限公司,江苏省,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,359,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81106723
+mohrss_81646479,售前/售后技术支持工程师,无锡市洁出亿家电子商务有限公司,江苏省,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,382,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81646479
+mohrss_81646478,售前/售后技术支持工程师,无锡市洁出亿家电子商务有限公司,江苏省,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,371,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81646478
+mohrss_79703250,软件测试,北京电子量检测装备有限责任公司,北京市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=0）",1,0,52,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=79703250
+mohrss_81587846,QC分析,衢州康鹏化学有限公司,浙江省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=1）",1,1,80,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81587846
+mohrss_82022864,项目经理,汉中佳珅物业管理有限责任公司,陕西省,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,66,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82022864
+mohrss_82022860,项目经理,汉中佳珅物业管理有限责任公司,陕西省,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,66,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82022860
+mohrss_82017725,项目经理,汉中佳珅物业管理有限责任公司,陕西省,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,66,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82017725
+mohrss_82017721,项目经理,汉中佳珅物业管理有限责任公司,陕西省,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,66,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82017721
+mohrss_81859360,项目经理,汉中佳珅物业管理有限责任公司,陕西省,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,66,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81859360
+mohrss_81859364,项目经理,汉中佳珅物业管理有限责任公司,陕西省,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,66,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81859364
+mohrss_81825640,项目经理,汉中佳珅物业管理有限责任公司,陕西省,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,66,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81825640
+mohrss_81825644,项目经理,汉中佳珅物业管理有限责任公司,陕西省,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,66,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81825644
+mohrss_81791234,项目经理,汉中佳珅物业管理有限责任公司,陕西省,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,66,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81791234
+mohrss_81791230,项目经理,汉中佳珅物业管理有限责任公司,陕西省,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,66,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81791230
+mohrss_81656107,项目经理,汉中佳珅物业管理有限责任公司,陕西省,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,66,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81656107
+mohrss_81656111,项目经理,汉中佳珅物业管理有限责任公司,陕西省,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,66,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81656111
+mohrss_81649231,项目经理,汉中佳珅物业管理有限责任公司,陕西省,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,66,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81649231
+mohrss_81649235,项目经理,汉中佳珅物业管理有限责任公司,陕西省,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,66,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81649235
+mohrss_81683487,项目经理,汉中佳珅物业管理有限责任公司,陕西省,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,66,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81683487
+mohrss_81683483,项目经理,汉中佳珅物业管理有限责任公司,陕西省,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,66,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81683483
+mohrss_81738263,项目经理,汉中佳珅物业管理有限责任公司,陕西省,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,66,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81738263
+mohrss_81738259,项目经理,汉中佳珅物业管理有限责任公司,陕西省,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,66,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81738259
+mohrss_81984291,嵌入式linux软件工程师,千寻时空网络（无锡）有限公司,江苏省,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,13,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81984291
+mohrss_81919550,软件工程师（工业自动化方向）,沈阳顺义科技股份有限公司,沈阳市,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,179,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81919550
+mohrss_81918860,软件开发工程师（测试，实施运维）,辽宁育能科技有限公司,沈阳市,1,title_strong_it,标题命中强IT/网安信号:软件开发,0,0,178,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81918860
+mohrss_81811946,自动化设备软件工程师（嵌入式软件开发工程,福州派利德电子科技有限公司,福州市,1,title_strong_it,标题命中强IT/网安信号:软件工程师,0,0,259,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81811946
+mohrss_81646461,会计,方圆新材料科技有限公司,淮安市,0,title_non_it,标题命中明确非IT信号:会计,0,0,473,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81646461
+mohrss_81556281,系统管理员,江西一盏红兔网络科技有限公司,江西省,1,body_it_context,"IT信号占优（IT=13, EHS=0）",13,0,185,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81556281
+mohrss_82006723,系统管理员,北京一诺讯达人力资源咨询服务有限公司,北京市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,73,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82006723
+mohrss_81770850,信息系统管理员,内蒙古及第人力资源有限公司,呼和浩特市,0,too_short,正文少于 30 字，证据不足,0,0,20,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81770850
+mohrss_82021398,AMS系统管理员,方舟创园（彬州）园区管理服务有限公司,陕西省,0,body_ehs_context,"EHS信号占优（IT=0, EHS=2）",0,2,53,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82021398
+mohrss_82025654,软件实施工程师,陕西致远博学教育科技有限公司,陕西省,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=1, EHS=0）",1,0,348,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82025654
+mohrss_82020515,软件实施工程师,陕西致远博学教育科技有限公司,陕西省,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=1, EHS=0）",1,0,348,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82020515
+mohrss_81829117,软件实施工程师,陕西致远博学教育科技有限公司,陕西省,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=1, EHS=0）",1,0,348,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81829117
+mohrss_81833299,MES实施工程师,江西新派创数技术有限公司,江西省,1,body_it_context,"IT信号占优（IT=2, EHS=1）",2,1,310,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81833299
+mohrss_69321765,AGV现场实施工程师,苏州先锋物流装备科技有限公司,江苏省,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=2）",0,2,283,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=69321765
+mohrss_69317059,技术支持/软件实施工程师,上海绿建信息科技有限公司,江苏省,1,body_it_context,"IT信号占优（IT=2, EHS=1）",2,1,262,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=69317059
+mohrss_69317058,技术支持/软件实施工程师,上海绿建信息科技有限公司,江苏省,1,body_it_context,"IT信号占优（IT=2, EHS=1）",2,1,262,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=69317058
+mohrss_82021117,项目实施工程师（工业机器人/自动化产线物联网方向）,西安达升科技股份有限公司,陕西省,0,ambiguous_insufficient,"歧义标题且证据不足（IT=3, EHS=5, cyber=0）",3,5,1896,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82021117
+mohrss_81965150,IT专员,浙江飞挺机械股份有限公司,玉环市,1,title_strong_it,标题命中强IT/网安信号:IT专员,0,0,27,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81965150
+mohrss_77685321,会计,广西跃盛投资有限公司,南宁市,0,title_non_it,标题命中明确非IT信号:会计,0,0,359,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77685321
+mohrss_82030501,会计,内蒙古威信保安押运服务有限责任公司,呼和浩特市,0,title_non_it,标题命中明确非IT信号:会计,0,0,1673,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82030501
+mohrss_82020941,收费员,西安大合瑞美物业管理有限公司,陕西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=1）",1,1,332,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82020941
+mohrss_81862780,收费员,西安大合瑞美物业管理有限公司,陕西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=1）",1,1,332,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81862780
+mohrss_81742024,收费员,西安大合瑞美物业管理有限公司,陕西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=1）",1,1,332,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81742024
+mohrss_81795251,收费员,西安大合瑞美物业管理有限公司,陕西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=1）",1,1,332,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81795251
+mohrss_81660113,收费员,西安大合瑞美物业管理有限公司,陕西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=1）",1,1,332,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81660113
+mohrss_81653237,收费员,西安大合瑞美物业管理有限公司,陕西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=1）",1,1,332,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81653237
+mohrss_81687419,收费员,西安大合瑞美物业管理有限公司,陕西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=1）",1,1,332,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81687419
+mohrss_82026080,收费员,西安大合瑞美物业管理有限公司,陕西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=1）",1,1,332,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82026080
+mohrss_81864946,投标员,江西大唐人力资源集团有限公司,江西省,1,body_cyber_context,正文网安信号 1 次、IT信号 1 次,1,0,661,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81864946
+mohrss_81829599,收费员,西安大合瑞美物业管理有限公司,陕西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=1）",1,1,332,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81829599
+mohrss_81106077,人事主管,海安优上智能科技有限公司,海安市,0,title_non_it,标题命中明确非IT信号:人事,0,0,86,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81106077
+mohrss_81984123,实施顾问,无锡优服普联信息科技有限公司,江苏省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=2, EHS=1）",2,1,262,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81984123
+mohrss_81634731,教务主任,南宁商贸学校,南宁市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=0）",1,0,652,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81634731
+mohrss_82006674,客房管理,北京布丰文化发展有限公司,北京市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=0）",1,0,84,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82006674
+mohrss_81984024,科研人员,江苏濠汉信息技术有限公司,江苏省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=0）",1,0,223,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81984024
+mohrss_81884169,出纳专员,瑞博（苏州）制药有限公司,常熟市,0,title_non_it,标题命中明确非IT信号:出纳,0,0,243,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81884169
+mohrss_82003699,技术专员,内蒙古邻泰人才服务集团有限公司,内蒙古自治区,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,101,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82003699
+mohrss_80933522,人事专员,营口赢通物流有限公司,辽宁省,0,title_non_it,标题命中明确非IT信号:人事,0,0,575,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=80933522
+mohrss_81881680,主办会计,森林包装集团股份有限公司,临海市,0,title_non_it,标题命中明确非IT信号:会计,0,0,403,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81881680
+mohrss_81920237,财务总监,宁德市索罗网络科技有限公司,福建省,0,title_non_it,标题命中明确非IT信号:财务,0,0,609,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81920237
+mohrss_81965279,财务经理,飞达科技有限公司,浙江省,0,title_non_it,标题命中明确非IT信号:财务,0,0,389,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81965279
+mohrss_81880686,主办会计,温岭市双江车辆部件有限公司,温岭市,0,title_non_it,标题命中明确非IT信号:会计,0,0,330,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81880686
+mohrss_81850750,产品经理,江西嘉宇智能科技有限公司,江西省,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,70,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81850750
+mohrss_81480221,市场专员,南京博镭科技有限公司,江苏省,1,body_it_context,"IT信号占优（IT=2, EHS=0）",2,0,187,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81480221
+mohrss_81747088,渔业专员,渔库（江西）农业产业发展有限公司,江西省,1,body_it_context,"IT信号占优（IT=5, EHS=1）",5,1,338,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81747088
+mohrss_81758371,营销顾问,福建后方信息科技有限公司,福州市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=0）",1,0,498,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81758371
+mohrss_82025664,总账会计,陕西北松信息技术有限公司,西安市,0,title_non_it,标题命中明确非IT信号:会计,0,0,269,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82025664
+mohrss_82020525,总账会计,陕西北松信息技术有限公司,西安市,0,title_non_it,标题命中明确非IT信号:会计,0,0,269,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82020525
+mohrss_81862377,总账会计,陕西北松信息技术有限公司,西安市,0,title_non_it,标题命中明确非IT信号:会计,0,0,269,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81862377
+mohrss_81930236,客户经理,江阴恒曌信息科技有限公司,江阴市,0,title_non_it,标题命中明确非IT信号:客户经理,0,0,75,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81930236
+mohrss_81179442,工艺技术员,丰益高分子材料(连云港)有限公司,连云港市,0,body_ehs_context,"EHS信号占优（IT=1, EHS=3）",1,3,406,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81179442
+mohrss_80507861,信息管理员,广西中兴检业科技开发有限公司,南宁市,1,body_it_context,"IT信号占优（IT=8, EHS=0）",8,0,261,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=80507861
+mohrss_81836919,信息管理员,广西地凯科技有限公司,南宁市,1,body_it_context,"IT信号占优（IT=15, EHS=0）",15,0,493,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81836919
+mohrss_82026081,秩序维护员,西安大合瑞美物业管理有限公司,陕西省,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,334,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82026081
+mohrss_82020942,秩序维护员,西安大合瑞美物业管理有限公司,陕西省,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,334,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82020942
+mohrss_81862781,秩序维护员,西安大合瑞美物业管理有限公司,陕西省,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,334,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81862781
+mohrss_81829600,秩序维护员,西安大合瑞美物业管理有限公司,陕西省,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,334,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81829600
+mohrss_81742025,秩序维护员,西安大合瑞美物业管理有限公司,陕西省,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,334,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81742025
+mohrss_81795252,秩序维护员,西安大合瑞美物业管理有限公司,陕西省,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,334,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81795252
+mohrss_81660114,秩序维护员,西安大合瑞美物业管理有限公司,陕西省,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,334,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81660114
+mohrss_81653238,秩序维护员,西安大合瑞美物业管理有限公司,陕西省,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,334,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81653238
+mohrss_81687420,秩序维护员,西安大合瑞美物业管理有限公司,陕西省,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,334,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81687420
+mohrss_81936283,机械维修工,江苏永钢集团有限公司,张家港市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=1, EHS=3）",1,3,514,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81936283
+mohrss_81880870,助理工程师,浙江鼎港科技有限公司,浙江省,0,title_non_it,标题命中明确非IT信号:助理,0,0,90,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81880870
+mohrss_81715918,IT管培生,青蛙王子（福建）婴童护理用品有限公司,福州市,1,body_it_context,"IT信号占优（IT=2, EHS=0）",2,0,179,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81715918
+mohrss_81834245,制造部部长,安升重工有限公司,贵溪市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=1）",1,1,553,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81834245
+mohrss_81886239,档案管理员,西安炎鹏科技有限公司,陕西省,1,body_it_context,"IT信号占优（IT=2, EHS=0）",2,0,138,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81886239
+mohrss_81361433,机械维修工,江苏永钢集团有限公司,张家港市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=1, EHS=3）",1,3,394,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81361433
+mohrss_81949144,生产部副部长,沈阳新松医疗科技股份有限公司,沈阳市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=1）",1,1,140,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81949144
+mohrss_77685976,投融策划专员,广西中信恒泰工程顾问有限公司,南宁市,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,261,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77685976
+mohrss_81501156,行政人事经理,福建省武夷白鹭日用化工有限公司,莆田市,0,title_non_it,标题命中明确非IT信号:行政,0,0,797,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81501156
+mohrss_81855932,行政人事经理,福建省武夷白鹭日用化工有限公司,莆田市,0,title_non_it,标题命中明确非IT信号:行政,0,0,797,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81855932
+mohrss_81641881,行政人事经理,福建省武夷白鹭日用化工有限公司,莆田市,0,title_non_it,标题命中明确非IT信号:行政,0,0,797,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81641881
+mohrss_81856077,建筑商务经理,中建启鑫（福建）建设有限公司,莆田市,1,body_it_context,"IT信号占优（IT=2, EHS=0）",2,0,538,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81856077
+mohrss_81642006,建筑商务经理,中建启鑫（福建）建设有限公司,莆田市,1,body_it_context,"IT信号占优（IT=2, EHS=0）",2,0,538,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81642006
+mohrss_81966816,运维专员IT,仙鹤股份有限公司,浙江省,1,body_it_context,"IT信号占优（IT=4, EHS=0）",4,0,147,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81966816
+mohrss_81968440,AI产品经理,江西嘉宇智能科技有限公司,江西省,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,71,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81968440
+mohrss_81801174,信息化管理岗,中汽研汽车检验中心（呼伦贝尔）有限公司,呼伦贝尔市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=2, EHS=0）",2,0,397,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81801174
+mohrss_81908561,设备类工艺类,延锋彼欧（沈阳）汽车外饰系统有限公司,沈阳市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=1）",1,1,519,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81908561
+mohrss_82014535,政企客户经理,中智（安徽）科技服务有限公司,合肥市,0,title_non_it,标题命中明确非IT信号:客户经理,0,0,331,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82014535
+mohrss_77685847,软件测试工程师,广西网信信息技术有限公司,南宁市,1,title_strong_it,标题命中强IT/网安信号:测试工程师,0,0,446,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77685847
+mohrss_82006592,销售经理/主管,北京深睿博联科技有限责任公司,北京市,0,title_non_it,标题命中明确非IT信号:销售经理,0,0,128,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82006592
+mohrss_82016923,精益IT工程师,江苏纳福工业服务有限公司,江苏省,1,title_strong_it,标题命中强IT/网安信号:IT工程师,0,0,437,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82016923
+mohrss_81983839,IT咨询规划师,江苏数兑科技有限公司,江苏省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=0）",1,0,124,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81983839
+mohrss_81918550,DITC构架师,沈阳威创森科技有限公司,沈阳市,1,body_it_context,"无标题信号，正文IT证据充分（IT=3, EHS=0）",3,0,204,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81918550
+mohrss_81906513,DITC构架师,沈阳威创森科技有限公司,沈阳市,1,body_it_context,"无标题信号，正文IT证据充分（IT=3, EHS=0）",3,0,204,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81906513
+mohrss_81853754,文员计算机专业,包头稀土高新区益捷康儿童康复中心,包头市,1,title_strong_it,标题命中强IT/网安信号:计算机,0,0,453,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81853754
+mohrss_81909651,大客户销售经理,金蝶软件（中国）有限公司沈阳分公司,沈阳市,0,title_non_it,标题命中明确非IT信号:销售经理,0,0,391,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81909651
+mohrss_82007628,驻场运维,沈阳曦洋科技有限公司,辽宁省,1,title_strong_it,标题命中强IT/网安信号:驻场运维,0,0,41,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82007628
+mohrss_81876734,设备运维助理工程师,福建良瓷科技有限公司,福建省,0,title_non_it,标题命中明确非IT信号:助理,0,0,146,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81876734
+mohrss_81969980,城市照明项目运维助理,云南珠光实业集团有限公司,云南省,0,title_non_it,标题命中明确非IT信号:助理,0,0,223,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81969980
+mohrss_69322080,售前工程师,江苏翼企云数智科技有限公司,江苏省,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,416,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=69322080
+mohrss_76312978,售前工程师,江西嘉拓智能设备有限公司,江西省,0,too_short,正文少于 30 字，证据不足,0,0,26,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=76312978
+mohrss_81984242,售前工程师,无锡灵泛智能科技有限公司,江苏省,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,307,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81984242
+mohrss_82030739,售前工程师,内蒙古国创稀品科技有限公司,呼和浩特市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,62,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82030739
+mohrss_82030723,售前工程师,内蒙古国创稀品科技有限公司,呼和浩特市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,62,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82030723
+mohrss_82031260,售前工程师,内蒙古国创稀品科技有限公司,呼和浩特市,0,body_ehs_context,"EHS信号占优（IT=0, EHS=1）",0,1,279,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82031260
+mohrss_79247040,售前工程师,康明克斯（福建）机电设备有限公司,福建省,0,too_short,正文少于 30 字，证据不足,0,0,10,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=79247040
+mohrss_69973863,售后工程师,江苏麦斯铁机械有限公司,江苏省,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,39,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=69973863
+mohrss_82016905,售后工程师,势加透博洁净动力如皋有限公司,如皋市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,254,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82016905
+mohrss_80064618,售后工程师,江西深创达新能源发展有限公司,江西省,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,60,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=80064618
+mohrss_82026869,售后工程师,九征数字科技（西安）有限公司,陕西省,0,too_short,正文少于 30 字，证据不足,0,0,14,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82026869
+mohrss_81906395,售后工程师,沈阳隆基智能技术研究有限公司,沈阳市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,85,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81906395
+mohrss_81906393,售后工程师,沈阳隆基智能技术研究有限公司,沈阳市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,80,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81906393
+mohrss_81906522,售后工程师,沈阳隆基智能技术研究有限公司,沈阳市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,80,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81906522
+mohrss_81906524,售后工程师,沈阳隆基智能技术研究有限公司,沈阳市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,85,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81906524
+mohrss_81908636,售后工程师,沈阳隆基智能技术研究有限公司,沈阳市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,85,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81908636
+mohrss_81909162,售后工程师,沈阳隆基智能技术研究有限公司,沈阳市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,80,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81909162
+mohrss_81930855,售后工程师,苏州海顺包装材料有限公司,江苏省,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,214,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81930855
+mohrss_81931329,售后工程师,江苏湿美电气制造有限公司,江苏省,0,too_short,正文少于 30 字，证据不足,0,0,18,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81931329
+mohrss_81982107,售后工程师,安徽海巴机械工程有限公司,安庆市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,174,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81982107
+mohrss_81929911,视觉售后工程师,无锡精质视觉科技有限公司,江苏省,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,221,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81929911
+mohrss_81883878,美的售后工程师,无锡市洁出亿家电子商务有限公司,江苏省,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,455,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81883878
+mohrss_81547115,空压机售后工程师,赣州迅捷机电有限公司,江西省,0,body_ehs_context,"EHS信号占优（IT=0, EHS=2）",0,2,771,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81547115
+mohrss_81980773,波峰焊售后工程师,安徽安叶锡材有限公司,滁州市,0,too_short,正文少于 30 字，证据不足,0,0,21,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81980773
+mohrss_81981512,售后工程师（4名）,海瑞恩自动化科技（合肥）有限公司,合肥市,0,body_ehs_context,"EHS信号占优（IT=0, EHS=1）",0,1,170,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81981512
+mohrss_81965146,吊挂安装售后工程师,浙江中捷缝纫科技有限公司,玉环市,0,body_ehs_context,"EHS信号占优（IT=1, EHS=1）",1,1,124,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81965146
+mohrss_82008243,医疗器械售后工程师,福建德泽众腾健康管理有限公司,福建省,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,75,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82008243
+mohrss_81962403,海外/国内售后工程师,安徽永成电子机械技术有限公司,六安市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,83,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81962403
+mohrss_80762721,其他生产制造及有关人员,福建亿松机械有限公司,福建省,0,too_short,正文少于 30 字，证据不足,0,0,21,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=80762721
+mohrss_81858593,电气售后工程师（可接受学徒）,陕西永益辰企业管理有限公司,陕西省,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=0）",0,0,51,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81858593
+mohrss_82022124,电气售后工程师（可接受学徒）,陕西永益辰企业管理有限公司,陕西省,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=0）",0,0,51,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82022124
+mohrss_82016985,电气售后工程师（可接受学徒）,陕西永益辰企业管理有限公司,陕西省,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=0）",0,0,51,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82016985
+mohrss_79063791,会计,广西智天德工程咨询有限公司,南宁市,0,title_non_it,标题命中明确非IT信号:会计,0,0,257,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=79063791
+mohrss_81882399,普工,浙江辰信户外用品有限公司,临海市,0,title_non_it,标题命中明确非IT信号:普工,0,0,89,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81882399
+mohrss_81967219,电工,江苏奥瑞金包装有限公司,宜兴市,0,title_non_it,标题命中明确非IT信号:电工,0,0,299,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81967219
+mohrss_80387413,技术员,安徽华菱西厨装备股份有限公司,马鞍山市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,266,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=80387413
+mohrss_81983745,设计师,南通海景船舶装饰有限公司,江苏省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=1）",0,1,258,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81983745
+mohrss_76980427,质检员,南昌雨露实验器材有限公司,江西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=1）",0,1,224,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=76980427
+mohrss_81947242,工程师,梧州市鸿图精密压铸有限公司,梧州市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,80,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81947242
+mohrss_81883841,采购员,美勒森家居科技有限公司,海安市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=0）",0,0,314,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81883841
+mohrss_71901881,技术生,南京三超新材料股份有限公司,江苏省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=0）",0,0,351,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=71901881
+mohrss_71297634,工艺员,美亚药业海安有限公司,海安市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=0）",0,0,266,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=71297634
+mohrss_81968522,机修工,江西德璟材料科技有限公司,江西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=2）",0,2,185,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81968522
+mohrss_77687297,设计师,广西思科建筑工程有限公司,南宁市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=8）",0,8,578,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77687297
+mohrss_81949140,技术员,沈阳金晨伟业冷暖设备有限公司,沈阳市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,72,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81949140
+mohrss_81948850,技术员,沈阳金晨伟业冷暖设备有限公司,沈阳市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,72,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81948850
+mohrss_81529794,外贸员,赣州能之光新材料有限公司,江西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=1）",1,1,234,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81529794
+mohrss_81882094,技术员,浙江协济齿轮有限公司,浙江省,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,108,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81882094
+mohrss_81982289,安装工,利欧集团浙江泵业有限公司,温岭市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=0）",0,0,296,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81982289
+mohrss_81776840,DSR,芜湖市平骏汽车用品有限公司,芜湖市,1,body_it_context,"无标题信号，正文IT证据充分（IT=3, EHS=0）",3,0,181,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81776840
+mohrss_81966133,技术员,浙江酷泓机械科技有限公司,浙江省,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,315,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81966133
+mohrss_81880246,技术员,台州市云程仪表有限公司,浙江省,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,170,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81880246
+mohrss_81931417,设计员,吴江变压器有限公司,江苏省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=2）",0,2,282,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81931417
+mohrss_81964592,绑线工,浙江春华电机科技有限公司,临海市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=0）",0,0,84,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81964592
+mohrss_81966698,氩弧焊,浙江大鹏机械有限公司,温岭市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=0）",0,0,278,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81966698
+mohrss_81929292,技术员,上海爱森思压缩机有限公司,上海市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,201,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81929292
+mohrss_81967235,装配电工,台励福智能科技（无锡）有限公司,江苏省,0,title_non_it,标题命中明确非IT信号:电工,0,0,342,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81967235
+mohrss_82016340,配色学徒,安徽今希新材料技术有限公司,安庆市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=0）",0,0,314,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82016340
+mohrss_82016347,配色学徒,安徽今希新材料技术有限公司,安庆市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=0）",0,0,314,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82016347
+mohrss_82016345,设备经理,安庆市康明纳包装有限公司,安庆市,0,body_ehs_context,"EHS信号占优（IT=0, EHS=1）",0,1,460,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82016345
+mohrss_82016361,设备经理,安庆市康明纳包装有限公司,安庆市,0,body_ehs_context,"EHS信号占优（IT=0, EHS=1）",0,1,460,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82016361
+mohrss_82029575,产品研发,山山茶茶餐饮管理（云南）有限公司,云南省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=0）",0,0,147,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82029575
+mohrss_81883109,工装夹具,新界泵业（浙江）有限公司,温岭市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=0）",0,0,112,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81883109
+mohrss_81480385,研发人员,美亚药业海安有限公司,海安市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=1）",0,1,354,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81480385
+mohrss_81968896,机修岗位,江西德璟材料科技有限公司,江西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=2）",0,2,218,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81968896
+mohrss_81631110,销售经理,江西鑫美光学有限公司,江西省,0,title_non_it,标题命中明确非IT信号:销售经理,0,0,277,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81631110
+mohrss_77686960,销售助理,中国人寿保险股份有限公司南宁市双拥路支公司江南营销服务部,南宁市,0,title_non_it,标题命中明确非IT信号:助理,0,0,331,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77686960
+mohrss_77683089,标书专员,广西南宝特电气制造有限公司,南宁市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,240,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77683089
+mohrss_79064714,技术总工,广西宏发重工机械有限公司,南宁市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=0）",0,0,481,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=79064714
+mohrss_80472131,设计助理,江苏碧浪水科技有限公司,贵州省,0,title_non_it,标题命中明确非IT信号:助理,0,0,364,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=80472131
+mohrss_80413313,设计助理,江苏碧浪水科技有限公司,江苏省,0,title_non_it,标题命中明确非IT信号:助理,0,0,264,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=80413313
+mohrss_81885347,销售经理,苏州奥弗斯莱特光电科技有限公司,昆山市,0,title_non_it,标题命中明确非IT信号:销售经理,0,0,394,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81885347
+mohrss_82027041,机电技师,陕西兴弘智迪汽车销售服务有限公司,陕西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=1）",0,1,305,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82027041
+mohrss_82027040,机电技师,陕西兴弘智迪汽车销售服务有限公司,陕西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=1）",0,1,295,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82027040
+mohrss_82021902,机电技师,陕西兴弘智迪汽车销售服务有限公司,陕西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=1）",0,1,305,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82021902
+mohrss_82021901,机电技师,陕西兴弘智迪汽车销售服务有限公司,陕西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=1）",0,1,295,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=82021901
+mohrss_81863684,机电技师,陕西兴弘智迪汽车销售服务有限公司,陕西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=1）",0,1,305,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81863684
+mohrss_81863683,机电技师,陕西兴弘智迪汽车销售服务有限公司,陕西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=1）",0,1,295,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81863683
+mohrss_81830701,机电技师,陕西兴弘智迪汽车销售服务有限公司,陕西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=1）",0,1,305,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81830701
+mohrss_81830700,机电技师,陕西兴弘智迪汽车销售服务有限公司,陕西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=1）",0,1,295,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81830700
+mohrss_81743093,机电技师,陕西兴弘智迪汽车销售服务有限公司,陕西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=1）",0,1,305,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81743093
+mohrss_81743092,机电技师,陕西兴弘智迪汽车销售服务有限公司,陕西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=1）",0,1,295,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81743092
+mohrss_81796445,机电技师,陕西兴弘智迪汽车销售服务有限公司,陕西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=1）",0,1,295,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81796445
+mohrss_81796446,机电技师,陕西兴弘智迪汽车销售服务有限公司,陕西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=1）",0,1,305,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81796446
+mohrss_81688547,机电技师,陕西兴弘智迪汽车销售服务有限公司,陕西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=1）",0,1,295,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81688547
+mohrss_81688548,机电技师,陕西兴弘智迪汽车销售服务有限公司,陕西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=1）",0,1,305,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81688548
+mohrss_81661338,机电技师,陕西兴弘智迪汽车销售服务有限公司,陕西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=1）",0,1,305,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81661338
+mohrss_81661337,机电技师,陕西兴弘智迪汽车销售服务有限公司,陕西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=1）",0,1,295,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81661337
+mohrss_81654462,机电技师,陕西兴弘智迪汽车销售服务有限公司,陕西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=1）",0,1,305,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81654462
+mohrss_81654461,机电技师,陕西兴弘智迪汽车销售服务有限公司,陕西省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=1）",0,1,295,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81654461
+mohrss_79867926,销售经理,江苏康北新材料有限公司,江苏省,0,title_non_it,标题命中明确非IT信号:销售经理,0,0,154,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=79867926
+mohrss_81981557,产品经理,中科恒研智能科技有限公司,合肥市,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,115,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81981557
+mohrss_81981500,产品经理,中科恒研智能科技有限公司,合肥市,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,115,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81981500
+mohrss_81981562,产品经理,中科恒研智能科技有限公司,合肥市,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,115,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81981562
+mohrss_81981578,产品经理,中科恒研智能科技有限公司,合肥市,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,115,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81981578
+mohrss_81981573,产品经理,中科恒研智能科技有限公司,合肥市,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,115,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81981573
+mohrss_81981568,产品经理,中科恒研智能科技有限公司,合肥市,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,115,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81981568
+mohrss_81973422,研发专员,内蒙古维聪乳业有限公司,赤峰市,1,body_it_weak,"仅有弱IT证据（IT=1, EHS=0）",1,0,794,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81973422
+mohrss_81863829,消防维保,延安市人众人力资源开发有限责任公司,陕西省,0,title_non_it,标题命中明确非IT信号:消防,0,0,171,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81863829
+mohrss_81909522,钣金设计,沈阳顶峰机电有限公司,沈阳市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=0）",0,0,132,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81909522
+mohrss_81948581,钣金设计,沈阳顶峰机电有限公司,沈阳市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=0）",0,0,132,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81948581
+mohrss_81907266,钣金设计,沈阳顶峰机电有限公司,沈阳市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=0）",0,0,132,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81907266
+mohrss_81901907,货梯专家,沈阳远大智能工业集团股份有限公司,沈阳市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=0）",0,0,306,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81901907
+mohrss_81901916,技术部长,沈阳度维科技开发有限公司,沈阳市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=0）",0,0,272,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81901916
+mohrss_81984222,销售经理,无锡灵泛智能科技有限公司,江苏省,0,title_non_it,标题命中明确非IT信号:销售经理,0,0,307,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81984222
+mohrss_81880817,技术经理,浙江展祥科技有限公司,浙江省,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,484,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81880817
+mohrss_81930825,模具制图,苏州帝华精密五金有限公司,江苏省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=1, EHS=0）",1,0,851,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81930825
+mohrss_81880842,注塑机修,台州市中联电器有限公司,浙江省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=0）",0,0,101,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81880842
+mohrss_81966032,分切普工,台州市汇彩包装材料有限公司,临海市,0,title_non_it,标题命中明确非IT信号:普工,0,0,84,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81966032
+mohrss_81881110,技术总监,浙江方鑫机电有限公司,温岭市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=0）",0,0,600,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81881110
+mohrss_81881117,技术总监,浙江方鑫机电有限公司,温岭市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=0）",0,0,600,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81881117
+mohrss_81881114,技术总监,浙江方鑫机电有限公司,温岭市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=0）",0,0,600,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81881114
+mohrss_81882398,组装普工,浙江辰信户外用品有限公司,临海市,0,title_non_it,标题命中明确非IT信号:普工,0,0,89,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81882398
+mohrss_81964476,车间经理,台州市方寸模具有限公司,临海市,0,body_ehs_context,"EHS信号占优（IT=0, EHS=1）",0,1,269,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81964476
+mohrss_81881106,技术总监,浙江新界泵业有限公司,温岭市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=0）",0,0,600,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81881106
+mohrss_81881101,技术总监,浙江新界泵业有限公司,温岭市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=0）",0,0,600,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81881101
+mohrss_81967273,数控立车,无锡格瑞斯精密机械有限公司,江苏省,0,no_signal,"标题与正文均无足够IT/网安信号（IT=2, EHS=0）",2,0,176,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81967273
+mohrss_81902580,研发部长,辽宁中军翼无人机科技有限公司,沈阳市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=1）",0,1,249,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81902580
+mohrss_81783164,内容运营,内蒙古词元科技有限公司,呼和浩特市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=0）",0,0,41,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81783164
+mohrss_81918875,技术支持,东北制药集团辽宁生物医药有限公司,沈阳市,0,ambiguous_insufficient,"歧义标题且证据不足（IT=0, EHS=0, cyber=0）",0,0,67,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81918875
+mohrss_81909371,电梯维保,沈阳僖桐物业管理有限公司,沈阳市,0,no_signal,"标题与正文均无足够IT/网安信号（IT=0, EHS=2）",0,2,84,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81909371
+mohrss_81153858,机械工程师,南通中力科技有限公司,海安市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=1）",0,1,186,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81153858
+mohrss_81502340,机械技术员,安徽中基电池箔科技有限公司,淮北市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=1）",0,1,69,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81502340
+mohrss_81502360,机械技术员,安徽中基电池箔科技有限公司,淮北市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=1）",0,1,69,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81502360
+mohrss_81502357,机械技术员,安徽中基电池箔科技有限公司,淮北市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=1）",0,1,69,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81502357
+mohrss_81502349,机械技术员,安徽中基电池箔科技有限公司,淮北市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=1）",0,1,69,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81502349
+mohrss_81411163,中级注册安全工程师,江苏江南实业集团有限公司,江苏省,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=9）",0,9,792,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81411163
+mohrss_77683922,采矿地质勘探工程师,广西瑞安安全检验有限公司,南宁市,0,body_ehs_context,"EHS信号占优（IT=0, EHS=4）",0,4,333,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=77683922
+mohrss_81835322,安全专员（赣锋锂业）,江西鸿卓人力资源有限公司,江西省,0,body_ehs_context,"EHS信号占优（IT=0, EHS=3）",0,3,164,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81835322
+mohrss_81967025,环境/健康/安全经理,徐州华旭安全检测评价有限公司,江苏省,0,body_ehs_context,"EHS信号占优（IT=0, EHS=3）",0,3,269,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81967025
+mohrss_81936433,环境/健康/安全经理,徐州华旭安全检测评价有限公司,贵州省,0,body_ehs_context,"EHS信号占优（IT=0, EHS=3）",0,3,334,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81936433
+mohrss_81887396,安环主管（联锴化学）,江西卓恒人力资源有限公司,江西省,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=4）",0,4,198,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81887396
+mohrss_78526753,环境/健康/安全工程师,江苏生益特种材料有限公司,江苏省,0,body_ehs_context,"EHS信号占优（IT=0, EHS=9）",0,9,262,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=78526753
+mohrss_81901714,注册安全工程师（主管）,阜新睿光氟化学有限公司,沈阳市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=4）",0,4,112,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81901714
+mohrss_81948764,注册安全工程师（主管）,阜新睿光氟化学有限公司,沈阳市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=4）",0,4,112,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81948764
+mohrss_81948751,注册安全工程师（化工）,阜新睿光氟化学有限公司,辽宁省,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=4）",0,4,114,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81948751
+mohrss_81948330,注册安全工程师（化工）,阜新睿光氟化学有限公司,辽宁省,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=4）",0,4,114,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81948330
+mohrss_81948343,注册安全工程师（主管）,阜新睿光氟化学有限公司,沈阳市,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=4）",0,4,112,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81948343
+mohrss_81976944,注册安全工程师（化工）,阜新睿光氟化学有限公司,辽宁省,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=4）",0,4,114,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81976944
+mohrss_81916612,注册安全工程师（化工）,阜新睿光氟化学有限公司,辽宁省,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=4）",0,4,114,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81916612
+mohrss_81885704,环境/健康/安全工程师,江苏威腾电力科技有限公司,江苏省,0,too_short,正文少于 30 字，证据不足,0,0,16,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81885704
+mohrss_81535249,安全工程师（半导体项目）,内蒙古大全新能源有限公司,包头市,0,body_ehs_context,"EHS信号占优（IT=0, EHS=8）",0,8,407,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81535249
+mohrss_81905315,中级注册安全工程师（化工类）,辽宁镁高镁冶金科技发展有限公司,辽宁省,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=1）",0,1,66,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81905315
+mohrss_81994131,中级注册安全工程师（化工类）,辽宁镁高镁冶金科技发展有限公司,辽宁省,0,title_ehs,"标题属EHS/物理工种且IT证据不足（IT=0, EHS=1）",0,1,66,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81994131
+mohrss_81825331,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1132,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81825331
+mohrss_81825326,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1143,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81825326
+mohrss_81825333,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1054,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81825333
+mohrss_81825332,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1130,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81825332
+mohrss_81825320,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,787,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81825320
+mohrss_81738011,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1132,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81738011
+mohrss_81738001,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1130,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81738001
+mohrss_81738000,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1131,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81738000
+mohrss_81738009,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1127,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81738009
+mohrss_81738002,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1132,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81738002
+mohrss_81738003,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1130,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81738003
+mohrss_81738004,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1054,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81738004
+mohrss_81737999,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1132,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81737999
+mohrss_81737998,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,892,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81737998
+mohrss_81790945,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1130,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81790945
+mohrss_81790944,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1131,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81790944
+mohrss_81790937,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,909,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81790937
+mohrss_81790936,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,909,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81790936
+mohrss_81790941,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,1143,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81790941
+mohrss_81790938,企业专职消防员,陕西鑫峰正达消防安全服务有限公司,陕西省,0,title_non_it,标题命中明确非IT信号:专职消防,0,0,891,http://job.mohrss.gov.cn/cjobs/jobinfolist/cb21/showgw?id=81790938

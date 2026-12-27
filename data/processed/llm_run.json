@@ -1,0 +1,5 @@
+{
+  "status": "skipped",
+  "reason": "[ollama] 无法连接 Ollama 服务(http://127.0.0.1:11434)：HTTPConnectionPool(host='127.0.0.1', port=11434): Max retries exceeded with url: /api/tags (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=11434): Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。\"))。请先安装并启动 Ollama。 ; [openai_compatible] 未检测到 API Key（设置环境变量 OPENAI_API_KEY / DEEPSEEK_API_KEY） ; [transformers] 未安装 transformers",
+  "hint": "安装 Ollama 后执行 ollama pull qwen2.5:7b-instruct，再重跑本步骤；或在 config/model.yaml 配置 OpenAI 兼容 API。"
+}

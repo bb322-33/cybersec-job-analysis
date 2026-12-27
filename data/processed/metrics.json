@@ -1,0 +1,132 @@
+{
+  "regex": {
+    "n_gold_jds": 237,
+    "n_gold_skill_rows": 6858,
+    "predictor": "regex_v1",
+    "overall": {
+      "precision": 0.9111,
+      "recall": 0.7931,
+      "f1": 0.848,
+      "tp": 5439,
+      "fp": 531,
+      "fn": 1419
+    },
+    "per_category": {
+      "二进制/逆向/研究": {
+        "precision": 0.9943,
+        "recall": 0.7172,
+        "f1": 0.8333,
+        "tp": 175,
+        "fp": 1,
+        "fn": 69
+      },
+      "认证证书": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 626,
+        "fp": 0,
+        "fn": 0
+      },
+      "云与容器安全": {
+        "precision": 1.0,
+        "recall": 0.3563,
+        "f1": 0.5254,
+        "tp": 62,
+        "fp": 0,
+        "fn": 112
+      },
+      "等保合规与治理": {
+        "precision": 0.9817,
+        "recall": 0.8025,
+        "f1": 0.8831,
+        "tp": 321,
+        "fp": 6,
+        "fn": 79
+      },
+      "开发/数据/AI": {
+        "precision": 0.9056,
+        "recall": 0.7755,
+        "f1": 0.8355,
+        "tp": 729,
+        "fp": 76,
+        "fn": 211
+      },
+      "网络基础": {
+        "precision": 0.9443,
+        "recall": 0.9484,
+        "f1": 0.9464,
+        "tp": 441,
+        "fp": 26,
+        "fn": 24
+      },
+      "渗透与攻防": {
+        "precision": 0.9856,
+        "recall": 0.7954,
+        "f1": 0.8803,
+        "tp": 754,
+        "fp": 11,
+        "fn": 194
+      },
+      "安全通用能力": {
+        "precision": 0.752,
+        "recall": 0.8202,
+        "f1": 0.7846,
+        "tp": 1049,
+        "fp": 346,
+        "fn": 230
+      },
+      "安全运营/SOC": {
+        "precision": 1.0,
+        "recall": 0.6844,
+        "f1": 0.8126,
+        "tp": 245,
+        "fp": 0,
+        "fn": 113
+      },
+      "软技能": {
+        "precision": 1.0,
+        "recall": 0.6255,
+        "f1": 0.7696,
+        "tp": 521,
+        "fp": 0,
+        "fn": 312
+      },
+      "系统与运维": {
+        "precision": 0.8881,
+        "recall": 0.8731,
+        "f1": 0.8805,
+        "tp": 516,
+        "fp": 65,
+        "fn": 75
+      }
+    },
+    "error_type_counts": [
+      {
+        "direction": "FN",
+        "error_type": "gold_no_surface_or_normalization_gap",
+        "n": 1319
+      },
+      {
+        "direction": "FN",
+        "error_type": "implicit_semantic_gap",
+        "n": 100
+      },
+      {
+        "direction": "FP",
+        "error_type": "gold_boundary_or_ambiguous_match",
+        "n": 531
+      }
+    ]
+  },
+  "llm": null,
+  "fields": {
+    "n": 237,
+    "city_accuracy": 1.0,
+    "education_accuracy": 1.0,
+    "experience_accuracy": 1.0,
+    "role_family_accuracy": 1.0,
+    "salary_min_mae_k": 0.0,
+    "salary_within_2k_ratio": 1.0
+  }
+}

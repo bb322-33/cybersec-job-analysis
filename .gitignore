@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# 运行日志与缓存
+logs/*
+!logs/.gitkeep
+data/interim/http_cache/
+data/interim/llm_raw/*
+!data/interim/llm_raw/.gitkeep
+data/interim/*.log
+
+# 原始采集数据：mohrss 原始 JSONL 的 JD 正文中可能含未脱敏的单位联系方式，
+# 仅本地保留用于复现/审计；仓库只发布经清洗脱敏后的 data/processed 数据。
+# 如需公开原始数据，请先逐字段复核并自行确认网站许可，再手动 git add -f。
+data/raw/*
+!data/raw/.gitkeep
+
+# 外部下载的原始数据集（体积大、许可可能不允许再分发；保留目录与说明）
+data/external/*
+!data/external/.gitkeep
+!data/external/README.md
+
+# 模型权重
+models/
+*.gguf
+*.safetensors
+
+# 敏感信息与本地环境
+.env
+.env.*
+!.env.example
+
+# 系统/IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

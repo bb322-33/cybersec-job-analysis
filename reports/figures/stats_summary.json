@@ -1,0 +1,705 @@
+{
+  "corpus": "all",
+  "generated_at": "2026-12-27T13:49:51",
+  "n_jds": 516,
+  "n_synthetic": 237,
+  "n_real": 279,
+  "sources": {
+    "site_mohrss": 275,
+    "synthetic": 237,
+    "demo_fixture": 2,
+    "demo_fixture_html": 2
+  },
+  "skill_source": "regex_baseline",
+  "n_unique_skills": 145,
+  "n_skill_mentions": 6735,
+  "role_distribution": [
+    {
+      "name": "网络工程/数通",
+      "value": 84
+    },
+    {
+      "name": "IT运维/技术支持",
+      "value": 74
+    },
+    {
+      "name": "软件开发/算法/数据",
+      "value": 72
+    },
+    {
+      "name": "安全运营/SOC",
+      "value": 66
+    },
+    {
+      "name": "渗透测试/攻防",
+      "value": 48
+    },
+    {
+      "name": "等保合规/治理",
+      "value": 45
+    },
+    {
+      "name": "AI/数据安全(新兴)",
+      "value": 36
+    },
+    {
+      "name": "安全开发/DevSecOps",
+      "value": 31
+    },
+    {
+      "name": "其他/未分类",
+      "value": 22
+    },
+    {
+      "name": "安全研究/二进制",
+      "value": 19
+    },
+    {
+      "name": "云安全",
+      "value": 19
+    }
+  ],
+  "city_top15": [
+    {
+      "name": "江苏省",
+      "value": 49
+    },
+    {
+      "name": "南宁市",
+      "value": 43
+    },
+    {
+      "name": "深圳",
+      "value": 39
+    },
+    {
+      "name": "北京",
+      "value": 32
+    },
+    {
+      "name": "江西省",
+      "value": 32
+    },
+    {
+      "name": "杭州",
+      "value": 31
+    },
+    {
+      "name": "上海",
+      "value": 31
+    },
+    {
+      "name": "沈阳市",
+      "value": 20
+    },
+    {
+      "name": "广州",
+      "value": 18
+    },
+    {
+      "name": "成都",
+      "value": 16
+    },
+    {
+      "name": "陕西省",
+      "value": 16
+    },
+    {
+      "name": "南京",
+      "value": 14
+    },
+    {
+      "name": "重庆",
+      "value": 14
+    },
+    {
+      "name": "北京市",
+      "value": 13
+    },
+    {
+      "name": "上海市",
+      "value": 12
+    }
+  ],
+  "education_distribution": [
+    {
+      "name": "本科",
+      "value": 274
+    },
+    {
+      "name": "硕士",
+      "value": 90
+    },
+    {
+      "name": "大专",
+      "value": 88
+    },
+    {
+      "name": "未知",
+      "value": 36
+    },
+    {
+      "name": "中专/高中",
+      "value": 22
+    },
+    {
+      "name": "博士",
+      "value": 6
+    }
+  ],
+  "experience_distribution": [
+    {
+      "name": "未知",
+      "value": 173
+    },
+    {
+      "name": "3-5年",
+      "value": 115
+    },
+    {
+      "name": "1-3年",
+      "value": 113
+    },
+    {
+      "name": "5-10年",
+      "value": 47
+    },
+    {
+      "name": "应届/实习",
+      "value": 43
+    },
+    {
+      "name": "1年以内",
+      "value": 13
+    },
+    {
+      "name": "10年以上",
+      "value": 12
+    }
+  ],
+  "salary_overall": {
+    "median_k_month": 10.0,
+    "mean_k_month": 12.5,
+    "p25_k": 5.0,
+    "p75_k": 16.5,
+    "n_with_salary": 516,
+    "n_lower_bound_only": 243,
+    "note": "政府站部分岗位仅公布薪资下限（X元以上），其下限值被保守地作为中点参与统计"
+  },
+  "salary_by_role": {
+    "count": {
+      "AI/数据安全(新兴)": 36,
+      "云安全": 19,
+      "等保合规/治理": 45,
+      "安全开发/DevSecOps": 31,
+      "IT运维/技术支持": 74,
+      "网络工程/数通": 84,
+      "other": 22,
+      "渗透测试/攻防": 48,
+      "安全研究/二进制": 19,
+      "安全运营/SOC": 66,
+      "软件开发/算法/数据": 72
+    },
+    "median": {
+      "AI/数据安全(新兴)": 14.5,
+      "云安全": 17.0,
+      "等保合规/治理": 11.5,
+      "安全开发/DevSecOps": 16.5,
+      "IT运维/技术支持": 5.5,
+      "网络工程/数通": 6.0,
+      "other": 5.0,
+      "渗透测试/攻防": 16.5,
+      "安全研究/二进制": 16.5,
+      "安全运营/SOC": 15.2,
+      "软件开发/算法/数据": 8.0
+    },
+    "mean": {
+      "AI/数据安全(新兴)": 14.4,
+      "云安全": 18.8,
+      "等保合规/治理": 14.6,
+      "安全开发/DevSecOps": 20.1,
+      "IT运维/技术支持": 6.1,
+      "网络工程/数通": 10.0,
+      "other": 6.3,
+      "渗透测试/攻防": 17.6,
+      "安全研究/二进制": 19.9,
+      "安全运营/SOC": 16.1,
+      "软件开发/算法/数据": 8.2
+    }
+  },
+  "top_skills": [
+    {
+      "skill_name": "网络安全基础",
+      "doc_count": 292,
+      "category": "security"
+    },
+    {
+      "skill_name": "沟通表达",
+      "doc_count": 234,
+      "category": "soft"
+    },
+    {
+      "skill_name": "Python",
+      "doc_count": 186,
+      "category": "devai"
+    },
+    {
+      "skill_name": "安全运营",
+      "doc_count": 157,
+      "category": "security"
+    },
+    {
+      "skill_name": "Linux",
+      "doc_count": 150,
+      "category": "sysops"
+    },
+    {
+      "skill_name": "团队协作",
+      "doc_count": 141,
+      "category": "soft"
+    },
+    {
+      "skill_name": "文档撰写",
+      "doc_count": 135,
+      "category": "soft"
+    },
+    {
+      "skill_name": "CISP",
+      "doc_count": 126,
+      "category": "cert"
+    },
+    {
+      "skill_name": "责任心",
+      "doc_count": 110,
+      "category": "soft"
+    },
+    {
+      "skill_name": "等级保护2.0",
+      "doc_count": 109,
+      "category": "security"
+    },
+    {
+      "skill_name": "安全基线核查",
+      "doc_count": 102,
+      "category": "security"
+    },
+    {
+      "skill_name": "SQL",
+      "doc_count": 98,
+      "category": "devai"
+    },
+    {
+      "skill_name": "攻防演练",
+      "doc_count": 96,
+      "category": "security"
+    },
+    {
+      "skill_name": "大语言模型",
+      "doc_count": 96,
+      "category": "devai"
+    },
+    {
+      "skill_name": "TCP/IP协议栈",
+      "doc_count": 95,
+      "category": "network"
+    },
+    {
+      "skill_name": "学习能力",
+      "doc_count": 85,
+      "category": "soft"
+    },
+    {
+      "skill_name": "SQL注入",
+      "doc_count": 78,
+      "category": "pentest"
+    },
+    {
+      "skill_name": "Java",
+      "doc_count": 77,
+      "category": "devai"
+    },
+    {
+      "skill_name": "内网渗透",
+      "doc_count": 76,
+      "category": "pentest"
+    },
+    {
+      "skill_name": "安全审计",
+      "doc_count": 73,
+      "category": "compliance"
+    },
+    {
+      "skill_name": "代码审计",
+      "doc_count": 72,
+      "category": "security"
+    },
+    {
+      "skill_name": "Go",
+      "doc_count": 72,
+      "category": "devai"
+    },
+    {
+      "skill_name": "防火墙技术",
+      "doc_count": 70,
+      "category": "network"
+    },
+    {
+      "skill_name": "Shell脚本",
+      "doc_count": 69,
+      "category": "sysops"
+    },
+    {
+      "skill_name": "应急响应",
+      "doc_count": 68,
+      "category": "security"
+    },
+    {
+      "skill_name": "抗压能力",
+      "doc_count": 68,
+      "category": "soft"
+    },
+    {
+      "skill_name": "AI智能体",
+      "doc_count": 65,
+      "category": "devai"
+    },
+    {
+      "skill_name": "CVE漏洞复现",
+      "doc_count": 63,
+      "category": "pentest"
+    },
+    {
+      "skill_name": "漏洞管理",
+      "doc_count": 62,
+      "category": "security"
+    },
+    {
+      "skill_name": "RAG检索增强",
+      "doc_count": 61,
+      "category": "devai"
+    }
+  ],
+  "category_distribution": [
+    {
+      "name": "安全通用能力",
+      "value": 1573
+    },
+    {
+      "name": "开发/数据/AI",
+      "value": 909
+    },
+    {
+      "name": "渗透与攻防",
+      "value": 788
+    },
+    {
+      "name": "软技能",
+      "value": 773
+    },
+    {
+      "name": "认证证书",
+      "value": 656
+    },
+    {
+      "name": "系统与运维",
+      "value": 631
+    },
+    {
+      "name": "网络基础",
+      "value": 549
+    },
+    {
+      "name": "等保合规与治理",
+      "value": 346
+    },
+    {
+      "name": "安全运营/SOC",
+      "value": 248
+    },
+    {
+      "name": "二进制/逆向/研究",
+      "value": 200
+    },
+    {
+      "name": "云与容器安全",
+      "value": 62
+    }
+  ],
+  "skill_clusters": {
+    "0": [
+      "网络安全基础",
+      "沟通表达",
+      "Python",
+      "安全运营",
+      "Linux"
+    ],
+    "1": [
+      "机器学习",
+      "深度学习",
+      "OWASP LLM Top10",
+      "Prompt工程",
+      "DLP",
+      "云计算基础",
+      "MySQL",
+      "阿里云",
+      "AWS",
+      "HCIE-Security",
+      "云原生安全平台",
+      "云安全配置管理",
+      "华为云",
+      "安全组与网络ACL",
+      "CEH"
+    ],
+    "2": [
+      "学习能力",
+      "威胁情报",
+      "EDR",
+      "YARA规则",
+      "C/C++",
+      "IDA Pro",
+      "二进制漏洞挖掘",
+      "汇编语言",
+      "Fuzzing",
+      "Ghidra",
+      "x64dbg",
+      "漏洞利用开发",
+      "脱壳分析"
+    ],
+    "3": [
+      "文档撰写",
+      "责任心",
+      "CCSK",
+      "数据安全",
+      "个人信息保护法",
+      "数据分类分级",
+      "数据安全法",
+      "CISA",
+      "隐私合规",
+      "风险评估",
+      "ISO27001",
+      "安全整改",
+      "等保测评",
+      "NIST CSF",
+      "差距分析"
+    ],
+    "4": [
+      "SQL",
+      "攻防演练",
+      "SQL注入",
+      "Java",
+      "内网渗透",
+      "Go",
+      "代码审计",
+      "CVE漏洞复现",
+      "渗透测试",
+      "红队评估",
+      "OSCP",
+      "漏洞扫描",
+      "Burp Suite",
+      "CISP-PTE",
+      "Metasploit"
+    ],
+    "5": [
+      "团队协作",
+      "CISP",
+      "等级保护2.0",
+      "TCP/IP协议栈",
+      "安全审计",
+      "Shell脚本",
+      "应急响应",
+      "抗压能力",
+      "HCIP-Security",
+      "DNS",
+      "Security+",
+      "SOAR",
+      "SIEM",
+      "MITRE ATT&CK",
+      "CISP-IRE"
+    ],
+    "6": [
+      "安全基线核查",
+      "大语言模型",
+      "AI智能体",
+      "漏洞管理",
+      "RAG检索增强",
+      "Docker",
+      "Kubernetes",
+      "自动化运维",
+      "Git",
+      "LangChain",
+      "DAST",
+      "SAST",
+      "CISSP"
+    ],
+    "7": [
+      "防火墙技术",
+      "IDS/IPS",
+      "路由与交换",
+      "身份与访问管理",
+      "无线网络",
+      "CCNA",
+      "CCNP",
+      "软考信息安全工程师",
+      "VPN",
+      "Windows Server",
+      "PowerShell",
+      "VLAN",
+      "Ansible",
+      "BGP",
+      "NAT"
+    ]
+  },
+  "cluster_silhouette": 0.376,
+  "cooccurrence_top18": [
+    "网络安全基础",
+    "沟通表达",
+    "Python",
+    "安全运营",
+    "Linux",
+    "团队协作",
+    "文档撰写",
+    "CISP",
+    "责任心",
+    "等级保护2.0",
+    "安全基线核查",
+    "SQL",
+    "攻防演练",
+    "大语言模型",
+    "TCP/IP协议栈",
+    "学习能力",
+    "SQL注入",
+    "Java"
+  ],
+  "metrics": {
+    "regex": {
+      "n_gold_jds": 237,
+      "n_gold_skill_rows": 6858,
+      "predictor": "regex_v1",
+      "overall": {
+        "precision": 0.9111,
+        "recall": 0.7931,
+        "f1": 0.848,
+        "tp": 5439,
+        "fp": 531,
+        "fn": 1419
+      },
+      "per_category": {
+        "二进制/逆向/研究": {
+          "precision": 0.9943,
+          "recall": 0.7172,
+          "f1": 0.8333,
+          "tp": 175,
+          "fp": 1,
+          "fn": 69
+        },
+        "认证证书": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 626,
+          "fp": 0,
+          "fn": 0
+        },
+        "云与容器安全": {
+          "precision": 1.0,
+          "recall": 0.3563,
+          "f1": 0.5254,
+          "tp": 62,
+          "fp": 0,
+          "fn": 112
+        },
+        "等保合规与治理": {
+          "precision": 0.9817,
+          "recall": 0.8025,
+          "f1": 0.8831,
+          "tp": 321,
+          "fp": 6,
+          "fn": 79
+        },
+        "开发/数据/AI": {
+          "precision": 0.9056,
+          "recall": 0.7755,
+          "f1": 0.8355,
+          "tp": 729,
+          "fp": 76,
+          "fn": 211
+        },
+        "网络基础": {
+          "precision": 0.9443,
+          "recall": 0.9484,
+          "f1": 0.9464,
+          "tp": 441,
+          "fp": 26,
+          "fn": 24
+        },
+        "渗透与攻防": {
+          "precision": 0.9856,
+          "recall": 0.7954,
+          "f1": 0.8803,
+          "tp": 754,
+          "fp": 11,
+          "fn": 194
+        },
+        "安全通用能力": {
+          "precision": 0.752,
+          "recall": 0.8202,
+          "f1": 0.7846,
+          "tp": 1049,
+          "fp": 346,
+          "fn": 230
+        },
+        "安全运营/SOC": {
+          "precision": 1.0,
+          "recall": 0.6844,
+          "f1": 0.8126,
+          "tp": 245,
+          "fp": 0,
+          "fn": 113
+        },
+        "软技能": {
+          "precision": 1.0,
+          "recall": 0.6255,
+          "f1": 0.7696,
+          "tp": 521,
+          "fp": 0,
+          "fn": 312
+        },
+        "系统与运维": {
+          "precision": 0.8881,
+          "recall": 0.8731,
+          "f1": 0.8805,
+          "tp": 516,
+          "fp": 65,
+          "fn": 75
+        }
+      },
+      "error_type_counts": [
+        {
+          "direction": "FN",
+          "error_type": "gold_no_surface_or_normalization_gap",
+          "n": 1319
+        },
+        {
+          "direction": "FN",
+          "error_type": "implicit_semantic_gap",
+          "n": 100
+        },
+        {
+          "direction": "FP",
+          "error_type": "gold_boundary_or_ambiguous_match",
+          "n": 531
+        }
+      ]
+    },
+    "llm": null,
+    "fields": {
+      "n": 237,
+      "city_accuracy": 1.0,
+      "education_accuracy": 1.0,
+      "experience_accuracy": 1.0,
+      "role_family_accuracy": 1.0,
+      "salary_min_mae_k": 0.0,
+      "salary_within_2k_ratio": 1.0
+    }
+  }
+}

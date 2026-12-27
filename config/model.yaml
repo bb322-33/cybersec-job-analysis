@@ -1,0 +1,49 @@
+# ============================================================
+# 开源大模型抽取配置
+# backend: auto | ollama | openai_compatible | transformers | none
+# auto 探测顺序：ollama(本地服务+已拉取模型) -> openai_compatible(环境变量密钥)
+#               -> transformers(已安装且 model_path 存在) -> 跳过并给出指引
+# ============================================================
+backend: auto
+
+ollama:
+  base_url: "http://127.0.0.1:11434"
+  # RTX 4060 Laptop 8GB 推荐 qwen2.5:7b-instruct（Q4_K_M 约 4.7GB 显存）
+  model: "qwen2.5:7b-instruct"
+  # 备选：qwen2.5:3b-instruct（更快）、qwen2.5:14b-instruct（部分层卸载到内存）
+  timeout_sec: 300
+  options:
+    temperature: 0.1
+    top_p: 0.9
+    # 156 个技能词表 + 4000 字 JD + JSON 输出约需 7-9k tokens；
+    # 8GB 显存下 7B Q4 权重约 4.7GB，16k 上下文 KV 缓存约 +0.9GB，可容纳
+    num_ctx: 16384
+    num_predict: 2048
+
+openai_compatible:
+  # 例：DeepSeek https://api.deepseek.com/v1 ; 通义 https://dashscope.aliyuncs.com/compatible-mode/v1
+  base_url: "https://api.deepseek.com/v1"
+  model: "deepseek-chat"
+  api_key_env: "OPENAI_API_KEY"   # 也兼容 DEEPSEEK_API_KEY
+  timeout_sec: 120
+  temperature: 0.1
+  json_mode: true
+
+transformers:
+  # 例：Qwen/Qwen2.5-7B-Instruct 或本地下载目录
+  model_path: "Qwen/Qwen2.5-7B-Instruct"
+  device_map: "auto"
+  torch_dtype: "float16"
+  load_in_4bit: true             # 8GB 显存建议开启 bitsandbytes 4bit
+  max_new_tokens: 2048
+  temperature: 0.1
+
+extraction:
+  # 单次送入模型的 JD 正文字符上限（超出截断并在原始缓存中标注）
+  # 4000 字 + 技能词表可稳定放入 16k 上下文；超长 JD 保留前部（职责/要求通常在前）
+  max_chars: 4000
+  # 解析失败/JSON 校验失败时的重试次数（把错误信息回喂模型）
+  max_retries: 2
+  request_interval_sec: 0.5
+  # 断点续跑：已存在于 data/interim/llm_raw 的结果直接复用
+  use_cache: true
