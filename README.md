@@ -86,10 +86,16 @@ python -m pip install -r requirements.txt
 ## 4. 一键复现（无需 GPU / 无需联网模型）
 
 ```powershell
-python run_all.py
+python run_all.py --skip-llm
 ```
 
-等价于依次执行：
+`run_all.py` 默认复现 03–07 的抽取、评估和图表，并在本地存在 `data/raw/mohrss.jsonl` 时重跑清洗。
+由于未脱敏原始 `mohrss.jsonl` 不随 Git 分发，新克隆环境缺少该文件时，脚本会**跳过 `02_clean.py`**，
+避免用仅合成/示例数据覆盖仓库已提交的 265 条真实脱敏产物。若要完整复现 raw → clean，先执行
+`python scripts/01_collect.py --source mohrss`，再运行 `python run_all.py`；确认要丢弃真实清洗子集时，
+可显式使用 `python run_all.py --rebuild-clean`。
+
+等价的分步命令为：
 
 ```powershell
 python scripts/01_collect.py --source synthetic --n 240 --seed 42  # 240 条合成 JD

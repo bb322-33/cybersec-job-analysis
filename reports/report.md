@@ -768,13 +768,17 @@ SP 800-181 Rev.1 在线版为准）[11]。
 # 0) 依赖
 python -m pip install -r requirements.txt
 
-# 1) 一键复现离线合成/夹具、清洗、正则、评估与图表（无 GPU 也可；LLM 不可用时如实 skipped）
+# 1) 一键复现下游正则、评估与图表（无 GPU 也可；LLM 不可用时如实 skipped）
+#    若本地存在 data/raw/mohrss.jsonl，会同时重跑清洗；新克隆环境缺少该未脱敏原始文件时，
+#    run_all.py 默认跳过 02_clean.py，避免用仅合成数据覆盖仓内已脱敏的 265 条真实产物。
+python run_all.py --skip-llm
+
+# 2) 完整 raw -> clean 重建：先可选联网增量采集人社部真实公开 JD，再运行 run_all.py
+python scripts/01_collect.py --source mohrss
 python run_all.py
 
-# 2) 可选：联网增量采集人社部真实公开 JD（已采集的原始文件默认不入库 Git）
-python scripts/01_collect.py --source mohrss
-
-# 3) 分步执行
+# 3) 分步执行（注意：单独运行 02_clean.py 会读取本地 data/raw/*.jsonl；
+#    若未先采集 mohrss，真实 265 条不会从 raw 重建，但其脱敏 CSV 已在 data/processed/real/ 与 Git 中）
 python scripts/01_collect.py --source synthetic --n 240 --seed 42
 python scripts/02_clean.py
 python scripts/03_run_regex.py

@@ -192,7 +192,9 @@ def run_full_evaluation(processed_dir: Path | str = PROCESSED_DIR) -> Dict:
         regex_summary, regex_errors = evaluate_skill_extraction(
             gold, regex_pred, jds, tax, "regex_v1")
         results["regex"] = regex_summary
-        regex_errors.to_csv(d / "error_analysis_regex.csv", index=False, encoding="utf-8-sig")
+        regex_errors.sort_values(
+            ["jd_id", "direction", "skill_name", "error_type"], kind="stable"
+        ).to_csv(d / "error_analysis_regex.csv", index=False, encoding="utf-8-sig")
 
     llm_path = d / "extraction_llm.csv"
     llm_status_path = d / "llm_run.json"
@@ -204,7 +206,9 @@ def run_full_evaluation(processed_dir: Path | str = PROCESSED_DIR) -> Dict:
         llm_summary, llm_errors = evaluate_skill_extraction(
             gold, llm_pred, jds, tax, "llm")
         results["llm"] = llm_summary
-        llm_errors.to_csv(d / "error_analysis_llm.csv", index=False, encoding="utf-8-sig")
+        llm_errors.sort_values(
+            ["jd_id", "direction", "skill_name", "error_type"], kind="stable"
+        ).to_csv(d / "error_analysis_llm.csv", index=False, encoding="utf-8-sig")
     else:
         results["llm"] = None
 
