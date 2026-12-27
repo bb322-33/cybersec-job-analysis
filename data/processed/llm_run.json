@@ -1,5 +1,14 @@
 {
-  "status": "skipped",
-  "reason": "[openai_compatible] 未检测到 API Key（设置环境变量 OPENAI_API_KEY / DEEPSEEK_API_KEY）",
-  "hint": "安装 Ollama 后执行 ollama pull qwen2.5:7b-instruct，再重跑本步骤；或在 config/model.yaml 配置 OpenAI 兼容 API。"
+  "status": "ok",
+  "backend": "openai_compatible",
+  "model": "deepseek-flash",
+  "gold_only": true,
+  "n_jds": 237,
+  "n_skill_rows": 6393,
+  "n_new_calls": 229,
+  "n_cache_hits": 8,
+  "n_errors": 0,
+  "errors": [],
+  "elapsed_sec": 1555.7,
+  "ts": "2026-12-27T15:37:02"
 }

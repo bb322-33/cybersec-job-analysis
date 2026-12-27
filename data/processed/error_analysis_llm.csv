@@ -1,0 +1,1215 @@
+﻿jd_id,skill_name,direction,category,error_type,predictor,context
+syn_0001,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,工作严谨细致、责任心强，能适应短期出差
+syn_0001,等保测评,FN,compliance,model_miss_with_explicit_surface,llm,开展等保 2.0 定级备案、差距分析、测评配合与安全整改落地
+syn_0001,等保测评师,FP,unknown,unsupported_hallucination,llm,
+syn_0002,LangChain,FN,devai,gold_no_surface_or_normalization_gap,llm,熟悉大语言模型基本原理，具备 Prompt 工程、RAG 与 AI Agent 开发经验
+syn_0002,NIST CSF,FN,compliance,gold_no_surface_or_normalization_gap,llm,了解 OWASP LLM Top 10、NIST AI RMF/AI 600-1 等 AI 安全与治理框架
+syn_0002,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,具备优秀的论文阅读、实验设计、技术文档撰写与沟通能力
+syn_0002,安全审计,FN,compliance,gold_no_surface_or_normalization_gap,llm,设计 RAG 知识库安全架构，实现文档权限隔离、内容过滤、引用溯源与审计
+syn_0002,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,使用机器学习/深度学习进行异常检测、告警关联与用户行为分析建模
+syn_0002,零信任架构,FN,security,gold_no_surface_or_normalization_gap,llm,对 AI Agent 的工具调用实施最小权限、沙箱隔离与高危操作人工确认
+syn_0002,NIST AI RMF/AI 600-1,FP,unknown,unsupported_hallucination,llm,
+syn_0003,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,探索利用大语言模型对告警日志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力
+syn_0003,安全设备运营,FN,soc,gold_no_surface_or_normalization_gap,llm,运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台
+syn_0003,文档撰写,FN,soft,gold_no_surface_or_normalization_gap,llm,定期输出安全运营周报月报，跟踪漏洞修复、安全基线核查与整改闭环
+syn_0003,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,使用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本
+syn_0003,告警研判,FP,soc,unsupported_hallucination,llm,
+syn_0003,安全整改,FP,compliance,unsupported_hallucination,llm,
+syn_0003,防火墙技术,FP,network,gold_boundary_or_normalization_disagreement,llm,用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本。 7. 运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台。
+syn_0004,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,工作严谨细致、责任心强，能适应短期出差
+syn_0004,等保测评,FN,compliance,model_miss_with_explicit_surface,llm,开展等保 2.0 定级备案、差距分析、测评配合与安全整改落地
+syn_0004,团队协作,FP,soft,unsupported_hallucination,llm,
+syn_0005,Docker,FN,sysops,gold_no_surface_or_normalization_gap,llm,将安全能力嵌入 CI/CD 流水线，落地 SAST、DAST、SCA 与容器镜像扫描
+syn_0005,Git,FN,devai,gold_no_surface_or_normalization_gap,llm,参与安全架构评审、代码审计与开源组件治理，推动安全左移
+syn_0005,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,引入大模型进行代码安全审计、漏洞修复建议生成，并系统评估误报与漏报
+syn_0005,安全审计,FN,compliance,implicit_semantic_gap,llm,设计带权限隔离与审计的智能审计助手，防止模型输出不可信修复代码直接上线
+syn_0005,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,建设漏洞全生命周期管理流程，联动研发推动修复闭环与度量
+syn_0005,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,计、漏洞修复建议生成，并系统评估误报与漏报。 5. 自研漏洞管理、安全基线核查与告警自动化平台及工具链。 6. 参与安全架构评审、代码审计与开源组件
+syn_0005,自动化运维,FP,sysops,gold_boundary_or_normalization_disagreement,llm,tes 安全策略即代码、准入控制与运行时防护。 2. 将安全能力嵌入 CI/CD 流水线，落地 SAST、DAST、SCA 与容器镜像扫描。 3. 建
+syn_0006,CVE漏洞复现,FN,pentest,model_miss_with_explicit_surface,llm,有 CVE 编号、CTF 获奖、漏洞赏金或知名安全会议议题者优先
+syn_0006,恶意代码分析,FN,security,gold_no_surface_or_normalization_gap,llm,跟踪 APT 活动与最新漏洞披露，产出威胁情报与检测方案
+syn_0006,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,对底层技术有强烈热情，学习能力强，能够承受深度研究工作的压力
+syn_0006,Linux,FP,sysops,gold_boundary_or_normalization_disagreement,llm,C/C++ 语言与 x86/ARM 汇编。 - 熟悉 Windows/Linux 系统底层机制、文件格式与常见漏洞利用技术。 - 加分/实际工作场景：
+syn_0006,Windows Server,FP,sysops,unsupported_hallucination,llm,
+syn_0007,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,探索利用大语言模型对告警日志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力
+syn_0007,安全设备运营,FN,soc,gold_no_surface_or_normalization_gap,llm,运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台
+syn_0007,文档撰写,FN,soft,gold_no_surface_or_normalization_gap,llm,对确认的安全事件执行遏制、根除、恢复与复盘，编写应急响应报告
+syn_0007,告警研判,FP,soc,unsupported_hallucination,llm,
+syn_0007,防火墙技术,FP,network,gold_boundary_or_normalization_disagreement,llm,，基于 MITRE ATT&CK 沉淀检测用例与攻击场景。 4. 运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台。
+syn_0008,HTTP/HTTPS,FN,network,implicit_semantic_gap,llm,对跨省专线抖动、丢包等疑难问题进行抓包分析并推动运营商闭环
+syn_0008,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,责任心强，能接受值班与重大活动保障
+syn_0008,软考网络工程师,FP,unknown,unsupported_hallucination,llm,
+syn_0009,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,编写 Shell/Python 巡检脚本与 Ansible 自动化作业，提升网络交付与巡检效率
+syn_0010,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,探索利用大语言模型对告警日志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力
+syn_0010,安全设备运营,FN,soc,gold_no_surface_or_normalization_gap,llm,运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台
+syn_0010,文档撰写,FN,soft,gold_no_surface_or_normalization_gap,llm,对确认的安全事件执行遏制、根除、恢复与复盘，编写应急响应报告
+syn_0010,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,使用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本
+syn_0010,告警研判,FP,soc,unsupported_hallucination,llm,
+syn_0010,防火墙技术,FP,network,gold_boundary_or_normalization_disagreement,llm,志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力。 4. 运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台。
+syn_0011,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,工作严谨细致、责任心强，能适应短期出差
+syn_0011,数据分类分级,FN,security,implicit_semantic_gap,llm,对照最新监管要求梳理数据处理活动清单，推动个人信息保护影响评估落地
+syn_0011,数据安全,FP,security,unsupported_hallucination,llm,
+syn_0011,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0011,网络安全基础,FP,security,gold_boundary_or_normalization_disagreement,llm,评估与整改复验。 【任职要求】 - 学历专业：本科及以上学历，计算机、网络安全、通信等相关专业优先（特别优秀者可适当放宽）。 - 经验要求：3-5年
+syn_0012,HTTP/HTTPS,FN,network,implicit_semantic_gap,llm,对跨省专线抖动、丢包等疑难问题进行抓包分析并推动运营商闭环
+syn_0012,应急响应,FN,security,gold_no_surface_or_normalization_gap,llm,负责网络设备配置备份、固件升级与网络应急预案演练，保障重大活动期间网络稳定
+syn_0012,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,负责网络设备配置备份、固件升级与网络应急预案演练，保障重大活动期间网络稳定
+syn_0012,身份与访问管理,FN,security,model_miss_with_explicit_surface,llm,配合安全团队划分安全域、梳理访问控制策略并完成防火墙策略变更
+syn_0013,CVE漏洞复现,FN,pentest,model_miss_with_explicit_surface,llm,有 CVE 编号、CTF 获奖、漏洞赏金或知名安全会议议题者优先
+syn_0013,恶意样本分析,FN,binary,implicit_semantic_gap,llm,还原加壳木马的 C2 协议与持久化机制，并在全网终端中完成狩猎
+syn_0013,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,对底层技术有强烈热情，学习能力强，能够承受深度研究工作的压力
+syn_0013,Linux,FP,sysops,gold_boundary_or_normalization_disagreement,llm,。 - 经验要求：5-10年相关工作经验。 - 熟悉 Windows/Linux 系统底层机制、文件格式与常见漏洞利用技术。 - 熟练使用 IDA P
+syn_0013,逆向工程,FP,binary,unsupported_hallucination,llm,
+syn_0014,Web安全,FN,pentest,gold_no_surface_or_normalization_gap,llm,对 Web 应用、主机、内网与移动应用开展渗透测试，输出漏洞报告与可落地修复建议
+syn_0014,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0015,LangChain,FN,devai,gold_no_surface_or_normalization_gap,llm,熟悉大语言模型基本原理，具备 Prompt 工程、RAG 与 AI Agent 开发经验
+syn_0015,NIST CSF,FN,compliance,gold_no_surface_or_normalization_gap,llm,了解 OWASP LLM Top 10、NIST AI RMF/AI 600-1 等 AI 安全与治理框架
+syn_0015,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,具备优秀的论文阅读、实验设计、技术文档撰写与沟通能力
+syn_0015,安全审计,FN,compliance,gold_no_surface_or_normalization_gap,llm,设计 RAG 知识库安全架构，实现文档权限隔离、内容过滤、引用溯源与审计
+syn_0015,身份与访问管理,FN,security,gold_no_surface_or_normalization_gap,llm,设计 RAG 知识库安全架构，实现文档权限隔离、内容过滤、引用溯源与审计
+syn_0015,隐私合规,FN,security,model_miss_with_explicit_surface,llm,跟踪大模型安全、隐私计算与 AI 治理框架前沿，输出研究报告与内部规范
+syn_0015,零信任架构,FN,security,gold_no_surface_or_normalization_gap,llm,对 AI Agent 的工具调用实施最小权限、沙箱隔离与高危操作人工确认
+syn_0015,NIST AI RMF,FP,unknown,unsupported_hallucination,llm,
+syn_0015,红队评估,FP,pentest,gold_boundary_or_normalization_disagreement,llm,文档，防止跨级泄密。 - 加分/实际工作场景：对智能客服/代码助手进行红队测试，验证其是否会被诱导泄露系统提示词或越权调用后端接口。 - 证书加
+syn_0016,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,引入大模型进行代码安全审计、漏洞修复建议生成，并系统评估误报与漏报
+syn_0016,安全审计,FN,compliance,implicit_semantic_gap,llm,设计带权限隔离与审计的智能审计助手，防止模型输出不可信修复代码直接上线
+syn_0016,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,建设漏洞全生命周期管理流程，联动研发推动修复闭环与度量
+syn_0016,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,es 安全策略即代码、准入控制与运行时防护。 4. 自研漏洞管理、安全基线核查与告警自动化平台及工具链。 5. 将安全能力嵌入 CI/CD 流水线，
+syn_0016,漏洞扫描,FP,security,unsupported_hallucination,llm,
+syn_0017,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0017,Web安全,FN,pentest,model_miss_with_explicit_surface,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0017,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0017,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0017,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0018,LangChain,FN,devai,gold_no_surface_or_normalization_gap,llm,熟悉大语言模型基本原理，具备 Prompt 工程、RAG 与 AI Agent 开发经验
+syn_0018,NIST CSF,FN,compliance,gold_no_surface_or_normalization_gap,llm,了解 OWASP LLM Top 10、NIST AI RMF/AI 600-1 等 AI 安全与治理框架
+syn_0018,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,使用机器学习/深度学习进行异常检测、告警关联与用户行为分析建模
+syn_0018,零信任架构,FN,security,gold_no_surface_or_normalization_gap,llm,对 AI Agent 的工具调用实施最小权限、沙箱隔离与高危操作人工确认
+syn_0018,红队评估,FP,pentest,gold_boundary_or_normalization_disagreement,llm,gent 开发经验。 - 加分/实际工作场景：对智能客服/代码助手进行红队测试，验证其是否会被诱导泄露系统提示词或越权调用后端接口。 - 证书加
+syn_0019,LangChain,FN,devai,gold_no_surface_or_normalization_gap,llm,熟悉大语言模型基本原理，具备 Prompt 工程、RAG 与 AI Agent 开发经验
+syn_0019,NIST CSF,FN,compliance,gold_no_surface_or_normalization_gap,llm,了解 OWASP LLM Top 10、NIST AI RMF/AI 600-1 等 AI 安全与治理框架
+syn_0019,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,具备优秀的论文阅读、实验设计、技术文档撰写与沟通能力
+syn_0019,安全审计,FN,compliance,gold_no_surface_or_normalization_gap,llm,设计 RAG 知识库安全架构，实现文档权限隔离、内容过滤、引用溯源与审计
+syn_0019,密码学应用,FN,security,gold_no_surface_or_normalization_gap,llm,建设数据分类分级、脱敏、加密与 DLP 能力，保障训练与推理数据全生命周期安全
+syn_0019,数据分析,FN,devai,implicit_semantic_gap,llm,用无监督模型对实体行为日志建模，发现账号被盗与内部违规访问
+syn_0019,身份与访问管理,FN,security,gold_no_surface_or_normalization_gap,llm,设计 RAG 知识库安全架构，实现文档权限隔离、内容过滤、引用溯源与审计
+syn_0019,隐私合规,FN,security,model_miss_with_explicit_surface,llm,跟踪大模型安全、隐私计算与 AI 治理框架前沿，输出研究报告与内部规范
+syn_0019,零信任架构,FN,security,gold_no_surface_or_normalization_gap,llm,对 AI Agent 的工具调用实施最小权限、沙箱隔离与高危操作人工确认
+syn_0019,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0020,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0020,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0020,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0020,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0021,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,探索利用大语言模型对告警日志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力
+syn_0021,安全设备运营,FN,soc,gold_no_surface_or_normalization_gap,llm,运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台
+syn_0021,安全整改,FP,compliance,unsupported_hallucination,llm,
+syn_0021,防火墙技术,FP,network,gold_boundary_or_normalization_disagreement,llm,认的安全事件执行遏制、根除、恢复与复盘，编写应急响应报告。 6. 运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台。
+syn_0022,Prompt工程,FN,devai,implicit_semantic_gap,llm,用大模型对告警做自动摘要与误报解释，并设计评测集评估幻觉与漏判
+syn_0022,内网渗透,FN,pentest,model_miss_with_explicit_surface,llm,了解 MITRE ATT&CK 攻击链与内网横向移动常见手法
+syn_0022,安全设备运营,FN,soc,gold_no_surface_or_normalization_gap,llm,运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台
+syn_0022,安全运营,FN,security,model_miss_with_explicit_surface,llm,负责安全运营中心 7×24 小时告警监控、分析与研判，输出明确的告警结论
+syn_0022,应急响应,FN,security,implicit_semantic_gap,llm,在重保期间对真实攻击行为进行持续追踪、溯源与反制
+syn_0022,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,使用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本
+syn_0022,安全事件处置,FP,soc,unsupported_hallucination,llm,
+syn_0022,防火墙技术,FP,network,gold_boundary_or_normalization_disagreement,llm,用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本。 4. 运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台。
+syn_0023,NIST CSF,FN,compliance,gold_no_surface_or_normalization_gap,llm,了解 OWASP LLM Top 10、NIST AI RMF/AI 600-1 等 AI 安全与治理框架
+syn_0023,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,具备优秀的论文阅读、实验设计、技术文档撰写与沟通能力
+syn_0023,数据分析,FN,devai,implicit_semantic_gap,llm,用无监督模型对实体行为日志建模，发现账号被盗与内部违规访问
+syn_0023,零信任架构,FN,security,gold_no_surface_or_normalization_gap,llm,对 AI Agent 的工具调用实施最小权限、沙箱隔离与高危操作人工确认
+syn_0023,NIST AI RMF,FP,unknown,unsupported_hallucination,llm,
+syn_0023,NLP,FP,unknown,unsupported_hallucination,llm,
+syn_0023,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0024,应急响应,FN,security,gold_no_surface_or_normalization_gap,llm,负责网络设备配置备份、固件升级与网络应急预案演练，保障重大活动期间网络稳定
+syn_0024,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,负责网络设备配置备份、固件升级与网络应急预案演练，保障重大活动期间网络稳定
+syn_0025,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0025,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0025,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0025,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0025,内网渗透,FP,pentest,unsupported_hallucination,llm,
+syn_0026,EDR,FN,security,gold_no_surface_or_normalization_gap,llm,负责容器与 Kubernetes 安全：镜像扫描、准入控制、编排配置加固与运行时检测
+syn_0026,云身份权限治理,FN,cloudsec,gold_no_surface_or_normalization_gap,llm,建设 CSPM/CNAPP 能力，持续检查 IAM 策略、安全组、对象存储与审计日志配置
+syn_0026,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,与事件溯源。 5. 负责阿里云/华为云/AWS 等云平台安全架构设计、安全基线运营与最佳实践落地。 【任职要求】 - 学历专业：大专及以上学历，计算
+syn_0026,数字取证,FP,security,unsupported_hallucination,llm,
+syn_0027,HTTP/HTTPS,FN,network,implicit_semantic_gap,llm,对跨省专线抖动、丢包等疑难问题进行抓包分析并推动运营商闭环
+syn_0027,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,责任心强，能接受值班与重大活动保障
+syn_0027,身份与访问管理,FN,security,model_miss_with_explicit_surface,llm,配合安全团队划分安全域、梳理访问控制策略并完成防火墙策略变更
+syn_0027,软考信息安全工程师,FN,cert,model_miss_with_explicit_surface,llm,熟悉华为/H3C/思科等主流厂商设备配置，持有 CCNA/CCNP 或软考网络工程师证书者优先
+syn_0027,软考网络工程师,FP,unknown,unsupported_hallucination,llm,
+syn_0028,文档撰写,FN,soft,gold_no_surface_or_normalization_gap,llm,对确认的安全事件执行遏制、根除、恢复与复盘，编写应急响应报告
+syn_0028,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,使用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本
+syn_0028,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0029,HTTP/HTTPS,FN,network,implicit_semantic_gap,llm,对跨省专线抖动、丢包等疑难问题进行抓包分析并推动运营商闭环
+syn_0029,应急响应,FN,security,gold_no_surface_or_normalization_gap,llm,负责网络设备配置备份、固件升级与网络应急预案演练，保障重大活动期间网络稳定
+syn_0029,身份与访问管理,FN,security,model_miss_with_explicit_surface,llm,配合安全团队划分安全域、梳理访问控制策略并完成防火墙策略变更
+syn_0029,软考信息安全工程师,FN,cert,model_miss_with_explicit_surface,llm,熟悉华为/H3C/思科等主流厂商设备配置，持有 CCNA/CCNP 或软考网络工程师证书者优先
+syn_0029,软考网络工程师,FP,unknown,unsupported_hallucination,llm,
+syn_0030,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,探索利用大语言模型对告警日志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力
+syn_0030,文档撰写,FN,soft,gold_no_surface_or_normalization_gap,llm,对确认的安全事件执行遏制、根除、恢复与复盘，编写应急响应报告
+syn_0030,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,使用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本
+syn_0030,告警研判,FP,soc,unsupported_hallucination,llm,
+syn_0030,安全整改,FP,compliance,unsupported_hallucination,llm,
+syn_0031,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0031,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0031,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0031,漏洞利用开发,FN,binary,gold_no_surface_or_normalization_gap,llm,复现最新 CVE 漏洞，编写 PoC/EXP 并推动检测规则落地
+syn_0031,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0032,EDR,FN,security,gold_no_surface_or_normalization_gap,llm,负责容器与 Kubernetes 安全：镜像扫描、准入控制、编排配置加固与运行时检测
+syn_0032,云身份权限治理,FN,cloudsec,gold_no_surface_or_normalization_gap,llm,建设 CSPM/CNAPP 能力，持续检查 IAM 策略、安全组、对象存储与审计日志配置
+syn_0032,密码学应用,FN,security,gold_no_surface_or_normalization_gap,llm,深入理解 IAM、VPC、安全组、KMS 等云安全机制与责任共担模型
+syn_0032,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,运行时检测。 5. 负责阿里云/华为云/AWS 等云平台安全架构设计、安全基线运营与最佳实践落地。 【任职要求】 - 学历专业：硕士及以上学历，计算
+syn_0032,数字取证,FP,security,unsupported_hallucination,llm,
+syn_0032,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0032,漏洞管理,FP,security,unsupported_hallucination,llm,
+syn_0033,HTTP/HTTPS,FN,network,implicit_semantic_gap,llm,对跨省专线抖动、丢包等疑难问题进行抓包分析并推动运营商闭环
+syn_0034,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,探索利用大语言模型对告警日志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力
+syn_0034,RAG检索增强,FN,devai,gold_no_surface_or_normalization_gap,llm,探索利用大语言模型对告警日志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力
+syn_0034,内网渗透,FN,pentest,model_miss_with_explicit_surface,llm,了解 MITRE ATT&CK 攻击链与内网横向移动常见手法
+syn_0034,安全事件处置,FN,soc,gold_no_surface_or_normalization_gap,llm,对确认的安全事件执行遏制、根除、恢复与复盘，编写应急响应报告
+syn_0034,安全设备运营,FN,soc,gold_no_surface_or_normalization_gap,llm,运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台
+syn_0034,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,使用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本
+syn_0034,安全运营,FP,security,gold_boundary_or_normalization_disagreement,llm,澜舟信息技术有限公司（模拟） ，国家高新技术企业，专注于网络安全产品与安全运营服务，办公地点：武汉。 【岗位名称】安全分析师 【工作地点】武汉 【经
+syn_0034,防火墙技术,FP,network,gold_boundary_or_normalization_disagreement,llm,武汉 【经验要求】3-5年 【学历要求】本科 【岗位职责】 1. 运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台。
+syn_0035,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,探索利用大语言模型对告警日志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力
+syn_0035,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,使用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本
+syn_0035,安全整改,FP,compliance,unsupported_hallucination,llm,
+syn_0036,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0036,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0036,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0036,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0037,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,引入大模型进行代码安全审计、漏洞修复建议生成，并系统评估误报与漏报
+syn_0037,安全审计,FN,compliance,implicit_semantic_gap,llm,设计带权限隔离与审计的智能审计助手，防止模型输出不可信修复代码直接上线
+syn_0037,自动化运维,FN,sysops,model_miss_with_explicit_surface,llm,熟悉 DevOps 工具链：Git、GitLab CI/Jenkins、Docker、Kubernetes
+syn_0037,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,SAST、DAST、SCA 与容器镜像扫描。 4. 自研漏洞管理、安全基线核查与告警自动化平台及工具链。 5. 参与安全架构评审、代码审计与开源组件
+syn_0038,Prompt工程,FN,devai,implicit_semantic_gap,llm,用大模型对告警做自动摘要与误报解释，并设计评测集评估幻觉与漏判
+syn_0038,告警研判,FN,soc,implicit_semantic_gap,llm,用大模型对告警做自动摘要与误报解释，并设计评测集评估幻觉与漏判
+syn_0038,安全事件处置,FN,soc,gold_no_surface_or_normalization_gap,llm,对确认的安全事件执行遏制、根除、恢复与复盘，编写应急响应报告
+syn_0038,安全设备运营,FN,soc,gold_no_surface_or_normalization_gap,llm,运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台
+syn_0038,文档撰写,FN,soft,gold_no_surface_or_normalization_gap,llm,对确认的安全事件执行遏制、根除、恢复与复盘，编写应急响应报告
+syn_0038,安全整改,FP,compliance,unsupported_hallucination,llm,
+syn_0038,安全运营,FP,security,gold_boundary_or_normalization_disagreement,llm,】磐盾科技有限公司（模拟） ，快速成长的科技公司，拥有自建攻防实验室与安全运营中心，办公地点：上海。 【岗位名称】监控应急工程师 【工作地点】上海
+syn_0038,防火墙技术,FP,network,gold_boundary_or_normalization_disagreement,llm,. 参与护网行动与重保期间的监测值守、蓝队防御与攻击溯源。 5. 运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台。
+syn_0039,CVE漏洞复现,FN,pentest,model_miss_with_explicit_surface,llm,有 CVE 编号、CTF 获奖、漏洞赏金或知名安全会议议题者优先
+syn_0039,恶意代码分析,FN,security,gold_no_surface_or_normalization_gap,llm,跟踪 APT 活动与最新漏洞披露，产出威胁情报与检测方案
+syn_0039,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,对底层技术有强烈热情，学习能力强，能够承受深度研究工作的压力
+syn_0039,Linux,FP,sysops,gold_boundary_or_normalization_disagreement,llm,、计算机相关专业本科及以上学历，硕士优先。 - 熟悉 Windows/Linux 系统底层机制、文件格式与常见漏洞利用技术。 - 有 CVE 编号、C
+syn_0039,逆向工程,FP,binary,gold_boundary_or_normalization_disagreement,llm,企业，专注于网络安全产品与安全运营服务，办公地点：上海。 【岗位名称】逆向分析工程师 【工作地点】上海 【经验要求】3-5年 【学历要求】硕士 【岗
+syn_0040,EDR,FN,security,gold_no_surface_or_normalization_gap,llm,负责容器与 Kubernetes 安全：镜像扫描、准入控制、编排配置加固与运行时检测
+syn_0040,密码学应用,FN,security,gold_no_surface_or_normalization_gap,llm,深入理解 IAM、VPC、安全组、KMS 等云安全机制与责任共担模型
+syn_0040,Terraform,FP,unknown,unsupported_hallucination,llm,
+syn_0040,告警研判,FP,soc,unsupported_hallucination,llm,
+syn_0040,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,计日志配置。 2. 负责阿里云/华为云/AWS 等云平台安全架构设计、安全基线运营与最佳实践落地。 3. 负责容器与 Kubernetes 安全：镜
+syn_0040,安全运营,FP,security,unsupported_hallucination,llm,
+syn_0040,漏洞管理,FP,security,unsupported_hallucination,llm,
+syn_0041,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,探索利用大语言模型对告警日志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力
+syn_0041,RAG检索增强,FN,devai,gold_no_surface_or_normalization_gap,llm,探索利用大语言模型对告警日志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力
+syn_0041,安全设备运营,FN,soc,gold_no_surface_or_normalization_gap,llm,运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台
+syn_0041,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,使用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本
+syn_0041,安全整改,FP,compliance,unsupported_hallucination,llm,
+syn_0041,安全运营,FP,security,gold_boundary_or_normalization_disagreement,llm,云澜信息技术有限公司（模拟），快速成长的科技公司，拥有自建攻防实验室与安全运营中心，办公地点：杭州。 【岗位名称】监控应急工程师 【工作地点】杭州
+syn_0041,防火墙技术,FP,network,gold_boundary_or_normalization_disagreement,llm,. 参与护网行动与重保期间的监测值守、蓝队防御与攻击溯源。 6. 运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台。
+syn_0042,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0042,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0042,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0042,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0043,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,探索利用大语言模型对告警日志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力
+syn_0044,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0044,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0044,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0044,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0045,CVE漏洞复现,FN,pentest,model_miss_with_explicit_surface,llm,有 CVE 编号、CTF 获奖、漏洞赏金或知名安全会议议题者优先
+syn_0045,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,对底层技术有强烈热情，学习能力强，能够承受深度研究工作的压力
+syn_0045,Linux,FP,sysops,gold_boundary_or_normalization_disagreement,llm,4dbg/OllyDbg 等逆向调试工具。 - 熟悉 Windows/Linux 系统底层机制、文件格式与常见漏洞利用技术。 - 有 CVE 编号、C
+syn_0045,网络安全基础,FP,security,gold_boundary_or_normalization_disagreement,llm,RA 检测规则。 【任职要求】 - 学历专业：硕士及以上学历，计算机、网络安全、通信等相关专业优先（特别优秀者可适当放宽）。 - 经验要求：1-3年
+syn_0046,EDR,FN,security,gold_no_surface_or_normalization_gap,llm,负责容器与 Kubernetes 安全：镜像扫描、准入控制、编排配置加固与运行时检测
+syn_0046,密码学应用,FN,security,gold_no_surface_or_normalization_gap,llm,深入理解 IAM、VPC、安全组、KMS 等云安全机制与责任共担模型
+syn_0046,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,具备 Python/Terraform 自动化能力，能够落地合规检查即代码
+syn_0046,身份与访问管理,FN,security,model_miss_with_explicit_surface,llm,深入理解 IAM、VPC、安全组、KMS 等云安全机制与责任共担模型
+syn_0046,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,与事件溯源。 3. 负责阿里云/华为云/AWS 等云平台安全架构设计、安全基线运营与最佳实践落地。 4. 负责容器与 Kubernetes 安全：镜
+syn_0046,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0047,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,探索利用大语言模型对告警日志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力
+syn_0047,RAG检索增强,FN,devai,gold_no_surface_or_normalization_gap,llm,探索利用大语言模型对告警日志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力
+syn_0047,内网渗透,FN,pentest,model_miss_with_explicit_surface,llm,了解 MITRE ATT&CK 攻击链与内网横向移动常见手法
+syn_0047,安全设备运营,FN,soc,gold_no_surface_or_normalization_gap,llm,运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台
+syn_0047,应急响应,FN,security,implicit_semantic_gap,llm,在重保期间对真实攻击行为进行持续追踪、溯源与反制
+syn_0047,文档撰写,FN,soft,gold_no_surface_or_normalization_gap,llm,定期输出安全运营周报月报，跟踪漏洞修复、安全基线核查与整改闭环
+syn_0047,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,使用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本
+syn_0047,安全事件处置,FP,soc,unsupported_hallucination,llm,
+syn_0047,安全整改,FP,compliance,unsupported_hallucination,llm,
+syn_0047,防火墙技术,FP,network,gold_boundary_or_normalization_disagreement,llm,出安全运营周报月报，跟踪漏洞修复、安全基线核查与整改闭环。 3. 运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台。
+syn_0048,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0048,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0048,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0048,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0049,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,引入大模型进行代码安全审计、漏洞修复建议生成，并系统评估误报与漏报
+syn_0049,安全审计,FN,compliance,implicit_semantic_gap,llm,设计带权限隔离与审计的智能审计助手，防止模型输出不可信修复代码直接上线
+syn_0049,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,建设漏洞全生命周期管理流程，联动研发推动修复闭环与度量
+syn_0049,自动化运维,FN,sysops,model_miss_with_explicit_surface,llm,熟悉 DevOps 工具链：Git、GitLab CI/Jenkins、Docker、Kubernetes
+syn_0049,SCA,FP,unknown,unsupported_hallucination,llm,
+syn_0049,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,SAST、DAST、SCA 与容器镜像扫描。 3. 自研漏洞管理、安全基线核查与告警自动化平台及工具链。 4. 参与安全架构评审、代码审计与开源组件
+syn_0050,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,引入大模型进行代码安全审计、漏洞修复建议生成，并系统评估误报与漏报
+syn_0050,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,建设漏洞全生命周期管理流程，联动研发推动修复闭环与度量
+syn_0050,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,命周期管理流程，联动研发推动修复闭环与度量。 5. 自研漏洞管理、安全基线核查与告警自动化平台及工具链。 6. 引入大模型进行代码安全审计、漏洞修复
+syn_0050,漏洞扫描,FP,security,unsupported_hallucination,llm,
+syn_0051,LangChain,FN,devai,gold_no_surface_or_normalization_gap,llm,熟悉大语言模型基本原理，具备 Prompt 工程、RAG 与 AI Agent 开发经验
+syn_0051,NIST CSF,FN,compliance,gold_no_surface_or_normalization_gap,llm,了解 OWASP LLM Top 10、NIST AI RMF/AI 600-1 等 AI 安全与治理框架
+syn_0051,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,使用机器学习/深度学习进行异常检测、告警关联与用户行为分析建模
+syn_0051,身份与访问管理,FN,security,gold_no_surface_or_normalization_gap,llm,设计 RAG 知识库安全架构，实现文档权限隔离、内容过滤、引用溯源与审计
+syn_0051,隐私合规,FN,security,model_miss_with_explicit_surface,llm,跟踪大模型安全、隐私计算与 AI 治理框架前沿，输出研究报告与内部规范
+syn_0051,零信任架构,FN,security,gold_no_surface_or_normalization_gap,llm,对 AI Agent 的工具调用实施最小权限、沙箱隔离与高危操作人工确认
+syn_0051,红队评估,FP,pentest,gold_boundary_or_normalization_disagreement,llm,文档撰写与沟通能力。 - 加分/实际工作场景：对智能客服/代码助手进行红队测试，验证其是否会被诱导泄露系统提示词或越权调用后端接口。 - 证书加
+syn_0052,Prompt工程,FN,devai,implicit_semantic_gap,llm,构建检索增强的安全知识库，让值班分析师用自然语言快速查询处置预案
+syn_0052,安全设备运营,FN,soc,gold_no_surface_or_normalization_gap,llm,运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台
+syn_0052,文档撰写,FN,soft,gold_no_surface_or_normalization_gap,llm,对确认的安全事件执行遏制、根除、恢复与复盘，编写应急响应报告
+syn_0052,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,使用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本
+syn_0052,防火墙技术,FP,network,gold_boundary_or_normalization_disagreement,llm,7×24 小时告警监控、分析与研判，输出明确的告警结论。 5. 运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台。
+syn_0053,EDR,FN,security,gold_no_surface_or_normalization_gap,llm,负责容器与 Kubernetes 安全：镜像扫描、准入控制、编排配置加固与运行时检测
+syn_0053,密码学应用,FN,security,gold_no_surface_or_normalization_gap,llm,深入理解 IAM、VPC、安全组、KMS 等云安全机制与责任共担模型
+syn_0053,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,具备 Python/Terraform 自动化能力，能够落地合规检查即代码
+syn_0053,身份与访问管理,FN,security,model_miss_with_explicit_surface,llm,深入理解 IAM、VPC、安全组、KMS 等云安全机制与责任共担模型
+syn_0053,Terraform,FP,unknown,unsupported_hallucination,llm,
+syn_0053,安全事件处置,FP,soc,unsupported_hallucination,llm,
+syn_0053,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,运行时检测。 4. 负责阿里云/华为云/AWS 等云平台安全架构设计、安全基线运营与最佳实践落地。 5. 建设 CSPM/CNAPP 能力，持续检查
+syn_0053,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0053,漏洞扫描,FP,security,unsupported_hallucination,llm,
+syn_0054,AI智能体,FN,devai,implicit_semantic_gap,llm,设计带权限隔离与审计的智能审计助手，防止模型输出不可信修复代码直接上线
+syn_0054,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,引入大模型进行代码安全审计、漏洞修复建议生成，并系统评估误报与漏报
+syn_0054,安全审计,FN,compliance,implicit_semantic_gap,llm,设计带权限隔离与审计的智能审计助手，防止模型输出不可信修复代码直接上线
+syn_0054,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,建设漏洞全生命周期管理流程，联动研发推动修复闭环与度量
+syn_0054,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,命周期管理流程，联动研发推动修复闭环与度量。 6. 自研漏洞管理、安全基线核查与告警自动化平台及工具链。 【任职要求】 - 学历专业：本科及以上学历
+syn_0054,漏洞扫描,FP,security,unsupported_hallucination,llm,
+syn_0055,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0055,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0055,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0055,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0056,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,掌握 Python/Java/Go 至少一门语言，能够编写安全工具与 PoC
+syn_0056,Web安全,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0056,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0056,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0056,Sqlmap,FP,unknown,unsupported_hallucination,llm,
+syn_0056,钓鱼演练,FP,unknown,unsupported_hallucination,llm,
+syn_0057,攻防演练,FN,security,implicit_semantic_gap,llm,在重保期间对真实攻击行为进行持续追踪、溯源与反制
+syn_0057,文档撰写,FN,soft,gold_no_surface_or_normalization_gap,llm,定期输出安全运营周报月报，跟踪漏洞修复、安全基线核查与整改闭环
+syn_0057,等级保护2.0,FN,security,model_miss_with_explicit_surface,llm,了解等保2.0关于日志留存、安全审计与集中管控的要求
+syn_0057,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,使用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本
+syn_0057,等保测评,FP,compliance,unsupported_hallucination,llm,
+syn_0058,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,引入大模型进行代码安全审计、漏洞修复建议生成，并系统评估误报与漏报
+syn_0058,安全审计,FN,compliance,implicit_semantic_gap,llm,设计带权限隔离与审计的智能审计助手，防止模型输出不可信修复代码直接上线
+syn_0058,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,建设漏洞全生命周期管理流程，联动研发推动修复闭环与度量
+syn_0058,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,es 安全策略即代码、准入控制与运行时防护。 2. 自研漏洞管理、安全基线核查与告警自动化平台及工具链。 3. 建设漏洞全生命周期管理流程，联动研发
+syn_0058,漏洞扫描,FP,security,unsupported_hallucination,llm,
+syn_0059,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,引入大模型进行代码安全审计、漏洞修复建议生成，并系统评估误报与漏报
+syn_0059,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,建设漏洞全生命周期管理流程，联动研发推动修复闭环与度量
+syn_0059,自动化运维,FN,sysops,model_miss_with_explicit_surface,llm,熟悉 DevOps 工具链：Git、GitLab CI/Jenkins、Docker、Kubernetes
+syn_0059,GitLab CI/Jenkins,FP,unknown,unsupported_hallucination,llm,
+syn_0059,SCA,FP,unknown,unsupported_hallucination,llm,
+syn_0059,漏洞扫描,FP,security,unsupported_hallucination,llm,
+syn_0060,CVE漏洞复现,FN,pentest,model_miss_with_explicit_surface,llm,有 CVE 编号、CTF 获奖、漏洞赏金或知名安全会议议题者优先
+syn_0060,恶意代码分析,FN,security,gold_no_surface_or_normalization_gap,llm,参与 EDR、沙箱等安全产品的客户端检测能力建设
+syn_0060,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,对底层技术有强烈热情，学习能力强，能够承受深度研究工作的压力
+syn_0060,Linux,FP,sysops,gold_boundary_or_normalization_disagreement,llm,获奖、漏洞赏金或知名安全会议议题者优先。 - 熟悉 Windows/Linux 系统底层机制、文件格式与常见漏洞利用技术。 - 对底层技术有强烈热情
+syn_0060,文档撰写,FP,soft,unsupported_hallucination,llm,
+syn_0061,LangChain,FN,devai,gold_no_surface_or_normalization_gap,llm,熟悉大语言模型基本原理，具备 Prompt 工程、RAG 与 AI Agent 开发经验
+syn_0061,NIST CSF,FN,compliance,gold_no_surface_or_normalization_gap,llm,了解 OWASP LLM Top 10、NIST AI RMF/AI 600-1 等 AI 安全与治理框架
+syn_0061,安全审计,FN,compliance,gold_no_surface_or_normalization_gap,llm,设计 RAG 知识库安全架构，实现文档权限隔离、内容过滤、引用溯源与审计
+syn_0061,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,使用机器学习/深度学习进行异常检测、告警关联与用户行为分析建模
+syn_0061,零信任架构,FN,security,gold_no_surface_or_normalization_gap,llm,对 AI Agent 的工具调用实施最小权限、沙箱隔离与高危操作人工确认
+syn_0061,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0061,风险评估,FP,security,unsupported_hallucination,llm,
+syn_0062,Prompt工程,FN,devai,implicit_semantic_gap,llm,构建检索增强的安全知识库，让值班分析师用自然语言快速查询处置预案
+syn_0062,安全审计,FN,compliance,model_miss_with_explicit_surface,llm,了解等保2.0关于日志留存、安全审计与集中管控的要求
+syn_0062,安全设备运营,FN,soc,gold_no_surface_or_normalization_gap,llm,运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台
+syn_0062,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,使用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本
+syn_0062,防火墙技术,FP,network,gold_boundary_or_normalization_disagreement,llm,，基于 MITRE ATT&CK 沉淀检测用例与攻击场景。 2. 运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台。
+syn_0063,LangChain,FN,devai,gold_no_surface_or_normalization_gap,llm,熟悉大语言模型基本原理，具备 Prompt 工程、RAG 与 AI Agent 开发经验
+syn_0063,NIST CSF,FN,compliance,gold_no_surface_or_normalization_gap,llm,了解 OWASP LLM Top 10、NIST AI RMF/AI 600-1 等 AI 安全与治理框架
+syn_0063,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,具备优秀的论文阅读、实验设计、技术文档撰写与沟通能力
+syn_0063,安全审计,FN,compliance,gold_no_surface_or_normalization_gap,llm,设计 RAG 知识库安全架构，实现文档权限隔离、内容过滤、引用溯源与审计
+syn_0063,密码学应用,FN,security,gold_no_surface_or_normalization_gap,llm,建设数据分类分级、脱敏、加密与 DLP 能力，保障训练与推理数据全生命周期安全
+syn_0063,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,使用机器学习/深度学习进行异常检测、告警关联与用户行为分析建模
+syn_0063,身份与访问管理,FN,security,gold_no_surface_or_normalization_gap,llm,设计 RAG 知识库安全架构，实现文档权限隔离、内容过滤、引用溯源与审计
+syn_0063,零信任架构,FN,security,gold_no_surface_or_normalization_gap,llm,对 AI Agent 的工具调用实施最小权限、沙箱隔离与高危操作人工确认
+syn_0063,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0063,红队评估,FP,pentest,gold_boundary_or_normalization_disagreement,llm,以上学历，硕士优先。 - 加分/实际工作场景：对智能客服/代码助手进行红队测试，验证其是否会被诱导泄露系统提示词或越权调用后端接口。 - 加分/
+syn_0064,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,工作严谨细致、责任心强，能适应短期出差
+syn_0064,隐私合规,FN,security,model_miss_with_explicit_surface,llm,跟踪数据安全法、个人信息保护法及行业监管要求，开展数据分类分级与合规评估
+syn_0064,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0065,EDR,FN,security,gold_no_surface_or_normalization_gap,llm,负责容器与 Kubernetes 安全：镜像扫描、准入控制、编排配置加固与运行时检测
+syn_0065,Kubernetes,FN,sysops,model_miss_with_explicit_surface,llm,熟悉 Docker/Kubernetes 架构及其常见攻击面与加固方法
+syn_0065,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,具备 Python/Terraform 自动化能力，能够落地合规检查即代码
+syn_0065,Terraform,FP,unknown,unsupported_hallucination,llm,
+syn_0065,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,与事件溯源。 2. 负责阿里云/华为云/AWS 等云平台安全架构设计、安全基线运营与最佳实践落地。 3. 运营云原生安全平台 CWPP，并与 SIE
+syn_0065,漏洞扫描,FP,security,unsupported_hallucination,llm,
+syn_0066,LangChain,FN,devai,gold_no_surface_or_normalization_gap,llm,熟悉大语言模型基本原理，具备 Prompt 工程、RAG 与 AI Agent 开发经验
+syn_0066,NIST CSF,FN,compliance,gold_no_surface_or_normalization_gap,llm,了解 OWASP LLM Top 10、NIST AI RMF/AI 600-1 等 AI 安全与治理框架
+syn_0066,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,具备优秀的论文阅读、实验设计、技术文档撰写与沟通能力
+syn_0066,密码学应用,FN,security,gold_no_surface_or_normalization_gap,llm,建设数据分类分级、脱敏、加密与 DLP 能力，保障训练与推理数据全生命周期安全
+syn_0066,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,使用机器学习/深度学习进行异常检测、告警关联与用户行为分析建模
+syn_0066,身份与访问管理,FN,security,gold_no_surface_or_normalization_gap,llm,设计 RAG 知识库安全架构，实现文档权限隔离、内容过滤、引用溯源与审计
+syn_0066,零信任架构,FN,security,gold_no_surface_or_normalization_gap,llm,对 AI Agent 的工具调用实施最小权限、沙箱隔离与高危操作人工确认
+syn_0066,告警研判,FP,soc,unsupported_hallucination,llm,
+syn_0066,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0066,风险评估,FP,security,unsupported_hallucination,llm,
+syn_0067,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0067,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0067,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0067,漏洞利用开发,FN,binary,gold_no_surface_or_normalization_gap,llm,复现最新 CVE 漏洞，编写 PoC/EXP 并推动检测规则落地
+syn_0067,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0067,漏洞管理,FP,security,unsupported_hallucination,llm,
+syn_0068,应急响应,FN,security,gold_no_surface_or_normalization_gap,llm,编写安全管理制度、应急预案与合规报告，组织全员安全意识培训
+syn_0068,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,工作严谨细致、责任心强，能适应短期出差
+syn_0068,隐私合规,FN,security,model_miss_with_explicit_surface,llm,跟踪数据安全法、个人信息保护法及行业监管要求，开展数据分类分级与合规评估
+syn_0068,数据安全,FP,security,gold_boundary_or_normalization_disagreement,llm,企业，专注于网络安全产品与安全运营服务，办公地点：上海。 【岗位名称】数据安全治理顾问 【工作地点】上海 【经验要求】1-3年 【学历要求】硕士 【
+syn_0068,等保测评师,FP,unknown,unsupported_hallucination,llm,
+syn_0069,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,引入大模型进行代码安全审计、漏洞修复建议生成，并系统评估误报与漏报
+syn_0069,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,建设漏洞全生命周期管理流程，联动研发推动修复闭环与度量
+syn_0069,自动化运维,FN,sysops,model_miss_with_explicit_surface,llm,熟悉 DevOps 工具链：Git、GitLab CI/Jenkins、Docker、Kubernetes
+syn_0069,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,命周期管理流程，联动研发推动修复闭环与度量。 3. 自研漏洞管理、安全基线核查与告警自动化平台及工具链。 4. 引入大模型进行代码安全审计、漏洞修复
+syn_0069,漏洞扫描,FP,security,unsupported_hallucination,llm,
+syn_0070,恶意代码分析,FN,security,model_miss_with_explicit_surface,llm,参与 EDR、沙箱等安全产品的客户端检测能力建设
+syn_0070,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,对底层技术有强烈热情，学习能力强，能够承受深度研究工作的压力
+syn_0070,Linux,FP,sysops,gold_boundary_or_normalization_disagreement,llm,、计算机相关专业本科及以上学历，硕士优先。 - 熟悉 Windows/Linux 系统底层机制、文件格式与常见漏洞利用技术。 - 熟练使用 IDA P
+syn_0071,CVE漏洞复现,FN,pentest,model_miss_with_explicit_surface,llm,有 CVE 编号、CTF 获奖、漏洞赏金或知名安全会议议题者优先
+syn_0071,恶意代码分析,FN,security,gold_no_surface_or_normalization_gap,llm,参与 EDR、沙箱等安全产品的客户端检测能力建设
+syn_0071,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,对底层技术有强烈热情，学习能力强，能够承受深度研究工作的压力
+syn_0071,Linux,FP,sysops,gold_boundary_or_normalization_disagreement,llm,获奖、漏洞赏金或知名安全会议议题者优先。 - 熟悉 Windows/Linux 系统底层机制、文件格式与常见漏洞利用技术。 - 网络安全、计算机相关
+syn_0071,文档撰写,FP,soft,unsupported_hallucination,llm,
+syn_0072,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,探索利用大语言模型对告警日志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力
+syn_0072,RAG检索增强,FN,devai,gold_no_surface_or_normalization_gap,llm,探索利用大语言模型对告警日志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力
+syn_0072,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,使用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本
+syn_0072,安全整改,FP,compliance,unsupported_hallucination,llm,
+syn_0072,防火墙技术,FP,network,gold_boundary_or_normalization_disagreement,llm,肥 【经验要求】5-10年 【学历要求】本科 【岗位职责】 1. 运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台。
+syn_0073,HTTP/HTTPS,FN,network,implicit_semantic_gap,llm,对跨省专线抖动、丢包等疑难问题进行抓包分析并推动运营商闭环
+syn_0073,应急响应,FN,security,gold_no_surface_or_normalization_gap,llm,负责网络设备配置备份、固件升级与网络应急预案演练，保障重大活动期间网络稳定
+syn_0073,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,负责网络设备配置备份、固件升级与网络应急预案演练，保障重大活动期间网络稳定
+syn_0073,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,编写 Shell/Python 巡检脚本与 Ansible 自动化作业，提升网络交付与巡检效率
+syn_0073,软考网络工程师,FP,unknown,unsupported_hallucination,llm,
+syn_0074,EDR,FN,security,gold_no_surface_or_normalization_gap,llm,负责容器与 Kubernetes 安全：镜像扫描、准入控制、编排配置加固与运行时检测
+syn_0074,密码学应用,FN,security,gold_no_surface_or_normalization_gap,llm,深入理解 IAM、VPC、安全组、KMS 等云安全机制与责任共担模型
+syn_0074,身份与访问管理,FN,security,model_miss_with_explicit_surface,llm,深入理解 IAM、VPC、安全组、KMS 等云安全机制与责任共担模型
+syn_0074,Terraform,FP,unknown,unsupported_hallucination,llm,
+syn_0074,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,与事件溯源。 5. 负责阿里云/华为云/AWS 等云平台安全架构设计、安全基线运营与最佳实践落地。 【任职要求】 - 学历专业：硕士及以上学历，计算
+syn_0074,数字取证,FP,security,unsupported_hallucination,llm,
+syn_0074,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0074,漏洞管理,FP,security,unsupported_hallucination,llm,
+syn_0075,应急响应,FN,security,gold_no_surface_or_normalization_gap,llm,编写安全管理制度、应急预案与合规报告，组织全员安全意识培训
+syn_0075,网络安全基础,FP,security,gold_boundary_or_normalization_disagreement,llm,评估与整改复验。 【任职要求】 - 学历专业：本科及以上学历，计算机、网络安全、通信等相关专业优先（特别优秀者可适当放宽）。 - 经验要求：1-3年
+syn_0076,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,探索利用大语言模型对告警日志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力
+syn_0076,RAG检索增强,FN,devai,gold_no_surface_or_normalization_gap,llm,探索利用大语言模型对告警日志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力
+syn_0076,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,使用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本
+syn_0077,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,工作严谨细致、责任心强，能适应短期出差
+syn_0077,隐私合规,FN,security,gold_no_surface_or_normalization_gap,llm,跟踪数据安全法、个人信息保护法及行业监管要求，开展数据分类分级与合规评估
+syn_0077,数据安全,FP,security,unsupported_hallucination,llm,
+syn_0077,等保测评师,FP,unknown,unsupported_hallucination,llm,
+syn_0078,HTTP/HTTPS,FN,network,implicit_semantic_gap,llm,对跨省专线抖动、丢包等疑难问题进行抓包分析并推动运营商闭环
+syn_0078,应急响应,FN,security,gold_no_surface_or_normalization_gap,llm,负责网络设备配置备份、固件升级与网络应急预案演练，保障重大活动期间网络稳定
+syn_0078,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,负责网络设备配置备份、固件升级与网络应急预案演练，保障重大活动期间网络稳定
+syn_0078,身份与访问管理,FN,security,model_miss_with_explicit_surface,llm,配合安全团队划分安全域、梳理访问控制策略并完成防火墙策略变更
+syn_0078,软考信息安全工程师,FN,cert,model_miss_with_explicit_surface,llm,熟悉华为/H3C/思科等主流厂商设备配置，持有 CCNA/CCNP 或软考网络工程师证书者优先
+syn_0078,攻防演练,FP,security,unsupported_hallucination,llm,
+syn_0079,HTTP/HTTPS,FN,network,implicit_semantic_gap,llm,对跨省专线抖动、丢包等疑难问题进行抓包分析并推动运营商闭环
+syn_0079,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,责任心强，能接受值班与重大活动保障
+syn_0079,身份与访问管理,FN,security,model_miss_with_explicit_surface,llm,配合安全团队划分安全域、梳理访问控制策略并完成防火墙策略变更
+syn_0079,软考信息安全工程师,FN,cert,model_miss_with_explicit_surface,llm,熟悉华为/H3C/思科等主流厂商设备配置，持有 CCNA/CCNP 或软考网络工程师证书者优先
+syn_0079,软考网络工程师,FP,unknown,unsupported_hallucination,llm,
+syn_0080,DevSecOps,FN,devai,implicit_semantic_gap,llm,把安全扫描做成代码合并的强制门禁，并按仓库/团队输出漏洞趋势看板
+syn_0080,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,引入大模型进行代码安全审计、漏洞修复建议生成，并系统评估误报与漏报
+syn_0080,安全审计,FN,compliance,implicit_semantic_gap,llm,设计带权限隔离与审计的智能审计助手，防止模型输出不可信修复代码直接上线
+syn_0080,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,建设漏洞全生命周期管理流程，联动研发推动修复闭环与度量
+syn_0080,自动化运维,FN,sysops,model_miss_with_explicit_surface,llm,熟悉 DevOps 工具链：Git、GitLab CI/Jenkins、Docker、Kubernetes
+syn_0080,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,求】3-5年 【学历要求】本科 【岗位职责】 1. 自研漏洞管理、安全基线核查与告警自动化平台及工具链。 2. 建设漏洞全生命周期管理流程，联动研发
+syn_0081,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,引入大模型进行代码安全审计、漏洞修复建议生成，并系统评估误报与漏报
+syn_0081,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,建设漏洞全生命周期管理流程，联动研发推动修复闭环与度量
+syn_0081,沟通表达,FN,soft,gold_no_surface_or_normalization_gap,llm,具备良好的团队协作、文档撰写与跨团队推动能力
+syn_0081,自动化运维,FN,sysops,model_miss_with_explicit_surface,llm,熟悉 DevOps 工具链：Git、GitLab CI/Jenkins、Docker、Kubernetes
+syn_0081,漏洞扫描,FP,security,unsupported_hallucination,llm,
+syn_0081,身份与访问管理,FP,security,unsupported_hallucination,llm,
+syn_0082,LangChain,FN,devai,gold_no_surface_or_normalization_gap,llm,熟悉大语言模型基本原理，具备 Prompt 工程、RAG 与 AI Agent 开发经验
+syn_0082,NIST CSF,FN,compliance,gold_no_surface_or_normalization_gap,llm,了解 OWASP LLM Top 10、NIST AI RMF/AI 600-1 等 AI 安全与治理框架
+syn_0082,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,具备优秀的论文阅读、实验设计、技术文档撰写与沟通能力
+syn_0082,密码学应用,FN,security,gold_no_surface_or_normalization_gap,llm,建设数据分类分级、脱敏、加密与 DLP 能力，保障训练与推理数据全生命周期安全
+syn_0082,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,使用机器学习/深度学习进行异常检测、告警关联与用户行为分析建模
+syn_0082,隐私合规,FN,security,model_miss_with_explicit_surface,llm,跟踪大模型安全、隐私计算与 AI 治理框架前沿，输出研究报告与内部规范
+syn_0082,零信任架构,FN,security,gold_no_surface_or_normalization_gap,llm,对 AI Agent 的工具调用实施最小权限、沙箱隔离与高危操作人工确认
+syn_0082,NIST AI RMF/AI 600-1,FP,unknown,unsupported_hallucination,llm,
+syn_0082,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0083,LangChain,FN,devai,gold_no_surface_or_normalization_gap,llm,熟悉大语言模型基本原理，具备 Prompt 工程、RAG 与 AI Agent 开发经验
+syn_0083,NIST CSF,FN,compliance,gold_no_surface_or_normalization_gap,llm,了解 OWASP LLM Top 10、NIST AI RMF/AI 600-1 等 AI 安全与治理框架
+syn_0083,安全审计,FN,compliance,gold_no_surface_or_normalization_gap,llm,设计 RAG 知识库安全架构，实现文档权限隔离、内容过滤、引用溯源与审计
+syn_0083,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,使用机器学习/深度学习进行异常检测、告警关联与用户行为分析建模
+syn_0083,零信任架构,FN,security,gold_no_surface_or_normalization_gap,llm,对 AI Agent 的工具调用实施最小权限、沙箱隔离与高危操作人工确认
+syn_0083,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0084,HTTP/HTTPS,FN,network,implicit_semantic_gap,llm,对跨省专线抖动、丢包等疑难问题进行抓包分析并推动运营商闭环
+syn_0084,应急响应,FN,security,gold_no_surface_or_normalization_gap,llm,负责网络设备配置备份、固件升级与网络应急预案演练，保障重大活动期间网络稳定
+syn_0084,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,负责网络设备配置备份、固件升级与网络应急预案演练，保障重大活动期间网络稳定
+syn_0084,身份与访问管理,FN,security,model_miss_with_explicit_surface,llm,配合安全团队划分安全域、梳理访问控制策略并完成防火墙策略变更
+syn_0084,软考网络工程师,FP,unknown,unsupported_hallucination,llm,
+syn_0085,HTTP/HTTPS,FN,network,implicit_semantic_gap,llm,对跨省专线抖动、丢包等疑难问题进行抓包分析并推动运营商闭环
+syn_0085,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,责任心强，能接受值班与重大活动保障
+syn_0085,身份与访问管理,FN,security,model_miss_with_explicit_surface,llm,配合安全团队划分安全域、梳理访问控制策略并完成防火墙策略变更
+syn_0085,软考网络工程师,FP,unknown,unsupported_hallucination,llm,
+syn_0086,Docker,FN,sysops,gold_no_surface_or_normalization_gap,llm,将安全能力嵌入 CI/CD 流水线，落地 SAST、DAST、SCA 与容器镜像扫描
+syn_0086,Git,FN,devai,gold_no_surface_or_normalization_gap,llm,参与安全架构评审、代码审计与开源组件治理，推动安全左移
+syn_0086,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,引入大模型进行代码安全审计、漏洞修复建议生成，并系统评估误报与漏报
+syn_0086,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,建设漏洞全生命周期管理流程，联动研发推动修复闭环与度量
+syn_0086,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,计、漏洞修复建议生成，并系统评估误报与漏报。 3. 自研漏洞管理、安全基线核查与告警自动化平台及工具链。 4. 将安全能力嵌入 CI/CD 流水线，
+syn_0086,漏洞扫描,FP,security,unsupported_hallucination,llm,
+syn_0086,自动化运维,FP,sysops,gold_boundary_or_normalization_disagreement,llm,洞管理、安全基线核查与告警自动化平台及工具链。 4. 将安全能力嵌入 CI/CD 流水线，落地 SAST、DAST、SCA 与容器镜像扫描。 5. 负
+syn_0086,身份与访问管理,FP,security,unsupported_hallucination,llm,
+syn_0087,LangChain,FN,devai,gold_no_surface_or_normalization_gap,llm,熟悉大语言模型基本原理，具备 Prompt 工程、RAG 与 AI Agent 开发经验
+syn_0087,NIST CSF,FN,compliance,gold_no_surface_or_normalization_gap,llm,了解 OWASP LLM Top 10、NIST AI RMF/AI 600-1 等 AI 安全与治理框架
+syn_0087,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,使用机器学习/深度学习进行异常检测、告警关联与用户行为分析建模
+syn_0087,零信任架构,FN,security,gold_no_surface_or_normalization_gap,llm,对 AI Agent 的工具调用实施最小权限、沙箱隔离与高危操作人工确认
+syn_0087,告警研判,FP,soc,unsupported_hallucination,llm,
+syn_0087,红队评估,FP,pentest,gold_boundary_or_normalization_disagreement,llm,gent 开发经验。 - 加分/实际工作场景：对智能客服/代码助手进行红队测试，验证其是否会被诱导泄露系统提示词或越权调用后端接口。 - 加分/
+syn_0088,EDR,FN,security,gold_no_surface_or_normalization_gap,llm,负责容器与 Kubernetes 安全：镜像扫描、准入控制、编排配置加固与运行时检测
+syn_0088,Kubernetes,FN,sysops,model_miss_with_explicit_surface,llm,熟悉 Docker/Kubernetes 架构及其常见攻击面与加固方法
+syn_0088,密码学应用,FN,security,gold_no_surface_or_normalization_gap,llm,深入理解 IAM、VPC、安全组、KMS 等云安全机制与责任共担模型
+syn_0088,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,具备 Python/Terraform 自动化能力，能够落地合规检查即代码
+syn_0088,DevSecOps,FP,devai,unsupported_hallucination,llm,
+syn_0088,Terraform,FP,unknown,unsupported_hallucination,llm,
+syn_0088,安全事件处置,FP,soc,unsupported_hallucination,llm,
+syn_0088,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,警自动处置。 3. 负责阿里云/华为云/AWS 等云平台安全架构设计、安全基线运营与最佳实践落地。 4. 参与云上攻防演练、云安全应急响应与事件溯源
+syn_0088,安全审计,FP,compliance,unsupported_hallucination,llm,
+syn_0088,漏洞扫描,FP,security,unsupported_hallucination,llm,
+syn_0088,漏洞管理,FP,security,unsupported_hallucination,llm,
+syn_0089,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,引入大模型进行代码安全审计、漏洞修复建议生成，并系统评估误报与漏报
+syn_0089,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,建设漏洞全生命周期管理流程，联动研发推动修复闭环与度量
+syn_0089,DevSecOps,FP,devai,unsupported_hallucination,llm,
+syn_0089,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,求】1-3年 【学历要求】本科 【岗位职责】 1. 自研漏洞管理、安全基线核查与告警自动化平台及工具链。 2. 引入大模型进行代码安全审计、漏洞修复
+syn_0089,安全整改,FP,compliance,unsupported_hallucination,llm,
+syn_0089,漏洞扫描,FP,security,unsupported_hallucination,llm,
+syn_0090,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,引入大模型进行代码安全审计、漏洞修复建议生成，并系统评估误报与漏报
+syn_0090,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,建设漏洞全生命周期管理流程，联动研发推动修复闭环与度量
+syn_0090,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,命周期管理流程，联动研发推动修复闭环与度量。 4. 自研漏洞管理、安全基线核查与告警自动化平台及工具链。 5. 负责容器与 Kubernetes 安
+syn_0090,漏洞扫描,FP,security,unsupported_hallucination,llm,
+syn_0091,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,掌握 Python/Java/Go 至少一门语言，能够编写安全工具与 PoC
+syn_0091,Web安全,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0091,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0091,漏洞利用开发,FN,binary,gold_no_surface_or_normalization_gap,llm,复现最新 CVE 漏洞，编写 PoC/EXP 并推动检测规则落地
+syn_0091,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0092,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0092,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0092,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0092,漏洞利用开发,FN,binary,gold_no_surface_or_normalization_gap,llm,复现最新 CVE 漏洞，编写 PoC/EXP 并推动检测规则落地
+syn_0092,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0093,HTTP/HTTPS,FN,network,implicit_semantic_gap,llm,对跨省专线抖动、丢包等疑难问题进行抓包分析并推动运营商闭环
+syn_0093,应急响应,FN,security,gold_no_surface_or_normalization_gap,llm,负责网络设备配置备份、固件升级与网络应急预案演练，保障重大活动期间网络稳定
+syn_0093,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,负责网络设备配置备份、固件升级与网络应急预案演练，保障重大活动期间网络稳定
+syn_0093,软考信息安全工程师,FN,cert,model_miss_with_explicit_surface,llm,熟悉华为/H3C/思科等主流厂商设备配置，持有 CCNA/CCNP 或软考网络工程师证书者优先
+syn_0093,软考网络工程师,FP,unknown,unsupported_hallucination,llm,
+syn_0094,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,责任心强，能接受值班与重大活动保障
+syn_0094,身份与访问管理,FN,security,model_miss_with_explicit_surface,llm,配合安全团队划分安全域、梳理访问控制策略并完成防火墙策略变更
+syn_0094,网络监控与故障处理,FP,unknown,unsupported_hallucination,llm,
+syn_0094,软考网络工程师,FP,unknown,unsupported_hallucination,llm,
+syn_0095,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0095,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0095,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0095,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0096,HTTP/HTTPS,FN,network,implicit_semantic_gap,llm,对跨省专线抖动、丢包等疑难问题进行抓包分析并推动运营商闭环
+syn_0096,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,负责网络设备配置备份、固件升级与网络应急预案演练，保障重大活动期间网络稳定
+syn_0096,身份与访问管理,FN,security,model_miss_with_explicit_surface,llm,配合安全团队划分安全域、梳理访问控制策略并完成防火墙策略变更
+syn_0096,软考信息安全工程师,FN,cert,model_miss_with_explicit_surface,llm,熟悉华为/H3C/思科等主流厂商设备配置，持有 CCNA/CCNP 或软考网络工程师证书者优先
+syn_0096,抓包分析,FP,unknown,unsupported_hallucination,llm,
+syn_0096,软考网络工程师,FP,unknown,unsupported_hallucination,llm,
+syn_0097,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0097,Web安全,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0097,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0097,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0097,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0097,Sqlmap,FP,unknown,unsupported_hallucination,llm,
+syn_0098,CVE漏洞复现,FN,pentest,model_miss_with_explicit_surface,llm,有 CVE 编号、CTF 获奖、漏洞赏金或知名安全会议议题者优先
+syn_0098,恶意代码分析,FN,security,gold_no_surface_or_normalization_gap,llm,参与 EDR、沙箱等安全产品的客户端检测能力建设
+syn_0098,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,对底层技术有强烈热情，学习能力强，能够承受深度研究工作的压力
+syn_0098,Linux,FP,sysops,gold_boundary_or_normalization_disagreement,llm,4dbg/OllyDbg 等逆向调试工具。 - 熟悉 Windows/Linux 系统底层机制、文件格式与常见漏洞利用技术。 - 网络安全、计算机相关
+syn_0099,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0099,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0099,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0099,漏洞利用开发,FN,binary,gold_no_surface_or_normalization_gap,llm,复现最新 CVE 漏洞，编写 PoC/EXP 并推动检测规则落地
+syn_0099,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0101,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,引入大模型进行代码安全审计、漏洞修复建议生成，并系统评估误报与漏报
+syn_0101,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,建设漏洞全生命周期管理流程，联动研发推动修复闭环与度量
+syn_0101,GitLab CI/Jenkins,FP,unknown,unsupported_hallucination,llm,
+syn_0101,SCA,FP,unknown,unsupported_hallucination,llm,
+syn_0101,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,】5-10年 【学历要求】本科 【岗位职责】 1. 自研漏洞管理、安全基线核查与告警自动化平台及工具链。 2. 将安全能力嵌入 CI/CD 流水线，
+syn_0101,安全架构评审,FP,unknown,unsupported_hallucination,llm,
+syn_0101,漏洞扫描,FP,security,unsupported_hallucination,llm,
+syn_0101,身份与访问管理,FP,security,unsupported_hallucination,llm,
+syn_0102,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0102,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0102,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0103,HTTP/HTTPS,FN,network,implicit_semantic_gap,llm,对跨省专线抖动、丢包等疑难问题进行抓包分析并推动运营商闭环
+syn_0103,应急响应,FN,security,gold_no_surface_or_normalization_gap,llm,负责网络设备配置备份、固件升级与网络应急预案演练，保障重大活动期间网络稳定
+syn_0103,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,负责网络设备配置备份、固件升级与网络应急预案演练，保障重大活动期间网络稳定
+syn_0103,软考信息安全工程师,FN,cert,model_miss_with_explicit_surface,llm,熟悉华为/H3C/思科等主流厂商设备配置，持有 CCNA/CCNP 或软考网络工程师证书者优先
+syn_0103,软考网络工程师,FP,unknown,unsupported_hallucination,llm,
+syn_0104,CVE漏洞复现,FN,pentest,model_miss_with_explicit_surface,llm,有 CVE 编号、CTF 获奖、漏洞赏金或知名安全会议议题者优先
+syn_0104,恶意代码分析,FN,security,gold_no_surface_or_normalization_gap,llm,参与 EDR、沙箱等安全产品的客户端检测能力建设
+syn_0104,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,对底层技术有强烈热情，学习能力强，能够承受深度研究工作的压力
+syn_0104,Linux,FP,sysops,gold_boundary_or_normalization_disagreement,llm,获奖、漏洞赏金或知名安全会议议题者优先。 - 熟悉 Windows/Linux 系统底层机制、文件格式与常见漏洞利用技术。 - 熟练使用 IDA P
+syn_0105,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,负责网络设备配置备份、固件升级与网络应急预案演练，保障重大活动期间网络稳定
+syn_0105,身份与访问管理,FN,security,model_miss_with_explicit_surface,llm,配合安全团队划分安全域、梳理访问控制策略并完成防火墙策略变更
+syn_0106,威胁情报,FN,soc,implicit_semantic_gap,llm,在重保期间对真实攻击行为进行持续追踪、溯源与反制
+syn_0106,安全设备运营,FN,soc,gold_no_surface_or_normalization_gap,llm,运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台
+syn_0106,攻防演练,FN,security,implicit_semantic_gap,llm,在重保期间对真实攻击行为进行持续追踪、溯源与反制
+syn_0106,文档撰写,FN,soft,gold_no_surface_or_normalization_gap,llm,对确认的安全事件执行遏制、根除、恢复与复盘，编写应急响应报告
+syn_0106,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,使用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本
+syn_0106,防火墙技术,FP,network,gold_boundary_or_normalization_disagreement,llm,认的安全事件执行遏制、根除、恢复与复盘，编写应急响应报告。 2. 运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台。
+syn_0107,Prompt工程,FN,devai,implicit_semantic_gap,llm,构建检索增强的安全知识库，让值班分析师用自然语言快速查询处置预案
+syn_0107,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,使用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本
+syn_0107,数字取证,FP,security,unsupported_hallucination,llm,
+syn_0108,安全事件处置,FN,soc,gold_no_surface_or_normalization_gap,llm,对确认的安全事件执行遏制、根除、恢复与复盘，编写应急响应报告
+syn_0108,安全设备运营,FN,soc,gold_no_surface_or_normalization_gap,llm,运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台
+syn_0108,文档撰写,FN,soft,gold_no_surface_or_normalization_gap,llm,对确认的安全事件执行遏制、根除、恢复与复盘，编写应急响应报告
+syn_0108,告警研判,FP,soc,unsupported_hallucination,llm,
+syn_0108,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0108,防火墙技术,FP,network,gold_boundary_or_normalization_disagreement,llm,结合威胁情报开展 IOC 匹配、告警降噪与主动威胁狩猎。 4. 运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台。
+syn_0109,CVE漏洞复现,FN,pentest,model_miss_with_explicit_surface,llm,有 CVE 编号、CTF 获奖、漏洞赏金或知名安全会议议题者优先
+syn_0109,威胁狩猎,FN,soc,implicit_semantic_gap,llm,还原加壳木马的 C2 协议与持久化机制，并在全网终端中完成狩猎
+syn_0109,恶意代码分析,FN,security,gold_no_surface_or_normalization_gap,llm,跟踪 APT 活动与最新漏洞披露，产出威胁情报与检测方案
+syn_0109,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,对底层技术有强烈热情，学习能力强，能够承受深度研究工作的压力
+syn_0109,Linux,FP,sysops,gold_boundary_or_normalization_disagreement,llm,C/C++ 语言与 x86/ARM 汇编。 - 熟悉 Windows/Linux 系统底层机制、文件格式与常见漏洞利用技术。 - 对底层技术有强烈热情
+syn_0109,文档撰写,FP,soft,unsupported_hallucination,llm,
+syn_0110,EDR,FN,security,gold_no_surface_or_normalization_gap,llm,负责容器与 Kubernetes 安全：镜像扫描、准入控制、编排配置加固与运行时检测
+syn_0110,密码学应用,FN,security,gold_no_surface_or_normalization_gap,llm,深入理解 IAM、VPC、安全组、KMS 等云安全机制与责任共担模型
+syn_0110,身份与访问管理,FN,security,model_miss_with_explicit_surface,llm,深入理解 IAM、VPC、安全组、KMS 等云安全机制与责任共担模型
+syn_0110,安全事件处置,FP,soc,unsupported_hallucination,llm,
+syn_0110,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,计日志配置。 2. 负责阿里云/华为云/AWS 等云平台安全架构设计、安全基线运营与最佳实践落地。 3. 负责容器与 Kubernetes 安全：镜
+syn_0111,安全事件处置,FN,soc,gold_no_surface_or_normalization_gap,llm,对确认的安全事件执行遏制、根除、恢复与复盘，编写应急响应报告
+syn_0111,安全设备运营,FN,soc,gold_no_surface_or_normalization_gap,llm,运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台
+syn_0111,防火墙技术,FP,network,gold_boundary_or_normalization_disagreement,llm,海 【经验要求】5-10年 【学历要求】硕士 【岗位职责】 1. 运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台。
+syn_0112,Go,FN,devai,gold_no_surface_or_normalization_gap,llm,自研漏洞管理、安全基线核查与告警自动化平台及工具链
+syn_0112,Java,FN,devai,gold_no_surface_or_normalization_gap,llm,自研漏洞管理、安全基线核查与告警自动化平台及工具链
+syn_0112,Python,FN,devai,gold_no_surface_or_normalization_gap,llm,自研漏洞管理、安全基线核查与告警自动化平台及工具链
+syn_0112,大语言模型,FN,devai,implicit_semantic_gap,llm,设计带权限隔离与审计的智能审计助手，防止模型输出不可信修复代码直接上线
+syn_0112,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,建设漏洞全生命周期管理流程，联动研发推动修复闭环与度量
+syn_0112,自动化运维,FN,sysops,model_miss_with_explicit_surface,llm,熟悉 DevOps 工具链：Git、GitLab CI/Jenkins、Docker、Kubernetes
+syn_0112,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,es 安全策略即代码、准入控制与运行时防护。 4. 自研漏洞管理、安全基线核查与告警自动化平台及工具链。 5. 将安全能力嵌入 CI/CD 流水线，
+syn_0112,身份与访问管理,FP,security,unsupported_hallucination,llm,
+syn_0113,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,掌握 Python/Java/Go 至少一门语言，能够编写安全工具与 PoC
+syn_0113,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0113,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0114,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0114,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0114,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0114,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0115,Prompt工程,FN,devai,implicit_semantic_gap,llm,构建检索增强的安全知识库，让值班分析师用自然语言快速查询处置预案
+syn_0115,安全设备运营,FN,soc,gold_no_surface_or_normalization_gap,llm,运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台
+syn_0115,文档撰写,FN,soft,gold_no_surface_or_normalization_gap,llm,定期输出安全运营周报月报，跟踪漏洞修复、安全基线核查与整改闭环
+syn_0115,告警研判,FP,soc,unsupported_hallucination,llm,
+syn_0115,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0115,防火墙技术,FP,network,gold_boundary_or_normalization_disagreement,llm,认的安全事件执行遏制、根除、恢复与复盘，编写应急响应报告。 6. 运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台。
+syn_0116,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,探索利用大语言模型对告警日志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力
+syn_0116,威胁情报,FN,soc,implicit_semantic_gap,llm,在重保期间对真实攻击行为进行持续追踪、溯源与反制
+syn_0116,安全设备运营,FN,soc,gold_no_surface_or_normalization_gap,llm,运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台
+syn_0116,攻防演练,FN,security,implicit_semantic_gap,llm,在重保期间对真实攻击行为进行持续追踪、溯源与反制
+syn_0116,文档撰写,FN,soft,gold_no_surface_or_normalization_gap,llm,定期输出安全运营周报月报，跟踪漏洞修复、安全基线核查与整改闭环
+syn_0116,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,使用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本
+syn_0116,威胁狩猎,FP,soc,unsupported_hallucination,llm,
+syn_0116,安全整改,FP,compliance,unsupported_hallucination,llm,
+syn_0116,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0116,防火墙技术,FP,network,gold_boundary_or_normalization_disagreement,llm,用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本。 2. 运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台。
+syn_0117,LangChain,FN,devai,gold_no_surface_or_normalization_gap,llm,熟悉大语言模型基本原理，具备 Prompt 工程、RAG 与 AI Agent 开发经验
+syn_0117,NIST CSF,FN,compliance,gold_no_surface_or_normalization_gap,llm,了解 OWASP LLM Top 10、NIST AI RMF/AI 600-1 等 AI 安全与治理框架
+syn_0117,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,具备优秀的论文阅读、实验设计、技术文档撰写与沟通能力
+syn_0117,安全审计,FN,compliance,gold_no_surface_or_normalization_gap,llm,设计 RAG 知识库安全架构，实现文档权限隔离、内容过滤、引用溯源与审计
+syn_0117,密码学应用,FN,security,gold_no_surface_or_normalization_gap,llm,建设数据分类分级、脱敏、加密与 DLP 能力，保障训练与推理数据全生命周期安全
+syn_0117,数据分析,FN,devai,implicit_semantic_gap,llm,用无监督模型对实体行为日志建模，发现账号被盗与内部违规访问
+syn_0117,零信任架构,FN,security,gold_no_surface_or_normalization_gap,llm,对 AI Agent 的工具调用实施最小权限、沙箱隔离与高危操作人工确认
+syn_0117,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0118,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,引入大模型进行代码安全审计、漏洞修复建议生成，并系统评估误报与漏报
+syn_0118,安全审计,FN,compliance,implicit_semantic_gap,llm,设计带权限隔离与审计的智能审计助手，防止模型输出不可信修复代码直接上线
+syn_0118,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,建设漏洞全生命周期管理流程，联动研发推动修复闭环与度量
+syn_0118,SCA,FP,unknown,unsupported_hallucination,llm,
+syn_0118,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,】5-10年 【学历要求】硕士 【岗位职责】 1. 自研漏洞管理、安全基线核查与告警自动化平台及工具链。 2. 负责容器与 Kubernetes 安
+syn_0118,漏洞扫描,FP,security,unsupported_hallucination,llm,
+syn_0119,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0119,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0119,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0119,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0120,EDR,FN,security,gold_no_surface_or_normalization_gap,llm,负责容器与 Kubernetes 安全：镜像扫描、准入控制、编排配置加固与运行时检测
+syn_0120,密码学应用,FN,security,gold_no_surface_or_normalization_gap,llm,深入理解 IAM、VPC、安全组、KMS 等云安全机制与责任共担模型
+syn_0120,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,警自动处置。 3. 负责阿里云/华为云/AWS 等云平台安全架构设计、安全基线运营与最佳实践落地。 4. 负责容器与 Kubernetes 安全：镜
+syn_0120,安全运营,FP,security,unsupported_hallucination,llm,
+syn_0120,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0120,漏洞扫描,FP,security,unsupported_hallucination,llm,
+syn_0121,应急响应,FN,security,gold_no_surface_or_normalization_gap,llm,编写安全管理制度、应急预案与合规报告，组织全员安全意识培训
+syn_0121,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,工作严谨细致、责任心强，能适应短期出差
+syn_0121,安全域划分,FP,security,unsupported_hallucination,llm,
+syn_0121,数据安全,FP,security,gold_boundary_or_normalization_disagreement,llm,业级安全产品研发与交付的技术驱动型公司，办公地点：杭州。 【岗位名称】数据安全治理顾问 【工作地点】杭州 【经验要求】3-5年 【学历要求】本科 【
+syn_0121,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0122,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,引入大模型进行代码安全审计、漏洞修复建议生成，并系统评估误报与漏报
+syn_0122,安全审计,FN,compliance,implicit_semantic_gap,llm,设计带权限隔离与审计的智能审计助手，防止模型输出不可信修复代码直接上线
+syn_0122,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,建设漏洞全生命周期管理流程，联动研发推动修复闭环与度量
+syn_0122,SCA,FP,unknown,unsupported_hallucination,llm,
+syn_0122,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,命周期管理流程，联动研发推动修复闭环与度量。 4. 自研漏洞管理、安全基线核查与告警自动化平台及工具链。 5. 参与安全架构评审、代码审计与开源组件
+syn_0122,安全运营,FP,security,gold_boundary_or_normalization_disagreement,llm,光智能科技股份有限公司（模拟），国家高新技术企业，专注于网络安全产品与安全运营服务，办公地点：深圳。 【岗位名称】安全研发工程师 【工作地点】深圳
+syn_0122,漏洞扫描,FP,security,unsupported_hallucination,llm,
+syn_0123,LangChain,FN,devai,gold_no_surface_or_normalization_gap,llm,熟悉大语言模型基本原理，具备 Prompt 工程、RAG 与 AI Agent 开发经验
+syn_0123,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,使用机器学习/深度学习进行异常检测、告警关联与用户行为分析建模
+syn_0123,零信任架构,FN,security,gold_no_surface_or_normalization_gap,llm,对 AI Agent 的工具调用实施最小权限、沙箱隔离与高危操作人工确认
+syn_0124,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,探索利用大语言模型对告警日志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力
+syn_0124,安全整改,FP,compliance,unsupported_hallucination,llm,
+syn_0125,安全审计,FN,compliance,gold_no_surface_or_normalization_gap,llm,建立并维护 ISO27001 信息安全管理体系，组织内部审核与管理评审
+syn_0125,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,工作严谨细致、责任心强，能适应短期出差
+syn_0125,等保测评,FN,compliance,model_miss_with_explicit_surface,llm,开展等保 2.0 定级备案、差距分析、测评配合与安全整改落地
+syn_0125,隐私合规,FN,security,gold_no_surface_or_normalization_gap,llm,跟踪数据安全法、个人信息保护法及行业监管要求，开展数据分类分级与合规评估
+syn_0125,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0126,EDR,FN,security,gold_no_surface_or_normalization_gap,llm,负责容器与 Kubernetes 安全：镜像扫描、准入控制、编排配置加固与运行时检测
+syn_0126,密码学应用,FN,security,gold_no_surface_or_normalization_gap,llm,深入理解 IAM、VPC、安全组、KMS 等云安全机制与责任共担模型
+syn_0126,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,【岗位职责】 1. 负责阿里云/华为云/AWS 等云平台安全架构设计、安全基线运营与最佳实践落地。 2. 建设 CSPM/CNAPP 能力，持续检查
+syn_0126,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0127,HTTP/HTTPS,FN,network,implicit_semantic_gap,llm,对跨省专线抖动、丢包等疑难问题进行抓包分析并推动运营商闭环
+syn_0127,应急响应,FN,security,gold_no_surface_or_normalization_gap,llm,负责网络设备配置备份、固件升级与网络应急预案演练，保障重大活动期间网络稳定
+syn_0127,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,负责网络设备配置备份、固件升级与网络应急预案演练，保障重大活动期间网络稳定
+syn_0127,身份与访问管理,FN,security,model_miss_with_explicit_surface,llm,配合安全团队划分安全域、梳理访问控制策略并完成防火墙策略变更
+syn_0128,CVE漏洞复现,FN,pentest,model_miss_with_explicit_surface,llm,持有 OSCP、CISP-PTE 证书，或有 SRC 排名、CVE 编号、CTF 获奖经历者优先
+syn_0128,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0128,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0128,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0128,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0129,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,引入大模型进行代码安全审计、漏洞修复建议生成，并系统评估误报与漏报
+syn_0129,安全审计,FN,compliance,implicit_semantic_gap,llm,设计带权限隔离与审计的智能审计助手，防止模型输出不可信修复代码直接上线
+syn_0129,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,建设漏洞全生命周期管理流程，联动研发推动修复闭环与度量
+syn_0129,自动化运维,FN,sysops,model_miss_with_explicit_surface,llm,熟悉 DevOps 工具链：Git、GitLab CI/Jenkins、Docker、Kubernetes
+syn_0129,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,SAST、DAST、SCA 与容器镜像扫描。 2. 自研漏洞管理、安全基线核查与告警自动化平台及工具链。 3. 引入大模型进行代码安全审计、漏洞修复
+syn_0130,EDR,FN,security,gold_no_surface_or_normalization_gap,llm,负责容器与 Kubernetes 安全：镜像扫描、准入控制、编排配置加固与运行时检测
+syn_0130,云身份权限治理,FN,cloudsec,gold_no_surface_or_normalization_gap,llm,建设 CSPM/CNAPP 能力，持续检查 IAM 策略、安全组、对象存储与审计日志配置
+syn_0130,密码学应用,FN,security,gold_no_surface_or_normalization_gap,llm,深入理解 IAM、VPC、安全组、KMS 等云安全机制与责任共担模型
+syn_0130,Terraform,FP,unknown,unsupported_hallucination,llm,
+syn_0130,告警研判,FP,soc,unsupported_hallucination,llm,
+syn_0130,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,运行时检测。 4. 负责阿里云/华为云/AWS 等云平台安全架构设计、安全基线运营与最佳实践落地。 5. 运营云原生安全平台 CWPP，并与 SIE
+syn_0130,数字取证,FP,security,unsupported_hallucination,llm,
+syn_0130,漏洞管理,FP,security,unsupported_hallucination,llm,
+syn_0131,CVE漏洞复现,FN,pentest,model_miss_with_explicit_surface,llm,有 CVE 编号、CTF 获奖、漏洞赏金或知名安全会议议题者优先
+syn_0131,恶意代码分析,FN,security,gold_no_surface_or_normalization_gap,llm,参与 EDR、沙箱等安全产品的客户端检测能力建设
+syn_0131,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,对底层技术有强烈热情，学习能力强，能够承受深度研究工作的压力
+syn_0131,Linux,FP,sysops,gold_boundary_or_normalization_disagreement,llm,获奖、漏洞赏金或知名安全会议议题者优先。 - 熟悉 Windows/Linux 系统底层机制、文件格式与常见漏洞利用技术。 - 加分/实际工作场景：
+syn_0131,文档撰写,FP,soft,unsupported_hallucination,llm,
+syn_0132,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,工作严谨细致、责任心强，能适应短期出差
+syn_0132,隐私合规,FN,security,gold_no_surface_or_normalization_gap,llm,跟踪数据安全法、个人信息保护法及行业监管要求，开展数据分类分级与合规评估
+syn_0132,数据安全,FP,security,gold_boundary_or_normalization_disagreement,llm,业级安全产品研发与交付的技术驱动型公司，办公地点：成都。 【岗位名称】数据安全治理顾问 【工作地点】成都 【经验要求】3-5年 【学历要求】本科 【
+syn_0133,EDR,FN,security,gold_no_surface_or_normalization_gap,llm,负责容器与 Kubernetes 安全：镜像扫描、准入控制、编排配置加固与运行时检测
+syn_0133,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,具备 Python/Terraform 自动化能力，能够落地合规检查即代码
+syn_0133,Terraform,FP,unknown,unsupported_hallucination,llm,
+syn_0133,安全事件处置,FP,soc,unsupported_hallucination,llm,
+syn_0133,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,运行时检测。 3. 负责阿里云/华为云/AWS 等云平台安全架构设计、安全基线运营与最佳实践落地。 4. 建设 CSPM/CNAPP 能力，持续检查
+syn_0133,安全审计,FP,compliance,unsupported_hallucination,llm,
+syn_0133,安全运营,FP,security,unsupported_hallucination,llm,
+syn_0133,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0133,漏洞扫描,FP,security,unsupported_hallucination,llm,
+syn_0134,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0134,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0134,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0135,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,工作严谨细致、责任心强，能适应短期出差
+syn_0135,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0135,网络安全基础,FP,security,gold_boundary_or_normalization_disagreement,llm,【公司简介】数穹科技有限公司（模拟），国家高新技术企业，专注于网络安全产品与安全运营服务，办公地点：成都。 【岗位名称】安全合规顾问 【工作
+syn_0136,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0136,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0136,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0136,漏洞利用开发,FN,binary,gold_no_surface_or_normalization_gap,llm,复现最新 CVE 漏洞，编写 PoC/EXP 并推动检测规则落地
+syn_0136,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0137,LangChain,FN,devai,gold_no_surface_or_normalization_gap,llm,熟悉大语言模型基本原理，具备 Prompt 工程、RAG 与 AI Agent 开发经验
+syn_0137,NIST CSF,FN,compliance,gold_no_surface_or_normalization_gap,llm,了解 OWASP LLM Top 10、NIST AI RMF/AI 600-1 等 AI 安全与治理框架
+syn_0137,安全审计,FN,compliance,gold_no_surface_or_normalization_gap,llm,设计 RAG 知识库安全架构，实现文档权限隔离、内容过滤、引用溯源与审计
+syn_0137,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,使用机器学习/深度学习进行异常检测、告警关联与用户行为分析建模
+syn_0137,零信任架构,FN,security,gold_no_surface_or_normalization_gap,llm,对 AI Agent 的工具调用实施最小权限、沙箱隔离与高危操作人工确认
+syn_0138,CVE漏洞复现,FN,pentest,model_miss_with_explicit_surface,llm,持有 OSCP、CISP-PTE 证书，或有 SRC 排名、CVE 编号、CTF 获奖经历者优先
+syn_0138,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0138,Web安全,FN,pentest,model_miss_with_explicit_surface,llm,对 Web 应用、主机、内网与移动应用开展渗透测试，输出漏洞报告与可落地修复建议
+syn_0138,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0138,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0138,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0139,Prompt工程,FN,devai,implicit_semantic_gap,llm,用大模型对告警做自动摘要与误报解释，并设计评测集评估幻觉与漏判
+syn_0139,内网渗透,FN,pentest,model_miss_with_explicit_surface,llm,了解 MITRE ATT&CK 攻击链与内网横向移动常见手法
+syn_0139,漏洞管理,FN,security,model_miss_with_explicit_surface,llm,定期输出安全运营周报月报，跟踪漏洞修复、安全基线核查与整改闭环
+syn_0139,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,使用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本
+syn_0139,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0140,HTTP/HTTPS,FN,network,implicit_semantic_gap,llm,对跨省专线抖动、丢包等疑难问题进行抓包分析并推动运营商闭环
+syn_0140,身份与访问管理,FN,security,model_miss_with_explicit_surface,llm,配合安全团队划分安全域、梳理访问控制策略并完成防火墙策略变更
+syn_0140,软考信息安全工程师,FN,cert,model_miss_with_explicit_surface,llm,熟悉华为/H3C/思科等主流厂商设备配置，持有 CCNA/CCNP 或软考网络工程师证书者优先
+syn_0140,软考网络工程师,FP,unknown,unsupported_hallucination,llm,
+syn_0142,EDR,FN,security,gold_no_surface_or_normalization_gap,llm,负责容器与 Kubernetes 安全：镜像扫描、准入控制、编排配置加固与运行时检测
+syn_0142,密码学应用,FN,security,gold_no_surface_or_normalization_gap,llm,深入理解 IAM、VPC、安全组、KMS 等云安全机制与责任共担模型
+syn_0142,KMS,FP,unknown,unsupported_hallucination,llm,
+syn_0142,Terraform,FP,unknown,unsupported_hallucination,llm,
+syn_0142,告警研判,FP,soc,unsupported_hallucination,llm,
+syn_0142,安全事件处置,FP,soc,unsupported_hallucination,llm,
+syn_0142,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,【岗位职责】 1. 负责阿里云/华为云/AWS 等云平台安全架构设计、安全基线运营与最佳实践落地。 2. 建设 CSPM/CNAPP 能力，持续检查
+syn_0142,漏洞扫描,FP,security,unsupported_hallucination,llm,
+syn_0143,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,引入大模型进行代码安全审计、漏洞修复建议生成，并系统评估误报与漏报
+syn_0143,安全审计,FN,compliance,implicit_semantic_gap,llm,设计带权限隔离与审计的智能审计助手，防止模型输出不可信修复代码直接上线
+syn_0143,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,建设漏洞全生命周期管理流程，联动研发推动修复闭环与度量
+syn_0143,自动化运维,FN,sysops,model_miss_with_explicit_surface,llm,熟悉 DevOps 工具链：Git、GitLab CI/Jenkins、Docker、Kubernetes
+syn_0143,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,】应届毕业生 【学历要求】本科 【岗位职责】 1. 自研漏洞管理、安全基线核查与告警自动化平台及工具链。 2. 参与安全架构评审、代码审计与开源组件
+syn_0144,HTTP/HTTPS,FN,network,implicit_semantic_gap,llm,对跨省专线抖动、丢包等疑难问题进行抓包分析并推动运营商闭环
+syn_0144,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,责任心强，能接受值班与重大活动保障
+syn_0144,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,编写 Shell/Python 巡检脚本与 Ansible 自动化作业，提升网络交付与巡检效率
+syn_0144,身份与访问管理,FN,security,model_miss_with_explicit_surface,llm,配合安全团队划分安全域、梳理访问控制策略并完成防火墙策略变更
+syn_0144,软考网络工程师,FP,unknown,unsupported_hallucination,llm,
+syn_0145,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0145,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0145,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0145,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0146,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,引入大模型进行代码安全审计、漏洞修复建议生成，并系统评估误报与漏报
+syn_0146,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,建设漏洞全生命周期管理流程，联动研发推动修复闭环与度量
+syn_0146,自动化运维,FN,sysops,model_miss_with_explicit_surface,llm,熟悉 DevOps 工具链：Git、GitLab CI/Jenkins、Docker、Kubernetes
+syn_0146,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,评审、代码审计与开源组件治理，推动安全左移。 6. 自研漏洞管理、安全基线核查与告警自动化平台及工具链。 【任职要求】 - 学历专业：硕士及以上学历
+syn_0147,Prompt工程,FN,devai,implicit_semantic_gap,llm,构建检索增强的安全知识库，让值班分析师用自然语言快速查询处置预案
+syn_0147,安全事件处置,FN,soc,gold_no_surface_or_normalization_gap,llm,对确认的安全事件执行遏制、根除、恢复与复盘，编写应急响应报告
+syn_0147,安全设备运营,FN,soc,gold_no_surface_or_normalization_gap,llm,运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台
+syn_0147,文档撰写,FN,soft,gold_no_surface_or_normalization_gap,llm,定期输出安全运营周报月报，跟踪漏洞修复、安全基线核查与整改闭环
+syn_0147,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,使用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本
+syn_0147,防火墙技术,FP,network,gold_boundary_or_normalization_disagreement,llm,都 【经验要求】10年以上 【学历要求】硕士 【岗位职责】 1. 运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台。
+syn_0148,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0148,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0148,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0148,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0148,Sqlmap,FP,unknown,unsupported_hallucination,llm,
+syn_0148,攻防演练,FP,security,unsupported_hallucination,llm,
+syn_0149,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,引入大模型进行代码安全审计、漏洞修复建议生成，并系统评估误报与漏报
+syn_0149,安全审计,FN,compliance,implicit_semantic_gap,llm,设计带权限隔离与审计的智能审计助手，防止模型输出不可信修复代码直接上线
+syn_0149,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,建设漏洞全生命周期管理流程，联动研发推动修复闭环与度量
+syn_0149,自动化运维,FN,sysops,model_miss_with_explicit_surface,llm,熟悉 DevOps 工具链：Git、GitLab CI/Jenkins、Docker、Kubernetes
+syn_0149,SCA,FP,unknown,unsupported_hallucination,llm,
+syn_0149,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,计、漏洞修复建议生成，并系统评估误报与漏报。 6. 自研漏洞管理、安全基线核查与告警自动化平台及工具链。 【任职要求】 - 学历专业：硕士及以上学历
+syn_0149,漏洞扫描,FP,security,unsupported_hallucination,llm,
+syn_0150,EDR,FN,security,gold_no_surface_or_normalization_gap,llm,负责容器与 Kubernetes 安全：镜像扫描、准入控制、编排配置加固与运行时检测
+syn_0150,密码学应用,FN,security,gold_no_surface_or_normalization_gap,llm,深入理解 IAM、VPC、安全组、KMS 等云安全机制与责任共担模型
+syn_0150,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,具备 Python/Terraform 自动化能力，能够落地合规检查即代码
+syn_0150,Terraform,FP,unknown,unsupported_hallucination,llm,
+syn_0150,安全事件处置,FP,soc,unsupported_hallucination,llm,
+syn_0150,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,计日志配置。 4. 负责阿里云/华为云/AWS 等云平台安全架构设计、安全基线运营与最佳实践落地。 5. 运营云原生安全平台 CWPP，并与 SIE
+syn_0150,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0151,EDR,FN,security,model_miss_with_explicit_surface,llm,参与 EDR、沙箱等安全产品的客户端检测能力建设
+syn_0151,恶意代码分析,FN,security,gold_no_surface_or_normalization_gap,llm,参与 EDR、沙箱等安全产品的客户端检测能力建设
+syn_0151,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,对底层技术有强烈热情，学习能力强，能够承受深度研究工作的压力
+syn_0151,Linux,FP,sysops,gold_boundary_or_normalization_disagreement,llm,C/C++ 语言与 x86/ARM 汇编。 - 熟悉 Windows/Linux 系统底层机制、文件格式与常见漏洞利用技术。 - 加分/实际工作场景：
+syn_0151,Windows Server,FP,sysops,unsupported_hallucination,llm,
+syn_0152,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,工作严谨细致、责任心强，能适应短期出差
+syn_0152,数据安全,FP,security,unsupported_hallucination,llm,
+syn_0152,等保测评师,FP,unknown,unsupported_hallucination,llm,
+syn_0153,LangChain,FN,devai,gold_no_surface_or_normalization_gap,llm,熟悉大语言模型基本原理，具备 Prompt 工程、RAG 与 AI Agent 开发经验
+syn_0153,NIST CSF,FN,compliance,gold_no_surface_or_normalization_gap,llm,了解 OWASP LLM Top 10、NIST AI RMF/AI 600-1 等 AI 安全与治理框架
+syn_0153,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,具备优秀的论文阅读、实验设计、技术文档撰写与沟通能力
+syn_0153,安全审计,FN,compliance,gold_no_surface_or_normalization_gap,llm,设计 RAG 知识库安全架构，实现文档权限隔离、内容过滤、引用溯源与审计
+syn_0153,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,使用机器学习/深度学习进行异常检测、告警关联与用户行为分析建模
+syn_0153,零信任架构,FN,security,gold_no_surface_or_normalization_gap,llm,对 AI Agent 的工具调用实施最小权限、沙箱隔离与高危操作人工确认
+syn_0153,NIST AI RMF,FP,unknown,unsupported_hallucination,llm,
+syn_0153,红队评估,FP,pentest,gold_boundary_or_normalization_disagreement,llm,文档撰写与沟通能力。 - 加分/实际工作场景：对智能客服/代码助手进行红队测试，验证其是否会被诱导泄露系统提示词或越权调用后端接口。 - 证书加
+syn_0154,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,工作严谨细致、责任心强，能适应短期出差
+syn_0154,数据分类分级,FN,security,implicit_semantic_gap,llm,对照最新监管要求梳理数据处理活动清单，推动个人信息保护影响评估落地
+syn_0154,数据安全,FP,security,gold_boundary_or_normalization_disagreement,llm,决方案提供商，服务金融、能源、政企客户，办公地点：武汉。 【岗位名称】数据安全治理顾问 【工作地点】武汉 【经验要求】应届毕业生 【学历要求】大专
+syn_0155,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0155,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0155,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0155,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0156,威胁狩猎,FN,soc,implicit_semantic_gap,llm,还原加壳木马的 C2 协议与持久化机制，并在全网终端中完成狩猎
+syn_0156,恶意代码分析,FN,security,gold_no_surface_or_normalization_gap,llm,参与 EDR、沙箱等安全产品的客户端检测能力建设
+syn_0156,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,对底层技术有强烈热情，学习能力强，能够承受深度研究工作的压力
+syn_0156,Linux,FP,sysops,gold_boundary_or_normalization_disagreement,llm,C/C++ 语言与 x86/ARM 汇编。 - 熟悉 Windows/Linux 系统底层机制、文件格式与常见漏洞利用技术。 - 熟练使用 IDA P
+syn_0156,Windows Server,FP,sysops,unsupported_hallucination,llm,
+syn_0156,文档撰写,FP,soft,unsupported_hallucination,llm,
+syn_0156,权限提升,FP,pentest,unsupported_hallucination,llm,
+syn_0157,CVE漏洞复现,FN,pentest,model_miss_with_explicit_surface,llm,有 CVE 编号、CTF 获奖、漏洞赏金或知名安全会议议题者优先
+syn_0157,威胁狩猎,FN,soc,implicit_semantic_gap,llm,还原加壳木马的 C2 协议与持久化机制，并在全网终端中完成狩猎
+syn_0157,恶意代码分析,FN,security,gold_no_surface_or_normalization_gap,llm,跟踪 APT 活动与最新漏洞披露，产出威胁情报与检测方案
+syn_0157,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,对底层技术有强烈热情，学习能力强，能够承受深度研究工作的压力
+syn_0157,Linux,FP,sysops,gold_boundary_or_normalization_disagreement,llm,、计算机相关专业本科及以上学历，硕士优先。 - 熟悉 Windows/Linux 系统底层机制、文件格式与常见漏洞利用技术。 - 对底层技术有强烈热情
+syn_0157,团队协作,FP,soft,unsupported_hallucination,llm,
+syn_0158,Prompt工程,FN,devai,implicit_semantic_gap,llm,构建检索增强的安全知识库，让值班分析师用自然语言快速查询处置预案
+syn_0158,内网渗透,FN,pentest,model_miss_with_explicit_surface,llm,了解 MITRE ATT&CK 攻击链与内网横向移动常见手法
+syn_0158,安全运营,FN,security,implicit_semantic_gap,llm,构建检索增强的安全知识库，让值班分析师用自然语言快速查询处置预案
+syn_0158,文档撰写,FN,soft,gold_no_surface_or_normalization_gap,llm,对确认的安全事件执行遏制、根除、恢复与复盘，编写应急响应报告
+syn_0158,等级保护2.0,FN,security,model_miss_with_explicit_surface,llm,了解等保2.0关于日志留存、安全审计与集中管控的要求
+syn_0158,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,使用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本
+syn_0158,等保测评,FP,compliance,unsupported_hallucination,llm,
+syn_0159,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,引入大模型进行代码安全审计、漏洞修复建议生成，并系统评估误报与漏报
+syn_0159,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,建设漏洞全生命周期管理流程，联动研发推动修复闭环与度量
+syn_0159,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,SAST、DAST、SCA 与容器镜像扫描。 5. 自研漏洞管理、安全基线核查与告警自动化平台及工具链。 【任职要求】 - 学历专业：硕士及以上学历
+syn_0159,容器安全,FP,cloudsec,unsupported_hallucination,llm,
+syn_0160,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,引入大模型进行代码安全审计、漏洞修复建议生成，并系统评估误报与漏报
+syn_0160,安全审计,FN,compliance,implicit_semantic_gap,llm,设计带权限隔离与审计的智能审计助手，防止模型输出不可信修复代码直接上线
+syn_0160,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,建设漏洞全生命周期管理流程，联动研发推动修复闭环与度量
+syn_0160,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,计、漏洞修复建议生成，并系统评估误报与漏报。 3. 自研漏洞管理、安全基线核查与告警自动化平台及工具链。 4. 负责容器与 Kubernetes 安
+syn_0160,漏洞扫描,FP,security,unsupported_hallucination,llm,
+syn_0160,身份与访问管理,FP,security,unsupported_hallucination,llm,
+syn_0161,Prompt工程,FN,devai,implicit_semantic_gap,llm,用大模型对告警做自动摘要与误报解释，并设计评测集评估幻觉与漏判
+syn_0161,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,使用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本
+syn_0161,安全整改,FP,compliance,unsupported_hallucination,llm,
+syn_0161,安全运营,FP,security,gold_boundary_or_normalization_disagreement,llm,SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本。 2. 定期输出安全运营周报月报，跟踪漏洞修复、安全基线核查与整改闭环。 3. 编写并维护 S
+syn_0162,Prompt工程,FN,devai,implicit_semantic_gap,llm,用大模型对告警做自动摘要与误报解释，并设计评测集评估幻觉与漏判
+syn_0162,Web安全,FN,pentest,gold_no_surface_or_normalization_gap,llm,熟悉常见 Web 攻击与主机攻击原理，理解 SQL注入、XSS、CSRF、SSRF 等漏洞成因与检测方法
+syn_0162,安全审计,FN,compliance,model_miss_with_explicit_surface,llm,了解等保2.0关于日志留存、安全审计与集中管控的要求
+syn_0162,安全运营,FN,security,model_miss_with_explicit_surface,llm,负责安全运营中心 7×24 小时告警监控、分析与研判，输出明确的告警结论
+syn_0162,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,使用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本
+syn_0163,HTTP/HTTPS,FN,network,implicit_semantic_gap,llm,对跨省专线抖动、丢包等疑难问题进行抓包分析并推动运营商闭环
+syn_0163,身份与访问管理,FN,security,model_miss_with_explicit_surface,llm,配合安全团队划分安全域、梳理访问控制策略并完成防火墙策略变更
+syn_0163,软考网络工程师,FP,unknown,unsupported_hallucination,llm,
+syn_0164,CVE漏洞复现,FN,pentest,model_miss_with_explicit_surface,llm,有 CVE 编号、CTF 获奖、漏洞赏金或知名安全会议议题者优先
+syn_0164,恶意代码分析,FN,security,gold_no_surface_or_normalization_gap,llm,参与 EDR、沙箱等安全产品的客户端检测能力建设
+syn_0164,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,对底层技术有强烈热情，学习能力强，能够承受深度研究工作的压力
+syn_0164,Linux,FP,sysops,gold_boundary_or_normalization_disagreement,llm,4dbg/OllyDbg 等逆向调试工具。 - 熟悉 Windows/Linux 系统底层机制、文件格式与常见漏洞利用技术。 - 加分/实际工作场景：
+syn_0165,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,引入大模型进行代码安全审计、漏洞修复建议生成，并系统评估误报与漏报
+syn_0165,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,建设漏洞全生命周期管理流程，联动研发推动修复闭环与度量
+syn_0165,自动化运维,FN,sysops,model_miss_with_explicit_surface,llm,熟悉 DevOps 工具链：Git、GitLab CI/Jenkins、Docker、Kubernetes
+syn_0165,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,】5-10年 【学历要求】本科 【岗位职责】 1. 自研漏洞管理、安全基线核查与告警自动化平台及工具链。 2. 参与安全架构评审、代码审计与开源组件
+syn_0165,漏洞扫描,FP,security,unsupported_hallucination,llm,
+syn_0165,身份与访问管理,FP,security,unsupported_hallucination,llm,
+syn_0166,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,探索利用大语言模型对告警日志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力
+syn_0166,安全设备运营,FN,soc,gold_no_surface_or_normalization_gap,llm,运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台
+syn_0166,防火墙技术,FP,network,gold_boundary_or_normalization_disagreement,llm,. 参与护网行动与重保期间的监测值守、蓝队防御与攻击溯源。 2. 运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台。
+syn_0167,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,工作严谨细致、责任心强，能适应短期出差
+syn_0167,团队协作,FP,soft,unsupported_hallucination,llm,
+syn_0167,数据安全,FP,security,gold_boundary_or_normalization_disagreement,llm,决方案提供商，服务金融、能源、政企客户，办公地点：上海。 【岗位名称】数据安全治理顾问 【工作地点】上海 【经验要求】5-10年 【学历要求】硕士
+syn_0168,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,引入大模型进行代码安全审计、漏洞修复建议生成，并系统评估误报与漏报
+syn_0168,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,建设漏洞全生命周期管理流程，联动研发推动修复闭环与度量
+syn_0168,自动化运维,FN,sysops,model_miss_with_explicit_surface,llm,熟悉 DevOps 工具链：Git、GitLab CI/Jenkins、Docker、Kubernetes
+syn_0168,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,求】3-5年 【学历要求】本科 【岗位职责】 1. 自研漏洞管理、安全基线核查与告警自动化平台及工具链。 2. 负责容器与 Kubernetes 安
+syn_0169,LangChain,FN,devai,gold_no_surface_or_normalization_gap,llm,熟悉大语言模型基本原理，具备 Prompt 工程、RAG 与 AI Agent 开发经验
+syn_0169,NIST CSF,FN,compliance,gold_no_surface_or_normalization_gap,llm,了解 OWASP LLM Top 10、NIST AI RMF/AI 600-1 等 AI 安全与治理框架
+syn_0169,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,具备优秀的论文阅读、实验设计、技术文档撰写与沟通能力
+syn_0169,安全审计,FN,compliance,gold_no_surface_or_normalization_gap,llm,设计 RAG 知识库安全架构，实现文档权限隔离、内容过滤、引用溯源与审计
+syn_0169,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,使用机器学习/深度学习进行异常检测、告警关联与用户行为分析建模
+syn_0169,身份与访问管理,FN,security,gold_no_surface_or_normalization_gap,llm,设计 RAG 知识库安全架构，实现文档权限隔离、内容过滤、引用溯源与审计
+syn_0169,隐私合规,FN,security,model_miss_with_explicit_surface,llm,跟踪大模型安全、隐私计算与 AI 治理框架前沿，输出研究报告与内部规范
+syn_0169,零信任架构,FN,security,gold_no_surface_or_normalization_gap,llm,对 AI Agent 的工具调用实施最小权限、沙箱隔离与高危操作人工确认
+syn_0169,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0170,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,工作严谨细致、责任心强，能适应短期出差
+syn_0170,网络安全基础,FP,security,gold_boundary_or_normalization_disagreement,llm,【公司简介】澜舟网络安全有限公司（模拟），专注企业级安全产品研发与交付的技术驱动型公司，办公地
+syn_0171,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0171,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0171,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0171,漏洞利用开发,FN,binary,gold_no_surface_or_normalization_gap,llm,复现最新 CVE 漏洞，编写 PoC/EXP 并推动检测规则落地
+syn_0171,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0172,LangChain,FN,devai,gold_no_surface_or_normalization_gap,llm,熟悉大语言模型基本原理，具备 Prompt 工程、RAG 与 AI Agent 开发经验
+syn_0172,身份与访问管理,FN,security,implicit_semantic_gap,llm,搭建知识库问答系统并在检索层强制按用户密级过滤文档，防止跨级泄密
+syn_0173,HTTP/HTTPS,FN,network,implicit_semantic_gap,llm,对跨省专线抖动、丢包等疑难问题进行抓包分析并推动运营商闭环
+syn_0173,应急响应,FN,security,gold_no_surface_or_normalization_gap,llm,负责网络设备配置备份、固件升级与网络应急预案演练，保障重大活动期间网络稳定
+syn_0173,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,负责网络设备配置备份、固件升级与网络应急预案演练，保障重大活动期间网络稳定
+syn_0173,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,编写 Shell/Python 巡检脚本与 Ansible 自动化作业，提升网络交付与巡检效率
+syn_0173,软考信息安全工程师,FN,cert,model_miss_with_explicit_surface,llm,熟悉华为/H3C/思科等主流厂商设备配置，持有 CCNA/CCNP 或软考网络工程师证书者优先
+syn_0173,软考网络工程师,FP,unknown,unsupported_hallucination,llm,
+syn_0174,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,工作严谨细致、责任心强，能适应短期出差
+syn_0174,隐私合规,FN,security,model_miss_with_explicit_surface,llm,跟踪数据安全法、个人信息保护法及行业监管要求，开展数据分类分级与合规评估
+syn_0174,数据安全,FP,security,unsupported_hallucination,llm,
+syn_0175,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,引入大模型进行代码安全审计、漏洞修复建议生成，并系统评估误报与漏报
+syn_0175,安全审计,FN,compliance,implicit_semantic_gap,llm,设计带权限隔离与审计的智能审计助手，防止模型输出不可信修复代码直接上线
+syn_0175,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,建设漏洞全生命周期管理流程，联动研发推动修复闭环与度量
+syn_0175,自动化运维,FN,sysops,model_miss_with_explicit_surface,llm,熟悉 DevOps 工具链：Git、GitLab CI/Jenkins、Docker、Kubernetes
+syn_0175,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,SAST、DAST、SCA 与容器镜像扫描。 5. 自研漏洞管理、安全基线核查与告警自动化平台及工具链。 6. 参与安全架构评审、代码审计与开源组件
+syn_0176,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,工作严谨细致、责任心强，能适应短期出差
+syn_0176,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0176,网络安全基础,FP,security,gold_boundary_or_normalization_disagreement,llm,评估与整改复验。 【任职要求】 - 学历专业：硕士及以上学历，计算机、网络安全、通信等相关专业优先（特别优秀者可适当放宽）。 - 经验要求：1-3年
+syn_0177,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0177,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0177,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0177,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0178,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0178,Web安全,FN,pentest,model_miss_with_explicit_surface,llm,对 Web 应用、主机、内网与移动应用开展渗透测试，输出漏洞报告与可落地修复建议
+syn_0178,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0178,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0178,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0179,Prompt工程,FN,devai,implicit_semantic_gap,llm,构建检索增强的安全知识库，让值班分析师用自然语言快速查询处置预案
+syn_0179,安全设备运营,FN,soc,gold_no_surface_or_normalization_gap,llm,运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台
+syn_0179,防火墙技术,FP,network,gold_boundary_or_normalization_disagreement,llm,认的安全事件执行遏制、根除、恢复与复盘，编写应急响应报告。 5. 运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台。
+syn_0180,HTTP/HTTPS,FN,network,implicit_semantic_gap,llm,对跨省专线抖动、丢包等疑难问题进行抓包分析并推动运营商闭环
+syn_0180,应急响应,FN,security,gold_no_surface_or_normalization_gap,llm,负责网络设备配置备份、固件升级与网络应急预案演练，保障重大活动期间网络稳定
+syn_0180,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,负责网络设备配置备份、固件升级与网络应急预案演练，保障重大活动期间网络稳定
+syn_0180,自动化运维,FP,sysops,unsupported_hallucination,llm,
+syn_0181,CVE漏洞复现,FN,pentest,model_miss_with_explicit_surface,llm,有 CVE 编号、CTF 获奖、漏洞赏金或知名安全会议议题者优先
+syn_0181,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,对底层技术有强烈热情，学习能力强，能够承受深度研究工作的压力
+syn_0181,Linux,FP,sysops,gold_boundary_or_normalization_disagreement,llm,获奖、漏洞赏金或知名安全会议议题者优先。 - 熟悉 Windows/Linux 系统底层机制、文件格式与常见漏洞利用技术。 - 熟练使用 IDA P
+syn_0182,LangChain,FN,devai,gold_no_surface_or_normalization_gap,llm,熟悉大语言模型基本原理，具备 Prompt 工程、RAG 与 AI Agent 开发经验
+syn_0182,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,使用机器学习/深度学习进行异常检测、告警关联与用户行为分析建模
+syn_0182,身份与访问管理,FN,security,gold_no_surface_or_normalization_gap,llm,设计 RAG 知识库安全架构，实现文档权限隔离、内容过滤、引用溯源与审计
+syn_0182,零信任架构,FN,security,gold_no_surface_or_normalization_gap,llm,对 AI Agent 的工具调用实施最小权限、沙箱隔离与高危操作人工确认
+syn_0182,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0182,红队评估,FP,pentest,gold_boundary_or_normalization_disagreement,llm,见 ML 建模流程。 - 加分/实际工作场景：对智能客服/代码助手进行红队测试，验证其是否会被诱导泄露系统提示词或越权调用后端接口。 - 加分/
+syn_0183,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,工作严谨细致、责任心强，能适应短期出差
+syn_0183,等级保护2.0,FN,security,model_miss_with_explicit_surface,llm,开展等保 2.0 定级备案、差距分析、测评配合与安全整改落地
+syn_0183,等保测评师,FP,unknown,unsupported_hallucination,llm,
+syn_0184,LangChain,FN,devai,gold_no_surface_or_normalization_gap,llm,熟悉大语言模型基本原理，具备 Prompt 工程、RAG 与 AI Agent 开发经验
+syn_0184,NIST CSF,FN,compliance,gold_no_surface_or_normalization_gap,llm,了解 OWASP LLM Top 10、NIST AI RMF/AI 600-1 等 AI 安全与治理框架
+syn_0184,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,具备优秀的论文阅读、实验设计、技术文档撰写与沟通能力
+syn_0184,安全运营,FN,security,implicit_semantic_gap,llm,用无监督模型对实体行为日志建模，发现账号被盗与内部违规访问
+syn_0184,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,使用机器学习/深度学习进行异常检测、告警关联与用户行为分析建模
+syn_0184,零信任架构,FN,security,gold_no_surface_or_normalization_gap,llm,对 AI Agent 的工具调用实施最小权限、沙箱隔离与高危操作人工确认
+syn_0184,NIST AI RMF/AI 600-1,FP,unknown,unsupported_hallucination,llm,
+syn_0185,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,掌握 Python/Java/Go 至少一门语言，能够编写安全工具与 PoC
+syn_0185,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0185,漏洞利用开发,FN,binary,gold_no_surface_or_normalization_gap,llm,复现最新 CVE 漏洞，编写 PoC/EXP 并推动检测规则落地
+syn_0185,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0185,漏洞管理,FP,security,unsupported_hallucination,llm,
+syn_0186,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0186,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0186,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0187,CVE漏洞复现,FN,pentest,model_miss_with_explicit_surface,llm,有 CVE 编号、CTF 获奖、漏洞赏金或知名安全会议议题者优先
+syn_0187,恶意代码分析,FN,security,gold_no_surface_or_normalization_gap,llm,参与 EDR、沙箱等安全产品的客户端检测能力建设
+syn_0187,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,对底层技术有强烈热情，学习能力强，能够承受深度研究工作的压力
+syn_0187,Linux,FP,sysops,gold_boundary_or_normalization_disagreement,llm,）。 - 经验要求：3-5年相关工作经验。 - 熟悉 Windows/Linux 系统底层机制、文件格式与常见漏洞利用技术。 - 网络安全、计算机相关
+syn_0188,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,引入大模型进行代码安全审计、漏洞修复建议生成，并系统评估误报与漏报
+syn_0188,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,建设漏洞全生命周期管理流程，联动研发推动修复闭环与度量
+syn_0188,SCA,FP,unknown,unsupported_hallucination,llm,
+syn_0188,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,SAST、DAST、SCA 与容器镜像扫描。 4. 自研漏洞管理、安全基线核查与告警自动化平台及工具链。 5. 负责容器与 Kubernetes 安
+syn_0188,漏洞扫描,FP,security,unsupported_hallucination,llm,
+syn_0189,HTTP/HTTPS,FN,network,implicit_semantic_gap,llm,对跨省专线抖动、丢包等疑难问题进行抓包分析并推动运营商闭环
+syn_0189,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,责任心强，能接受值班与重大活动保障
+syn_0189,身份与访问管理,FN,security,model_miss_with_explicit_surface,llm,配合安全团队划分安全域、梳理访问控制策略并完成防火墙策略变更
+syn_0189,软考网络工程师,FP,unknown,unsupported_hallucination,llm,
+syn_0190,EDR,FN,security,gold_no_surface_or_normalization_gap,llm,负责容器与 Kubernetes 安全：镜像扫描、准入控制、编排配置加固与运行时检测
+syn_0190,密码学应用,FN,security,gold_no_surface_or_normalization_gap,llm,深入理解 IAM、VPC、安全组、KMS 等云安全机制与责任共担模型
+syn_0190,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,具备 Python/Terraform 自动化能力，能够落地合规检查即代码
+syn_0190,身份与访问管理,FN,security,model_miss_with_explicit_surface,llm,深入理解 IAM、VPC、安全组、KMS 等云安全机制与责任共担模型
+syn_0190,Terraform,FP,unknown,unsupported_hallucination,llm,
+syn_0190,告警研判,FP,soc,unsupported_hallucination,llm,
+syn_0190,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,与事件溯源。 2. 负责阿里云/华为云/AWS 等云平台安全架构设计、安全基线运营与最佳实践落地。 3. 建设 CSPM/CNAPP 能力，持续检查
+syn_0191,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0191,Web安全,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0191,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0191,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0191,漏洞利用开发,FN,binary,gold_no_surface_or_normalization_gap,llm,复现最新 CVE 漏洞，编写 PoC/EXP 并推动检测规则落地
+syn_0191,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0192,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,引入大模型进行代码安全审计、漏洞修复建议生成，并系统评估误报与漏报
+syn_0192,安全审计,FN,compliance,implicit_semantic_gap,llm,设计带权限隔离与审计的智能审计助手，防止模型输出不可信修复代码直接上线
+syn_0192,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,建设漏洞全生命周期管理流程，联动研发推动修复闭环与度量
+syn_0192,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,计、漏洞修复建议生成，并系统评估误报与漏报。 2. 自研漏洞管理、安全基线核查与告警自动化平台及工具链。 3. 将安全能力嵌入 CI/CD 流水线，
+syn_0193,HTTP/HTTPS,FN,network,implicit_semantic_gap,llm,对跨省专线抖动、丢包等疑难问题进行抓包分析并推动运营商闭环
+syn_0193,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,负责网络设备配置备份、固件升级与网络应急预案演练，保障重大活动期间网络稳定
+syn_0193,身份与访问管理,FN,security,model_miss_with_explicit_surface,llm,配合安全团队划分安全域、梳理访问控制策略并完成防火墙策略变更
+syn_0193,软考信息安全工程师,FN,cert,model_miss_with_explicit_surface,llm,熟悉华为/H3C/思科等主流厂商设备配置，持有 CCNA/CCNP 或软考网络工程师证书者优先
+syn_0193,软考网络工程师,FP,unknown,unsupported_hallucination,llm,
+syn_0194,应急响应,FN,security,implicit_semantic_gap,llm,在重保期间对真实攻击行为进行持续追踪、溯源与反制
+syn_0194,攻防演练,FN,security,implicit_semantic_gap,llm,在重保期间对真实攻击行为进行持续追踪、溯源与反制
+syn_0194,文档撰写,FN,soft,gold_no_surface_or_normalization_gap,llm,定期输出安全运营周报月报，跟踪漏洞修复、安全基线核查与整改闭环
+syn_0194,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,使用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本
+syn_0194,告警研判,FP,soc,unsupported_hallucination,llm,
+syn_0194,安全事件处置,FP,soc,unsupported_hallucination,llm,
+syn_0194,安全运营,FP,security,gold_boundary_or_normalization_disagreement,llm,于 MITRE ATT&CK 沉淀检测用例与攻击场景。 2. 定期输出安全运营周报月报，跟踪漏洞修复、安全基线核查与整改闭环。 3. 结合威胁情报开
+syn_0194,防火墙技术,FP,network,gold_boundary_or_normalization_disagreement,llm,用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本。 5. 运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台。
+syn_0195,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0195,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0195,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0195,漏洞利用开发,FN,binary,gold_no_surface_or_normalization_gap,llm,复现最新 CVE 漏洞，编写 PoC/EXP 并推动检测规则落地
+syn_0195,漏洞管理,FP,security,unsupported_hallucination,llm,
+syn_0196,Prompt工程,FN,devai,implicit_semantic_gap,llm,用大模型对告警做自动摘要与误报解释，并设计评测集评估幻觉与漏判
+syn_0196,文档撰写,FN,soft,gold_no_surface_or_normalization_gap,llm,对确认的安全事件执行遏制、根除、恢复与复盘，编写应急响应报告
+syn_0196,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,使用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本
+syn_0196,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0196,防火墙技术,FP,network,gold_boundary_or_normalization_disagreement,llm,，基于 MITRE ATT&CK 沉淀检测用例与攻击场景。 3. 运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台。
+syn_0197,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0197,Web安全,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0197,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0197,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0198,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,引入大模型进行代码安全审计、漏洞修复建议生成，并系统评估误报与漏报
+syn_0198,安全审计,FN,compliance,implicit_semantic_gap,llm,设计带权限隔离与审计的智能审计助手，防止模型输出不可信修复代码直接上线
+syn_0198,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,建设漏洞全生命周期管理流程，联动研发推动修复闭环与度量
+syn_0198,自动化运维,FN,sysops,model_miss_with_explicit_surface,llm,熟悉 DevOps 工具链：Git、GitLab CI/Jenkins、Docker、Kubernetes
+syn_0198,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,评审、代码审计与开源组件治理，推动安全左移。 2. 自研漏洞管理、安全基线核查与告警自动化平台及工具链。 3. 引入大模型进行代码安全审计、漏洞修复
+syn_0198,漏洞扫描,FP,security,unsupported_hallucination,llm,
+syn_0199,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,探索利用大语言模型对告警日志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力
+syn_0199,安全事件处置,FN,soc,gold_no_surface_or_normalization_gap,llm,对确认的安全事件执行遏制、根除、恢复与复盘，编写应急响应报告
+syn_0200,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0200,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0200,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0200,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0200,内网渗透,FP,pentest,unsupported_hallucination,llm,
+syn_0201,LangChain,FN,devai,gold_no_surface_or_normalization_gap,llm,熟悉大语言模型基本原理，具备 Prompt 工程、RAG 与 AI Agent 开发经验
+syn_0201,NIST CSF,FN,compliance,gold_no_surface_or_normalization_gap,llm,了解 OWASP LLM Top 10、NIST AI RMF/AI 600-1 等 AI 安全与治理框架
+syn_0201,安全审计,FN,compliance,gold_no_surface_or_normalization_gap,llm,设计 RAG 知识库安全架构，实现文档权限隔离、内容过滤、引用溯源与审计
+syn_0201,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,使用机器学习/深度学习进行异常检测、告警关联与用户行为分析建模
+syn_0201,身份与访问管理,FN,security,gold_no_surface_or_normalization_gap,llm,设计 RAG 知识库安全架构，实现文档权限隔离、内容过滤、引用溯源与审计
+syn_0201,零信任架构,FN,security,gold_no_surface_or_normalization_gap,llm,对 AI Agent 的工具调用实施最小权限、沙箱隔离与高危操作人工确认
+syn_0201,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0201,红队评估,FP,pentest,gold_boundary_or_normalization_disagreement,llm,被盗与内部违规访问。 - 加分/实际工作场景：对智能客服/代码助手进行红队测试，验证其是否会被诱导泄露系统提示词或越权调用后端接口。 - 证书加
+syn_0202,应急响应,FN,security,gold_no_surface_or_normalization_gap,llm,编写安全管理制度、应急预案与合规报告，组织全员安全意识培训
+syn_0202,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,工作严谨细致、责任心强，能适应短期出差
+syn_0202,等级保护2.0,FN,security,model_miss_with_explicit_surface,llm,开展等保 2.0 定级备案、差距分析、测评配合与安全整改落地
+syn_0202,隐私合规,FN,security,gold_no_surface_or_normalization_gap,llm,跟踪数据安全法、个人信息保护法及行业监管要求，开展数据分类分级与合规评估
+syn_0202,网络安全基础,FP,security,gold_boundary_or_normalization_disagreement,llm,【公司简介】玄甲信息技术有限公司（模拟），国家高新技术企业，专注于网络安全产品与安全运营服务，办公地点：济南。 【岗位名称】等保测评工程师 【工
+syn_0203,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,探索利用大语言模型对告警日志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力
+syn_0203,RAG检索增强,FN,devai,gold_no_surface_or_normalization_gap,llm,探索利用大语言模型对告警日志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力
+syn_0203,安全设备运营,FN,soc,gold_no_surface_or_normalization_gap,llm,运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台
+syn_0203,安全运营,FP,security,gold_boundary_or_normalization_disagreement,llm,业级安全产品研发与交付的技术驱动型公司，办公地点：上海。 【岗位名称】安全运营工程师 【工作地点】上海 【经验要求】应届毕业生 【学历要求】本科 【
+syn_0203,防火墙技术,FP,network,gold_boundary_or_normalization_disagreement,llm,认的安全事件执行遏制、根除、恢复与复盘，编写应急响应报告。 3. 运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台。
+syn_0204,HTTP/HTTPS,FN,network,implicit_semantic_gap,llm,对跨省专线抖动、丢包等疑难问题进行抓包分析并推动运营商闭环
+syn_0204,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,责任心强，能接受值班与重大活动保障
+syn_0204,身份与访问管理,FN,security,model_miss_with_explicit_surface,llm,配合安全团队划分安全域、梳理访问控制策略并完成防火墙策略变更
+syn_0204,软考信息安全工程师,FN,cert,model_miss_with_explicit_surface,llm,熟悉华为/H3C/思科等主流厂商设备配置，持有 CCNA/CCNP 或软考网络工程师证书者优先
+syn_0204,抓包分析,FP,unknown,unsupported_hallucination,llm,
+syn_0204,软考网络工程师,FP,unknown,unsupported_hallucination,llm,
+syn_0205,EDR,FN,security,gold_no_surface_or_normalization_gap,llm,负责容器与 Kubernetes 安全：镜像扫描、准入控制、编排配置加固与运行时检测
+syn_0205,云身份权限治理,FN,cloudsec,gold_no_surface_or_normalization_gap,llm,建设 CSPM/CNAPP 能力，持续检查 IAM 策略、安全组、对象存储与审计日志配置
+syn_0205,密码学应用,FN,security,gold_no_surface_or_normalization_gap,llm,深入理解 IAM、VPC、安全组、KMS 等云安全机制与责任共担模型
+syn_0205,告警研判,FP,soc,unsupported_hallucination,llm,
+syn_0205,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,与事件溯源。 3. 负责阿里云/华为云/AWS 等云平台安全架构设计、安全基线运营与最佳实践落地。 4. 建设 CSPM/CNAPP 能力，持续检查
+syn_0205,安全运营,FP,security,unsupported_hallucination,llm,
+syn_0205,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0206,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0206,SQL注入,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0206,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0206,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0207,应急响应,FN,security,gold_no_surface_or_normalization_gap,llm,编写安全管理制度、应急预案与合规报告，组织全员安全意识培训
+syn_0207,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,工作严谨细致、责任心强，能适应短期出差
+syn_0207,团队协作,FP,soft,unsupported_hallucination,llm,
+syn_0207,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0207,风险评估,FP,security,unsupported_hallucination,llm,
+syn_0208,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0208,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0208,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0209,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,工作严谨细致、责任心强，能适应短期出差
+syn_0209,网络安全基础,FP,security,gold_boundary_or_normalization_disagreement,llm,【公司简介】棱镜科技有限公司（模拟） ，国家高新技术企业，专注于网络安全产品与安全运营服务，办公地点：长沙。 【岗位名称】等保测评工程师 【工
+syn_0210,HTTP/HTTPS,FN,network,implicit_semantic_gap,llm,对跨省专线抖动、丢包等疑难问题进行抓包分析并推动运营商闭环
+syn_0210,身份与访问管理,FN,security,model_miss_with_explicit_surface,llm,配合安全团队划分安全域、梳理访问控制策略并完成防火墙策略变更
+syn_0210,网络安全基础,FP,security,gold_boundary_or_normalization_disagreement,llm,动期间网络稳定。 【任职要求】 - 学历专业：本科及以上学历，计算机、网络安全、通信等相关专业优先（特别优秀者可适当放宽）。 - 经验要求：5-10
+syn_0211,LangChain,FN,devai,gold_no_surface_or_normalization_gap,llm,熟悉大语言模型基本原理，具备 Prompt 工程、RAG 与 AI Agent 开发经验
+syn_0211,NIST CSF,FN,compliance,gold_no_surface_or_normalization_gap,llm,了解 OWASP LLM Top 10、NIST AI RMF/AI 600-1 等 AI 安全与治理框架
+syn_0211,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,具备优秀的论文阅读、实验设计、技术文档撰写与沟通能力
+syn_0211,安全运营,FN,security,implicit_semantic_gap,llm,用无监督模型对实体行为日志建模，发现账号被盗与内部违规访问
+syn_0211,密码学应用,FN,security,gold_no_surface_or_normalization_gap,llm,建设数据分类分级、脱敏、加密与 DLP 能力，保障训练与推理数据全生命周期安全
+syn_0211,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,使用机器学习/深度学习进行异常检测、告警关联与用户行为分析建模
+syn_0211,零信任架构,FN,security,gold_no_surface_or_normalization_gap,llm,对 AI Agent 的工具调用实施最小权限、沙箱隔离与高危操作人工确认
+syn_0211,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0211,红队评估,FP,pentest,gold_boundary_or_normalization_disagreement,llm,文档撰写与沟通能力。 - 加分/实际工作场景：对智能客服/代码助手进行红队测试，验证其是否会被诱导泄露系统提示词或越权调用后端接口。 - 加分/
+syn_0212,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,探索利用大语言模型对告警日志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力
+syn_0212,RAG检索增强,FN,devai,gold_no_surface_or_normalization_gap,llm,探索利用大语言模型对告警日志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力
+syn_0212,文档撰写,FN,soft,gold_no_surface_or_normalization_gap,llm,对确认的安全事件执行遏制、根除、恢复与复盘，编写应急响应报告
+syn_0212,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,使用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本
+syn_0213,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,工作严谨细致、责任心强，能适应短期出差
+syn_0213,隐私合规,FN,security,model_miss_with_explicit_surface,llm,跟踪数据安全法、个人信息保护法及行业监管要求，开展数据分类分级与合规评估
+syn_0213,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0213,网络安全法,FP,unknown,unsupported_hallucination,llm,
+syn_0214,EDR,FN,security,gold_no_surface_or_normalization_gap,llm,负责容器与 Kubernetes 安全：镜像扫描、准入控制、编排配置加固与运行时检测
+syn_0214,密码学应用,FN,security,gold_no_surface_or_normalization_gap,llm,深入理解 IAM、VPC、安全组、KMS 等云安全机制与责任共担模型
+syn_0214,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,具备 Python/Terraform 自动化能力，能够落地合规检查即代码
+syn_0214,Terraform,FP,unknown,unsupported_hallucination,llm,
+syn_0214,事件溯源,FP,unknown,unsupported_hallucination,llm,
+syn_0214,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,与事件溯源。 4. 负责阿里云/华为云/AWS 等云平台安全架构设计、安全基线运营与最佳实践落地。 5. 运营云原生安全平台 CWPP，并与 SIE
+syn_0214,漏洞扫描,FP,security,unsupported_hallucination,llm,
+syn_0215,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,负责网络设备配置备份、固件升级与网络应急预案演练，保障重大活动期间网络稳定
+syn_0215,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,编写 Shell/Python 巡检脚本与 Ansible 自动化作业，提升网络交付与巡检效率
+syn_0215,身份与访问管理,FN,security,model_miss_with_explicit_surface,llm,配合安全团队划分安全域、梳理访问控制策略并完成防火墙策略变更
+syn_0215,软考信息安全工程师,FN,cert,model_miss_with_explicit_surface,llm,熟悉华为/H3C/思科等主流厂商设备配置，持有 CCNA/CCNP 或软考网络工程师证书者优先
+syn_0215,软考网络工程师,FP,unknown,unsupported_hallucination,llm,
+syn_0217,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0217,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0217,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0217,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0218,LangChain,FN,devai,gold_no_surface_or_normalization_gap,llm,熟悉大语言模型基本原理，具备 Prompt 工程、RAG 与 AI Agent 开发经验
+syn_0218,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,具备优秀的论文阅读、实验设计、技术文档撰写与沟通能力
+syn_0218,安全审计,FN,compliance,gold_no_surface_or_normalization_gap,llm,设计 RAG 知识库安全架构，实现文档权限隔离、内容过滤、引用溯源与审计
+syn_0218,身份与访问管理,FN,security,gold_no_surface_or_normalization_gap,llm,设计 RAG 知识库安全架构，实现文档权限隔离、内容过滤、引用溯源与审计
+syn_0218,隐私合规,FN,security,model_miss_with_explicit_surface,llm,跟踪大模型安全、隐私计算与 AI 治理框架前沿，输出研究报告与内部规范
+syn_0218,零信任架构,FN,security,gold_no_surface_or_normalization_gap,llm,对 AI Agent 的工具调用实施最小权限、沙箱隔离与高危操作人工确认
+syn_0218,红队评估,FP,pentest,gold_boundary_or_normalization_disagreement,llm,gent 开发经验。 - 加分/实际工作场景：对智能客服/代码助手进行红队测试，验证其是否会被诱导泄露系统提示词或越权调用后端接口。 - 加分/
+syn_0219,Prompt工程,FN,devai,implicit_semantic_gap,llm,用大模型对告警做自动摘要与误报解释，并设计评测集评估幻觉与漏判
+syn_0219,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,使用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本
+syn_0220,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,探索利用大语言模型对告警日志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力
+syn_0220,RAG检索增强,FN,devai,gold_no_surface_or_normalization_gap,llm,探索利用大语言模型对告警日志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力
+syn_0220,安全设备运营,FN,soc,gold_no_surface_or_normalization_gap,llm,运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台
+syn_0220,文档撰写,FN,soft,gold_no_surface_or_normalization_gap,llm,对确认的安全事件执行遏制、根除、恢复与复盘，编写应急响应报告
+syn_0220,数字取证,FP,security,unsupported_hallucination,llm,
+syn_0220,防火墙技术,FP,network,gold_boundary_or_normalization_disagreement,llm,. 参与护网行动与重保期间的监测值守、蓝队防御与攻击溯源。 2. 运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台。
+syn_0221,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,工作严谨细致、责任心强，能适应短期出差
+syn_0221,数据安全,FP,security,unsupported_hallucination,llm,
+syn_0221,等保测评师,FP,unknown,unsupported_hallucination,llm,
+syn_0221,网络安全法,FP,unknown,unsupported_hallucination,llm,
+syn_0222,LangChain,FN,devai,gold_no_surface_or_normalization_gap,llm,熟悉大语言模型基本原理，具备 Prompt 工程、RAG 与 AI Agent 开发经验
+syn_0222,NIST CSF,FN,compliance,gold_no_surface_or_normalization_gap,llm,了解 OWASP LLM Top 10、NIST AI RMF/AI 600-1 等 AI 安全与治理框架
+syn_0222,零信任架构,FN,security,gold_no_surface_or_normalization_gap,llm,对 AI Agent 的工具调用实施最小权限、沙箱隔离与高危操作人工确认
+syn_0223,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,工作严谨细致、责任心强，能适应短期出差
+syn_0223,等保测评,FN,compliance,model_miss_with_explicit_surface,llm,开展等保 2.0 定级备案、差距分析、测评配合与安全整改落地
+syn_0224,应急响应,FN,security,gold_no_surface_or_normalization_gap,llm,编写安全管理制度、应急预案与合规报告，组织全员安全意识培训
+syn_0224,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,工作严谨细致、责任心强，能适应短期出差
+syn_0224,团队协作,FP,soft,unsupported_hallucination,llm,
+syn_0224,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0224,网络安全基础,FP,security,gold_boundary_or_normalization_disagreement,llm,【公司简介】知微科技有限公司（模拟） ，国家高新技术企业，专注于网络安全产品与安全运营服务，办公地点：上海。 【岗位名称】信息安全工程师(合规
+syn_0225,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0225,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0225,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0225,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0225,票据攻击,FP,unknown,unsupported_hallucination,llm,
+syn_0225,钓鱼演练,FP,unknown,unsupported_hallucination,llm,
+syn_0226,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,探索利用大语言模型对告警日志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力
+syn_0226,安全运营,FN,security,model_miss_with_explicit_surface,llm,负责安全运营中心 7×24 小时告警监控、分析与研判，输出明确的告警结论
+syn_0226,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,使用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本
+syn_0226,安全事件处置,FP,soc,unsupported_hallucination,llm,
+syn_0226,数字取证,FP,security,unsupported_hallucination,llm,
+syn_0226,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0227,应急响应,FN,security,gold_no_surface_or_normalization_gap,llm,编写安全管理制度、应急预案与合规报告，组织全员安全意识培训
+syn_0227,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,工作严谨细致、责任心强，能适应短期出差
+syn_0227,数据分类分级,FN,security,implicit_semantic_gap,llm,对照最新监管要求梳理数据处理活动清单，推动个人信息保护影响评估落地
+syn_0227,隐私合规,FN,security,implicit_semantic_gap,llm,对照最新监管要求梳理数据处理活动清单，推动个人信息保护影响评估落地
+syn_0227,团队协作,FP,soft,unsupported_hallucination,llm,
+syn_0227,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0228,LangChain,FN,devai,gold_no_surface_or_normalization_gap,llm,熟悉大语言模型基本原理，具备 Prompt 工程、RAG 与 AI Agent 开发经验
+syn_0228,NIST CSF,FN,compliance,gold_no_surface_or_normalization_gap,llm,了解 OWASP LLM Top 10、NIST AI RMF/AI 600-1 等 AI 安全与治理框架
+syn_0228,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,具备优秀的论文阅读、实验设计、技术文档撰写与沟通能力
+syn_0228,密码学应用,FN,security,gold_no_surface_or_normalization_gap,llm,建设数据分类分级、脱敏、加密与 DLP 能力，保障训练与推理数据全生命周期安全
+syn_0228,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,使用机器学习/深度学习进行异常检测、告警关联与用户行为分析建模
+syn_0228,零信任架构,FN,security,gold_no_surface_or_normalization_gap,llm,对 AI Agent 的工具调用实施最小权限、沙箱隔离与高危操作人工确认
+syn_0229,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,探索利用大语言模型对告警日志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力
+syn_0229,内网渗透,FN,pentest,model_miss_with_explicit_surface,llm,了解 MITRE ATT&CK 攻击链与内网横向移动常见手法
+syn_0229,安全设备运营,FN,soc,gold_no_surface_or_normalization_gap,llm,运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台
+syn_0229,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,使用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本
+syn_0229,安全运营,FP,security,gold_boundary_or_normalization_disagreement,llm,动摘要、分诊与处置预案检索，建设 AI 辅助运营能力。 3. 定期输出安全运营周报月报，跟踪漏洞修复、安全基线核查与整改闭环。 4. 对确认的安全事
+syn_0229,防火墙技术,FP,network,gold_boundary_or_normalization_disagreement,llm,认的安全事件执行遏制、根除、恢复与复盘，编写应急响应报告。 5. 运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台。
+syn_0230,HTTP/HTTPS,FN,network,implicit_semantic_gap,llm,对跨省专线抖动、丢包等疑难问题进行抓包分析并推动运营商闭环
+syn_0230,应急响应,FN,security,gold_no_surface_or_normalization_gap,llm,负责网络设备配置备份、固件升级与网络应急预案演练，保障重大活动期间网络稳定
+syn_0230,抗压能力,FN,soft,gold_no_surface_or_normalization_gap,llm,负责网络设备配置备份、固件升级与网络应急预案演练，保障重大活动期间网络稳定
+syn_0230,身份与访问管理,FN,security,model_miss_with_explicit_surface,llm,配合安全团队划分安全域、梳理访问控制策略并完成防火墙策略变更
+syn_0230,软考信息安全工程师,FN,cert,model_miss_with_explicit_surface,llm,熟悉华为/H3C/思科等主流厂商设备配置，持有 CCNA/CCNP 或软考网络工程师证书者优先
+syn_0230,软考网络工程师,FP,unknown,unsupported_hallucination,llm,
+syn_0231,EDR,FN,security,gold_no_surface_or_normalization_gap,llm,负责容器与 Kubernetes 安全：镜像扫描、准入控制、编排配置加固与运行时检测
+syn_0231,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,具备 Python/Terraform 自动化能力，能够落地合规检查即代码
+syn_0231,Terraform,FP,unknown,unsupported_hallucination,llm,
+syn_0231,安全事件处置,FP,soc,unsupported_hallucination,llm,
+syn_0231,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,警自动处置。 3. 负责阿里云/华为云/AWS 等云平台安全架构设计、安全基线运营与最佳实践落地。 4. 负责容器与 Kubernetes 安全：镜
+syn_0231,日志分析,FP,security,unsupported_hallucination,llm,
+syn_0232,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,引入大模型进行代码安全审计、漏洞修复建议生成，并系统评估误报与漏报
+syn_0232,安全审计,FN,compliance,implicit_semantic_gap,llm,设计带权限隔离与审计的智能审计助手，防止模型输出不可信修复代码直接上线
+syn_0232,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,建设漏洞全生命周期管理流程，联动研发推动修复闭环与度量
+syn_0232,安全基线核查,FP,security,gold_boundary_or_normalization_disagreement,llm,评审、代码审计与开源组件治理，推动安全左移。 4. 自研漏洞管理、安全基线核查与告警自动化平台及工具链。 5. 建设漏洞全生命周期管理流程，联动研发
+syn_0233,LangChain,FN,devai,gold_no_surface_or_normalization_gap,llm,熟悉大语言模型基本原理，具备 Prompt 工程、RAG 与 AI Agent 开发经验
+syn_0233,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,具备优秀的论文阅读、实验设计、技术文档撰写与沟通能力
+syn_0233,安全审计,FN,compliance,gold_no_surface_or_normalization_gap,llm,设计 RAG 知识库安全架构，实现文档权限隔离、内容过滤、引用溯源与审计
+syn_0233,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,使用机器学习/深度学习进行异常检测、告警关联与用户行为分析建模
+syn_0233,身份与访问管理,FN,security,gold_no_surface_or_normalization_gap,llm,设计 RAG 知识库安全架构，实现文档权限隔离、内容过滤、引用溯源与审计
+syn_0233,隐私合规,FN,security,model_miss_with_explicit_surface,llm,跟踪大模型安全、隐私计算与 AI 治理框架前沿，输出研究报告与内部规范
+syn_0233,零信任架构,FN,security,gold_no_surface_or_normalization_gap,llm,对 AI Agent 的工具调用实施最小权限、沙箱隔离与高危操作人工确认
+syn_0233,风险评估,FP,security,unsupported_hallucination,llm,
+syn_0234,CVE漏洞复现,FN,pentest,model_miss_with_explicit_surface,llm,有 CVE 编号、CTF 获奖、漏洞赏金或知名安全会议议题者优先
+syn_0234,恶意代码分析,FN,security,gold_no_surface_or_normalization_gap,llm,跟踪 APT 活动与最新漏洞披露，产出威胁情报与检测方案
+syn_0234,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,对底层技术有强烈热情，学习能力强，能够承受深度研究工作的压力
+syn_0234,Linux,FP,sysops,gold_boundary_or_normalization_disagreement,llm,C/C++ 语言与 x86/ARM 汇编。 - 熟悉 Windows/Linux 系统底层机制、文件格式与常见漏洞利用技术。 - 熟练使用 IDA P
+syn_0234,团队协作,FP,soft,unsupported_hallucination,llm,
+syn_0234,文档撰写,FP,soft,unsupported_hallucination,llm,
+syn_0235,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,探索利用大语言模型对告警日志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力
+syn_0235,自动化运维,FN,sysops,gold_no_surface_or_normalization_gap,llm,使用 SOAR 编排钓鱼邮件处置、封禁、主机隔离等常见剧本
+syn_0236,LangChain,FN,devai,gold_no_surface_or_normalization_gap,llm,熟悉大语言模型基本原理，具备 Prompt 工程、RAG 与 AI Agent 开发经验
+syn_0236,NIST CSF,FN,compliance,gold_no_surface_or_normalization_gap,llm,了解 OWASP LLM Top 10、NIST AI RMF/AI 600-1 等 AI 安全与治理框架
+syn_0236,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,具备优秀的论文阅读、实验设计、技术文档撰写与沟通能力
+syn_0236,数据分析,FN,devai,gold_no_surface_or_normalization_gap,llm,使用机器学习/深度学习进行异常检测、告警关联与用户行为分析建模
+syn_0236,零信任架构,FN,security,gold_no_surface_or_normalization_gap,llm,对 AI Agent 的工具调用实施最小权限、沙箱隔离与高危操作人工确认
+syn_0236,告警研判,FP,soc,unsupported_hallucination,llm,
+syn_0236,红队评估,FP,pentest,gold_boundary_or_normalization_disagreement,llm,I 安全与治理框架。 - 加分/实际工作场景：对智能客服/代码助手进行红队测试，验证其是否会被诱导泄露系统提示词或越权调用后端接口。 - 加分/
+syn_0237,Prompt工程,FN,devai,gold_no_surface_or_normalization_gap,llm,探索利用大语言模型对告警日志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力
+syn_0237,RAG检索增强,FN,devai,gold_no_surface_or_normalization_gap,llm,探索利用大语言模型对告警日志自动摘要、分诊与处置预案检索，建设 AI 辅助运营能力
+syn_0237,安全设备运营,FN,soc,gold_no_surface_or_normalization_gap,llm,运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台
+syn_0237,安全整改,FP,compliance,unsupported_hallucination,llm,
+syn_0237,数字取证,FP,security,unsupported_hallucination,llm,
+syn_0237,防火墙技术,FP,network,gold_boundary_or_normalization_disagreement,llm,7×24 小时告警监控、分析与研判，输出明确的告警结论。 4. 运营防火墙、WAF、IDS/IPS、EDR、SIEM/态势感知等安全设备与平台。
+syn_0238,Python安全开发,FN,pentest,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0238,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0238,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0238,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德
+syn_0239,CVE漏洞复现,FN,pentest,model_miss_with_explicit_surface,llm,有 CVE 编号、CTF 获奖、漏洞赏金或知名安全会议议题者优先
+syn_0239,EDR,FN,security,model_miss_with_explicit_surface,llm,参与 EDR、沙箱等安全产品的客户端检测能力建设
+syn_0239,恶意代码分析,FN,security,gold_no_surface_or_normalization_gap,llm,跟踪 APT 活动与最新漏洞披露，产出威胁情报与检测方案
+syn_0239,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,对底层技术有强烈热情，学习能力强，能够承受深度研究工作的压力
+syn_0239,Linux,FP,sysops,gold_boundary_or_normalization_disagreement,llm,C/C++ 语言与 x86/ARM 汇编。 - 熟悉 Windows/Linux 系统底层机制、文件格式与常见漏洞利用技术。 - 熟练使用 IDA P
+syn_0239,团队协作,FP,soft,unsupported_hallucination,llm,
+syn_0239,蓝队防御,FP,pentest,unsupported_hallucination,llm,
+syn_0239,逆向工程,FP,binary,unsupported_hallucination,llm,
+syn_0240,XSS,FN,pentest,gold_no_surface_or_normalization_gap,llm,精通 OWASP Top 10 常见漏洞的原理、利用方式与修复方案
+syn_0240,学习能力,FN,soft,gold_no_surface_or_normalization_gap,llm,跟踪国内外漏洞与攻防前沿，进行技术研究、工具开发与内部分享
+syn_0240,责任心,FN,soft,gold_no_surface_or_normalization_gap,llm,报告撰写与沟通能力良好，恪守授权测试边界与职业道德

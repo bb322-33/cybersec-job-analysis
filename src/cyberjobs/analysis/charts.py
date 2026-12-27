@@ -69,6 +69,23 @@ def make_all_figures(processed_dir: Path | str = PROCESSED_DIR,
 
     stats = json.loads((d / "stats_summary.json").read_text(encoding="utf-8"))
 
+    llm_label = "LLM"
+    llm_run_path = d / "llm_run.json"
+    if llm_run_path.exists():
+        try:
+            llm_run = json.loads(llm_run_path.read_text(encoding="utf-8"))
+            if llm_run.get("status") == "ok":
+                backend = llm_run.get("backend", "")
+                model = llm_run.get("model", "")
+                backend_cn = {
+                    "ollama": "本地LLM",
+                    "transformers": "本地LLM",
+                    "openai_compatible": "云端LLM",
+                }.get(backend, "LLM")
+                llm_label = f"{backend_cn}（{model}）" if model else backend_cn
+        except (json.JSONDecodeError, OSError):
+            pass
+
     # 1. 岗位族分布
     rd = stats["role_distribution"]
     made.append(_barh([x["name"] for x in rd], [x["value"] for x in rd],
@@ -142,25 +159,32 @@ def make_all_figures(processed_dir: Path | str = PROCESSED_DIR,
     cm_file = d / "cooccurrence_matrix.csv"
     if cm_file.exists():
         cm = pd.read_csv(cm_file, index_col=0)
-        fig, ax = plt.subplots(figsize=(10.5, 8.5))
-        im = ax.imshow(cm.values, cmap="Blues")
-        ax.set_xticks(range(len(cm.columns)), cm.columns, rotation=55, ha="right", fontsize=8)
-        ax.set_yticks(range(len(cm.index)), cm.index, fontsize=8)
-        thresh = cm.values.max() / 2 if cm.values.max() else 1
-        for i in range(len(cm.index)):
-            for j in range(len(cm.columns)):
-                v = cm.values[i, j]
-                if v:
-                    ax.text(j, i, str(v), ha="center", va="center", fontsize=7,
-                            color="white" if v > thresh else "#333")
-        fig.colorbar(im, ax=ax, fraction=0.046, pad=0.04, label="共现 JD 数")
-        ax.set_title("Top18 技能共现矩阵", fontsize=13, fontweight="bold")
-        made.append(_save(fig, "07_cooccurrence_heatmap.png"))
+        if cm.empty or cm.shape[0] == 0 or cm.shape[1] == 0:
+            fig, ax = plt.subplots(figsize=(9, 4.5))
+            ax.axis("off")
+            ax.text(0.5, 0.5, "当前语料的技能共现数据不足", ha="center", va="center",
+                    fontsize=14, fontweight="bold", color="#666")
+            made.append(_save(fig, "07_cooccurrence_heatmap.png"))
+        else:
+            fig, ax = plt.subplots(figsize=(10.5, 8.5))
+            im = ax.imshow(cm.values, cmap="Blues")
+            ax.set_xticks(range(len(cm.columns)), cm.columns, rotation=55, ha="right", fontsize=8)
+            ax.set_yticks(range(len(cm.index)), cm.index, fontsize=8)
+            thresh = cm.values.max() / 2 if cm.values.size and cm.values.max() else 1
+            for i in range(len(cm.index)):
+                for j in range(len(cm.columns)):
+                    v = cm.values[i, j]
+                    if v:
+                        ax.text(j, i, str(v), ha="center", va="center", fontsize=7,
+                                color="white" if v > thresh else "#333")
+            fig.colorbar(im, ax=ax, fraction=0.046, pad=0.04, label="共现 JD 数")
+            ax.set_title("Top18 技能共现矩阵", fontsize=13, fontweight="bold")
+            made.append(_save(fig, "07_cooccurrence_heatmap.png"))
 
     # 8. P/R/F1 对比
     metrics = stats.get("metrics", {})
     comp = []
-    for name, label in [("regex", "正则Baseline"), ("llm", "开源LLM")]:
+    for name, label in [("regex", "正则Baseline"), ("llm", llm_label)]:
         s = metrics.get(name)
         if s:
             o = s["overall"]
@@ -175,16 +199,16 @@ def make_all_figures(processed_dir: Path | str = PROCESSED_DIR,
             bars = ax.bar(x + (i - 0.5) * w, vals, w, label=c[0],
                           color=["#3b6fb6", "#b6433b"][i % 2], alpha=0.88)
             ax.bar_label(bars, fmt="%.3f", fontsize=8, padding=2)
-        llm_present = any(c[0] == "开源LLM" for c in comp)
+        llm_present = len(comp) > 1
         ax.set_xticks(x, ["Precision", "Recall", "F1"])
         ax.set_ylim(0, 1.08)
         ax.set_ylabel("分数")
         if llm_present:
-            ax.set_title("技能抽取：正则 Baseline vs 开源 LLM", fontweight="bold")
+            ax.set_title(f"技能抽取：正则 Baseline vs {llm_label}", fontweight="bold")
         else:
-            ax.set_title("技能抽取 P/R/F1：正则 Baseline（开源 LLM 尚未运行）", fontweight="bold")
+            ax.set_title("技能抽取 P/R/F1：正则 Baseline（LLM 尚未成功运行）", fontweight="bold")
             fig.text(0.5, 0.01,
-                     "未检测到成功的 LLM 抽取结果：安装 Ollama 并执行 ollama pull qwen2.5:7b-instruct 后\n"
+                     "未检测到成功的 LLM 抽取结果：配置 Ollama 或 OpenAI 兼容 API 后\n"
                      "依次运行 scripts/05_run_llm.py、06_evaluate.py、07_analyze_charts.py 即可补齐对比",
                      ha="center", fontsize=8, color="#666")
             fig.subplots_adjust(bottom=0.18)

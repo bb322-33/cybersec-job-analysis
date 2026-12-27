@@ -1,6 +1,6 @@
 {
   "corpus": "all",
-  "generated_at": "2026-12-27T14:12:07",
+  "generated_at": "2026-12-27T15:39:22",
   "n_jds": 506,
   "n_synthetic": 237,
   "n_real": 269,
@@ -700,7 +700,144 @@
         }
       ]
     },
-    "llm": null,
+    "llm": {
+      "n_gold_jds": 237,
+      "n_gold_skill_rows": 6858,
+      "predictor": "llm",
+      "overall": {
+        "precision": 0.9419,
+        "recall": 0.8771,
+        "f1": 0.9083,
+        "tp": 6015,
+        "fp": 371,
+        "fn": 843
+      },
+      "per_category": {
+        "二进制/逆向/研究": {
+          "precision": 0.9873,
+          "recall": 0.9549,
+          "f1": 0.9708,
+          "tp": 233,
+          "fp": 3,
+          "fn": 11
+        },
+        "认证证书": {
+          "precision": 1.0,
+          "recall": 0.9792,
+          "f1": 0.9895,
+          "tp": 613,
+          "fp": 0,
+          "fn": 13
+        },
+        "云与容器安全": {
+          "precision": 0.9942,
+          "recall": 0.977,
+          "f1": 0.9855,
+          "tp": 170,
+          "fp": 1,
+          "fn": 4
+        },
+        "等保合规与治理": {
+          "precision": 0.9525,
+          "recall": 0.8525,
+          "f1": 0.8997,
+          "tp": 341,
+          "fp": 17,
+          "fn": 59
+        },
+        "开发/数据/AI": {
+          "precision": 0.9974,
+          "recall": 0.8266,
+          "f1": 0.904,
+          "tp": 777,
+          "fp": 2,
+          "fn": 163
+        },
+        "网络基础": {
+          "precision": 0.9443,
+          "recall": 0.9484,
+          "f1": 0.9464,
+          "tp": 441,
+          "fp": 26,
+          "fn": 24
+        },
+        "渗透与攻防": {
+          "precision": 0.9823,
+          "recall": 0.8766,
+          "f1": 0.9264,
+          "tp": 831,
+          "fp": 15,
+          "fn": 117
+        },
+        "安全通用能力": {
+          "precision": 0.8643,
+          "recall": 0.8616,
+          "f1": 0.863,
+          "tp": 1102,
+          "fp": 173,
+          "fn": 177
+        },
+        "安全运营/SOC": {
+          "precision": 0.9229,
+          "recall": 0.9022,
+          "f1": 0.9124,
+          "tp": 323,
+          "fp": 27,
+          "fn": 35
+        },
+        "软技能": {
+          "precision": 0.9791,
+          "recall": 0.7863,
+          "f1": 0.8722,
+          "tp": 655,
+          "fp": 14,
+          "fn": 178
+        },
+        "系统与运维": {
+          "precision": 0.9549,
+          "recall": 0.8951,
+          "f1": 0.924,
+          "tp": 529,
+          "fp": 25,
+          "fn": 62
+        },
+        "unknown": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 68,
+          "fn": 0
+        }
+      },
+      "error_type_counts": [
+        {
+          "direction": "FN",
+          "error_type": "gold_no_surface_or_normalization_gap",
+          "n": 650
+        },
+        {
+          "direction": "FN",
+          "error_type": "implicit_semantic_gap",
+          "n": 83
+        },
+        {
+          "direction": "FN",
+          "error_type": "model_miss_with_explicit_surface",
+          "n": 110
+        },
+        {
+          "direction": "FP",
+          "error_type": "gold_boundary_or_normalization_disagreement",
+          "n": 130
+        },
+        {
+          "direction": "FP",
+          "error_type": "unsupported_hallucination",
+          "n": 241
+        }
+      ]
+    },
     "fields": {
       "n": 237,
       "city_accuracy": 1.0,

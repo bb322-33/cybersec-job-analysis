@@ -11,15 +11,19 @@
 本项目构建了一条“**合规采集 → 清洗脱敏 → 相关性审计 → 技能抽取 → 标注评估 → 统计聚类 → 岗位画像 → 学习路径**”
 的完整可复现流水线。工程上实现了：遵守 robots.txt（RFC 9309）与限速的采集框架、
 覆盖手机号/邮箱/QQ/座机/身份证等个人信息的脱敏器、包含 **156 个标准技能 / 11 个类别 / 10 个岗位族**的技能词典、
-正则 Baseline 与支持 Ollama（Qwen2.5 等）/ OpenAI 兼容 API / transformers 三种后端的
-本地开源大模型抽取器、分层标注队列与 Cohen's Kappa 一致性工具、micro P/R/F1 与带证据上下文的
+正则 Baseline 与支持 Ollama（Qwen2.5 等）/ OpenAI 兼容 API / transformers 三种后端的大模型抽取器、
+分层标注队列与 Cohen's Kappa 一致性工具、micro P/R/F1 与带证据上下文的
 FP/FN 误差归因、技能共现与层次/KMeans 聚类，以及全量语料 9 张、真实语料 7 张中文可视化图表。
+本次实际完成的是 **DeepSeek 云端兼容 API（`deepseek-flash`）在 237 条合成金标 JD 上的对比实验**；
+本地 Ollama/Qwen2.5 复现仍保留为待补项，不把云端结果表述为本地开源模型结果。
 
 项目采用**双口径数据策略**：① 真实数据来自中国公共招聘网（人社部），2026-12-27 采集原始岗位 914 条，
 经独立相关性规则判定 343 条相关，再清洗去重得到 **265 条真实网工/网安/相关 IT JD**；
 ② 237 条确定性合成 JD 与 4 条离线夹具用于验证抽取、评估和统计代码，不冒充真实市场样本。
-在 237 条合成金标上，正则 Baseline 取得 micro **Precision 0.911 / Recall 0.793 / F1 0.848**，
-该指标证明流水线与金标评估代码自洽，但**不能替代真实人工标注 P/R/F1**。
+在 237 条合成金标上，正则 Baseline 取得 micro **Precision 0.911 / Recall 0.793 / F1 0.848**；
+DeepSeek 云端 LLM 取得 **Precision 0.942 / Recall 0.877 / F1 0.908**（F1 提高 6.03 个百分点）。
+这些指标证明流水线、LLM 链路与金标评估代码自洽，但由于金标来自合成生成器，
+**不能替代真实人工标注 P/R/F1，也不能外推为真实招聘市场准确率**。
 在 265 条真实 JD 上，正则系统覆盖 200 条（75.5%），产生 660 条技能命中；岗位族前三位为
 软件开发/算法/数据 69 条、IT 运维/技术支持 52 条、网络工程/数通 43 条，明确安全岗位中
 等保合规/治理 8 条、渗透测试/攻防 4 条、AI/数据安全 2 条、SOC 1 条。真实样本反映政府公共招聘
@@ -33,16 +37,16 @@ FP/FN 误差归因、技能共现与层次/KMeans 聚类，以及全量语料 9 
 > **仍需补齐的实验（见第 5.5 节）**
 > 1. **真实 JD 人工金标**：已生成 80 条 `mohrss_` 前缀的分层标注队列 `data/processed/annotation_queue.csv`，
 >    需由作者填写 `human_skills` 后运行 `06_evaluate.py`，才能报告真实数据 P/R/F1 与 Kappa。
-> 2. **本地 LLM 实验**：当前环境访问 Ollama 官网/GitHub 下载超时；安装 Ollama 并
->    `ollama pull qwen2.5:7b-instruct` 后，运行 `scripts/05_run_llm.py --backend ollama` → `06` → `07`，
->    再把 LLM 的 P/R/F1、对比图与误差案例填入第 5.5 节。
+> 2. **本地开源 LLM 复现**：DeepSeek 云端兼容 API 的 237 条金标对比已完成（见第 5.5 节）；
+>    但当前工具环境仍未检测到可用的 Ollama 服务，因此 Qwen2.5-7B/3B 本地模型的耗时、显存、
+>    量化与离线复现结果仍待安装 Ollama 后运行 `scripts/05_run_llm.py --backend ollama` → `06` → `07` 补齐。
 >
 > **AI 使用边界声明**：本报告由作者在 AI 编程助手协助下完成工程代码与初稿，报告中所有统计数字
 > 均来自仓库实际运行产物（`data/processed/*.json|csv`、`data/processed/real/stats_summary.json`），
 > 真实采集过程保留 HTTP 缓存与相关性审计表；AI 未被用于伪造数据、伪造模型结果或替代人工标注。
 > 作者在提交前需逐项核对、完成人工标注/LLM 实验，并对内容负责。
 
-**关键词**：网络安全就业；招聘 JD 文本挖掘；技能抽取；正则 Baseline；Qwen2.5；OWASP LLM Top 10；
+**关键词**：网络安全就业；招聘 JD 文本挖掘；技能抽取；正则 Baseline；DeepSeek；Qwen2.5；OWASP LLM Top 10；
 NIST CSF；安全运营中心（SOC）；学习路径
 
 ---
@@ -344,7 +348,7 @@ AI/数据安全 29、安全研究/二进制 19、云安全 19。该分布是真�
 对语义改写（如“组织内部审核与管理评审”对应“安全审计”）无能为力，且中文无词边界时存在
 上下位词/子串重叠问题（见 5.4）。
 
-### 4.3 本地开源大模型抽取（`extraction/llm_extractor.py`）
+### 4.3 大模型抽取后端与本次实际实验（`extraction/llm_extractor.py`）
 
 - **后端（`config/model.yaml`，`backend: auto` 按序探测）**：
   1. **Ollama**（默认推荐 `qwen2.5:7b-instruct`，Q4 约占 4.7GB 显存，RTX 4060 8GB 可运行；
@@ -357,22 +361,30 @@ AI/数据安全 29、安全研究/二进制 19、云安全 19。该分布是真�
 - **健壮性**：`parse_json_response` 兼容 ```json 代码块与外层花括号截取；每条原始返回缓存到
   `data/interim/llm_raw/{jd_id}.json`，支持断点续跑与 `--force` 重跑；指数退避重试；
   输出技能统一经 `normalize()` 对齐 canonical 名，无法对齐的保留原名并在评估中计为 FP。
-- **不伪造原则**：环境不满足时写 `llm_run.json` 为 `status=skipped` 并列出三个后端的失败原因，
-  不生成 `extraction_llm.csv`，统计与图表自动仅使用正则结果并在图 08 明确标注“LLM 尚未运行”。
+- **不伪造与口径隔离原则**：环境不满足时写 `llm_run.json` 为 `status=skipped` 并列出后端失败原因，
+  不生成 `extraction_llm.csv`；描述性统计固定使用覆盖全部 506 条 JD 的正则技能表，LLM 结果只进入
+  金标评估与图 08/09，避免把仅覆盖 237 条合成 JD 的 gold-only LLM 输出误用于真实市场频次。
 
-> **【待补实验 1】** 在本机执行：
->
-> ```powershell
-> winget install --id Ollama.Ollama -e      # 或从 https://ollama.com/download 手动安装
-> ollama pull qwen2.5:7b-instruct
-> python scripts/05_run_llm.py --backend ollama
-> python scripts/06_evaluate.py
-> python scripts/07_analyze_charts.py
-> ```
->
-> 建议在报告中补充：实际模型版本/量化方式、显存与单条平均耗时、LLM 的 P/R/F1 与分类别指标、
-> 缓存命中率、JSON 解析失败率、LLM 相对正则新增的正确技能与幻觉案例。若 7B 太慢，
-> 可补充 3B 模型的对比，形成“模型规模—效果—成本”的拓展分析（对应拓展分）。
+**本次实际执行的云端兼容 API 路线**：在项目根目录 `.env`（已被 `.gitignore` 忽略）配置
+`DEEPSEEK_API_KEY` 后，使用当前文档中的 `https://api.deepseek.com` 与 `deepseek-flash` 模型[25]，
+只对 237 条合成金标 JD 运行，避免对暂无人工金标的 265 条真实 JD 产生不必要调用：
+
+```powershell
+$env:PYTHONIOENCODING='utf-8'
+python scripts/05_run_llm.py --backend openai_compatible --gold-only --limit 1  # 最小连通性测试
+python scripts/05_run_llm.py --backend openai_compatible --gold-only             # 全量（缓存续跑）
+python scripts/06_evaluate.py
+python scripts/07_analyze_charts.py
+```
+
+运行状态见 `data/processed/llm_run.json`：237 条 JD 全部成功，新调用 229 次、缓存命中 8 次、
+错误 0，墙钟耗时 1555.7 秒（约 25.9 分钟），写出 6393 条技能行；评估按 `(jd_id, skill_name)`
+去重后为 6386 个预测技能对。当前缓存只保存模型文本返回与解析结果，未持久化 token usage，
+因此报告不声称具体 token 成本。
+
+**仍待补的本地开源路线**：安装并启动 Ollama 后执行 `ollama pull qwen2.5:7b-instruct`
+（显存/速度紧张可换 `qwen2.5:3b-instruct`），再运行 `python scripts/05_run_llm.py --backend ollama`。
+本地实验应额外记录模型版本/量化方式、显存、单条耗时、JSON 解析失败率，并与本次云端结果区分。
 
 ### 4.4 技能频次、共现与聚类（`extraction/cluster.py`、`analysis/stats.py`）
 
@@ -543,33 +555,92 @@ AI/数据安全 29、安全研究/二进制 19、云安全 19。该分布是真�
      从人工标注视角看该命中合理，属于**金标不完整**而非抽取错误——这也是必须构造人工标注集、
      计算双人 Kappa 的原因。
 
-### 5.5 正则 vs 本地开源 LLM 对比（**【待补实验 2】**）
+### 5.5 正则 vs 云端 LLM 对比（237 条合成金标，已完成）
 
-当前环境未安装 Ollama，`llm_run.json` 状态为 `skipped`，图 08/09 仅含正则结果。
-跑完 4.3 节命令后，本节用同一金标与归一化口径自动生成下表（`data/processed/comparison.csv`）：
+> **口径声明**：本节的 LLM 是 DeepSeek 云端兼容 API `deepseek-flash`，不是本地 Ollama/Qwen 模型。
+> 实验范围限定为 237 条合成金标 JD；265 条真实人社部 JD 暂无人工技能金标，因此不报告真实 LLM P/R/F1。
+> 所有指标来自 `data/processed/metrics.json` 与 `comparison.csv`，LLM 运行状态来自 `llm_run.json`。
 
-| 抽取器 | Precision | Recall | F1 | TP | FP | FN | 备注（模型/量化/耗时/解析失败率） |
+**表 5-5　同一合成金标上的正则与 LLM 微平均对比**
+
+| 抽取器 | Precision | Recall | F1 | TP | FP | FN | 运行口径 |
 |---|---:|---:|---:|---:|---:|---:|---|
-| 正则 v1（已得） | 0.911 | 0.793 | 0.848 | 5439 | 531 | 1419 | 零推理成本、确定性 |
-| Qwen2.5-7B-Instruct（待跑） | 待填 | 待填 | 待填 | 待填 | 待填 | 待填 | 建议记录 Q4 量化、RTX 4060 耗时 |
-| Qwen2.5-3B-Instruct（可选） | 待填 | 待填 | 待填 | 待填 | 待填 | 待填 | 规模—效果—成本拓展对比 |
+| 正则 v1 | 0.9111 | 0.7931 | 0.8480 | 5439 | 531 | 1419 | 全量规则匹配，确定性、离线 |
+| DeepSeek `deepseek-flash` | **0.9419** | **0.8771** | **0.9083** | **6015** | **371** | **843** | 237 条；229 次新调用 + 8 缓存；0 错误；1555.7 秒 |
 
-**实验假设（待数据验证，不预写结论）**：LLM 对 5.4-1 类语义改写（安全审计、RAG、抗压能力等）
-召回提升明显，但可能在两方面引入新误差：一是**幻觉 FP**（输出词典外或无原文依据的技能，
-评估中计 `unsupported_hallucination`），二是**归一化分歧**（近义技能名无法对齐 canonical）。
-报告应按 `error_analysis_llm.csv` 的三类 FP 与两类 FN 给出 LLM 专属误差案例，
-并讨论 Prompt 约束、证据片段要求、候选词表注入与 JSON Schema 校验对结果的影响。
+相对正则 Baseline，LLM 的 Precision 提高 **3.08 个百分点**、Recall 提高 **8.40 个百分点**、
+F1 提高 **6.03 个百分点**；TP 增加 576 个，FP 减少 160 个，FN 减少 576 个。
+这说明在模板生成、技能名称较规范且金标与词典同源的合成语料上，LLM 能更好地合并同义表达并补全技能；
+但该优势不能直接外推到真实招聘 JD。
+
+**表 5-6　LLM 分类别表现（micro，按评估文件中的类别字段）**
+
+| 类别 | Precision | Recall | F1 | TP | FP | FN |
+|---|---:|---:|---:|---:|---:|---:|
+| 认证证书 | 1.0000 | 0.9792 | 0.9895 | 613 | 0 | 13 |
+| 二进制/逆向/研究 | 0.9873 | 0.9549 | 0.9708 | 233 | 3 | 11 |
+| 云与容器安全 | 0.9942 | 0.9770 | 0.9855 | 170 | 1 | 4 |
+| 渗透与攻防 | 0.9823 | 0.8766 | 0.9264 | 831 | 15 | 117 |
+| 系统与运维 | 0.9549 | 0.8951 | 0.9240 | 529 | 25 | 62 |
+| 网络基础 | 0.9443 | 0.9484 | 0.9464 | 441 | 26 | 24 |
+| 安全运营/SOC | 0.9229 | 0.9022 | 0.9124 | 323 | 27 | 35 |
+| 开发/数据/AI | 0.9974 | 0.8266 | 0.9040 | 777 | 2 | 163 |
+| 等保合规与治理 | 0.9525 | 0.8525 | 0.8997 | 341 | 17 | 59 |
+| 安全通用能力 | 0.8643 | 0.8616 | 0.8630 | 1102 | 173 | 177 |
+| 软技能 | 0.9791 | 0.7863 | 0.8722 | 655 | 14 | 178 |
+| `unknown`（未归一/词典外） | 0.0000 | 0.0000 | 0.0000 | 0 | 68 | 0 |
+
+LLM 在证书、云安全、二进制等边界清晰、标准名稳定的类别上表现最好；主要短板集中在：
+（1）软技能与开发/数据/AI 中由模板语义隐含、字面未直接出现的金标技能；
+（2）安全通用能力的边界扩张；（3）模型输出无法归一到 156 词技能本体的 68 个 `unknown` FP。
+
+**表 5-7　LLM 误差类型计数（`error_analysis_llm.csv`，共 1214 条 FN/FP 明细）**
+
+| 方向 | 评估器误差类型 | 数量 | 解释 |
+|---|---|---:|---|
+| FN | `gold_no_surface_or_normalization_gap` | 650 | 金标技能在 JD 中缺少稳定字面，或金标/本体归一化存在差异 |
+| FN | `model_miss_with_explicit_surface` | 110 | 原文有较明确线索但模型仍漏抽 |
+| FN | `implicit_semantic_gap` | 83 | 需要跨句归纳或语义推理的隐含技能 |
+| FP | `unsupported_hallucination` | 241 | 评估器按当前金标/证据规则未匹配到支持项的操作性标签，不等于全部为事实幻觉 |
+| FP | `gold_boundary_or_normalization_disagreement` | 130 | 金标边界、上下位关系或归一化名不一致 |
+
+典型案例：
+
+1. **归一化分歧**：`syn_0001` 原文明确出现“开展等保 2.0 定级备案、差距分析、测评配合与安全整改落地”，
+   金标包含 canonical 技能“等保测评”，LLM 却输出“等保测评师”；后者未对齐词表，形成 1 个 `unknown` FP，
+   同时“等保测评”形成 1 个 FN。这类错误可通过别名表、候选 canonical 词表约束和后处理校验显著降低。
+2. **弱金标/隐含语义**：`syn_0002` 原文写“具备 Prompt 工程、RAG 与 AI Agent 开发经验”，
+   金标还挂有 LangChain、NIST CSF 等更细或更上层标签；若模板 bullet 未显式写出这些名称，
+   精确集合评估会把它们计为 FN。该类误差主要反映生成器金标的标注边界，而非单纯模型能力。
+3. **“幻觉”标签需人工复核**：评估器中的 `unsupported_hallucination` 是“未通过当前金标与字面/归一化匹配”
+   的机器标签。例如模型可能归纳出原文支持但词表未收录的新概念（如某 AI 治理框架组合名），
+   在严格 canonical 集合匹配下仍计 FP；因此报告不把 241 条直接称为 241 个真实捏造，
+   后续应从 `error_analysis_llm.csv` 分层抽样人工复核。
+4. **LLM 并未消除所有显式漏抽**：仍有 110 条 `model_miss_with_explicit_surface`，
+   说明 Prompt 中加入候选词表、要求证据片段和 JSON Schema 校验后，仍需用规则结果做互补融合，
+   而不是用 LLM 完全替换正则。
+
+**图表产物**：图 08 已更新为“正则 Baseline vs 云端 LLM（deepseek-flash）”三组 P/R/F1 柱；
+图 09 展示正则与 LLM 的 FP/FN 误差归因。LLM 原始逐条缓存在
+`data/interim/llm_raw/syn_*.json`，汇总预测在 `data/processed/extraction_llm.csv`，
+可复算指标与案例。
+
+**本地模型仍待补**：本节不包含 Qwen2.5-7B/3B 或 Ollama 的耗时、显存、量化和离线效果。
+待本地 Ollama 可用后，应使用相同 `--gold-only` 范围、相同金标和评估脚本追加一行，
+才能形成“正则—云端 LLM—本地开源 LLM”的完整对比。
 
 ### 5.6 效度威胁（必须在最终报告中保留）
 
 1. **样本来源与合成数据威胁**：真实语料已达到 265 条清洗后 JD，但仅来自中国公共招聘网一个政府公共招聘平台，
    存在平台、地区、岗位层级和“下限薪资”披露偏差；合成语料的岗位分布、薪资、城市、技能共现由生成器权重与模板决定，
    不能代表市场。报告已将两套口径分开，但跨平台外推仍需补充商业招聘平台或企业官网样本。
-2. **弱金标威胁**：合成模板金标由生成器附带，语义技能与字面不完全对齐，使正则 Recall 被低估、
-   部分 FP 实为金标遗漏；真实 80 条人工分层标注尚未填写，因此当前没有真实 P/R/F1 与双人 Kappa，
+2. **弱金标威胁**：合成模板金标由生成器附带，语义技能与字面不完全对齐，使正则和 LLM 的 Recall 被低估、
+   部分 FP 实为金标遗漏或词表未收录；DeepSeek 的 0.908 F1 只能说明代码链路与合成金标自洽。
+   真实 80 条人工分层标注尚未填写，因此当前没有真实 P/R/F1 与双人 Kappa，
    这是提交评分前最需要补齐的效度证据。
-3. **词典覆盖威胁**：156 个技能无法覆盖全部真实 JD 技能（如具体厂商产品、新兴工具），
-   真实数据上应根据未登录词（LLM 输出无法归一的高频项）迭代词典并记录版本。
+3. **词典覆盖威胁**：156 个技能无法覆盖全部真实 JD 技能（如具体厂商产品、新兴工具）；
+   本次 LLM 输出中有 68 个技能对落入 `unknown` 类别，真实数据上应根据未登录词
+   （LLM 输出无法归一的高频项）迭代词典并记录版本。
 4. **评估口径威胁**：集合精确匹配对“SQL / SQL注入”这类层级关系敏感，必要时增加
    “层级正确即部分得分”的宽松口径作为补充实验。
 
@@ -733,8 +804,8 @@ SP 800-181 Rev.1 在线版为准）[11]。
 | 6 | **本地 Qwen 安全 RAG/Agent + LLM Top10 评估** | LLM 工程、RAG 权限/溯源、AI 安全评估 | 可运行 Demo、评估集与指标、红队用例与修复复测报告 | **OWASP LLM Top 10 2025、NIST AI RMF/600-1** |
 
 **简历呈现建议（量化、真实、可被追问）**：不写“了解 AI 安全”，而写
-“独立完成 240+（真实数据到位后改为实际数字）条安全 JD 的采集、脱敏与抽取评估，
-正则 baseline F1=0.85，完成 Qwen2.5-7B 本地抽取对比（待补结果）”；
+“独立完成 914 条公开招聘 JD 采集、相关性审计与脱敏清洗，保留 265 条真实相关 JD；
+在 237 条合成金标上完成正则与 DeepSeek LLM 抽取对比，F1 分别为 0.848 和 0.908（须说明非真实人工金标）”；
 “搭建 Wazuh+ELK 家庭 SOC，编写并验证 20 条 Sigma 规则，完成 3 个应急响应复盘”；
 “构建带密级过滤与引用溯源的本地 RAG 告警分诊助手，并按 OWASP LLM Top 10 完成红队评估”。
 **严禁把未实际完成的实验、未运行的 LLM 指标或合成数据写成真实采集成果。**
@@ -749,8 +820,9 @@ SP 800-181 Rev.1 在线版为准）[11]。
    LLM 输出必须经规则/人工校验，不直接驱动处置动作；报告如实标注 AI 辅助范围。
 3. **效度威胁**：见 5.6（合成数据、弱金标、词典覆盖、精确匹配口径）。
 4. **未来工作**：
-   - 接入真实 ≥200 条 JD 与 ≥80 条人工双标样本，报告 Kappa 与真实 P/R/F1；
-   - 完成 Qwen2.5 7B/3B（必要时 Llama 3.1 8B）对比，统计耗时、显存、JSON 失败率与成本；
+   - 完成 80 条真实 JD 人工双标样本，报告 Kappa 与真实 P/R/F1；
+   - 在相同 237 条金标上补跑本地 Qwen2.5 7B/3B（必要时 Llama 3.1 8B），统计耗时、显存、JSON 失败率与成本；
+   - 对 DeepSeek 的 241 条机器“幻觉”标签和 68 个 `unknown` 输出做人工复核，并反哺同义词/别名表；
    - 加入最长匹配/层级感知评估、技能同义词表自动挖掘（从 LLM 未登录输出中聚类）；
    - 做薪资回归/岗位需求时间序列（若能获得多期数据）、技能共现网络图谱与岗位迁移分析；
    - 把 RAG/Agent 安全项目与本数据集结合，构建“JD 技能 → 学习资源 → 掌握度测验”的个性化学习助手。
@@ -761,10 +833,11 @@ SP 800-181 Rev.1 在线版为准）[11]。
 
 本项目不仅交付了一份课程报告，更交付了一套**数据可复现、代码可运行、评估可核查、
 路径可执行**的工程资产：在合规框架下打通了从 JD 采集到岗位画像与学习路径的全链路，
-并用带证据的误差分析说明了正则方法“高精度、语义弱”的边界与开源大模型的预期价值及风险。
-在补齐**真实 200+ JD** 与**本地 Qwen2.5 实验**两项关键证据后，本仓库可同时作为
-课程作业的完整提交物与求职作品集的一号作品；而第 7–8 章的家庭 SOC、检测即代码、
-应急案例与 LLM 安全 RAG 项目，将把“岗位要求”持续转化为可被雇主验证的真实能力证据。
+并用带证据的误差分析说明了正则方法“高精度、语义弱”的边界，以及云端 LLM 在合成金标上
+提高召回与 F1 的实际效果、归一化/幻觉复核风险。当前已具备 265 条真实相关 JD 与
+237 条金标上的 DeepSeek 对比结果；在补齐**真实人工双标**与**本地 Qwen2.5 实验**两项证据后，
+本仓库可同时作为课程作业的完整提交物与求职作品集的一号作品；而第 7–8 章的家庭 SOC、
+检测即代码、应急案例与 LLM 安全 RAG 项目，将把“岗位要求”持续转化为可被雇主验证的真实能力证据。
 
 ---
 
@@ -774,26 +847,32 @@ SP 800-181 Rev.1 在线版为准）[11]。
 # 0) 依赖
 python -m pip install -r requirements.txt
 
-# 1) 一键复现下游正则、评估与图表（无 GPU 也可；LLM 不可用时如实 skipped）
+# 1) 一键复现下游正则、评估与图表（无 GPU/无 API Key 也可；跳过 LLM）
 #    若本地存在 data/raw/mohrss.jsonl，会同时重跑清洗；新克隆环境缺少该未脱敏原始文件时，
 #    run_all.py 默认跳过 02_clean.py，避免用仅合成数据覆盖仓内已脱敏的 265 条真实产物。
 python run_all.py --skip-llm
 
 # 2) 完整 raw -> clean 重建：先可选联网增量采集人社部真实公开 JD，再运行 run_all.py
 python scripts/01_collect.py --source mohrss
-python run_all.py
+python run_all.py --skip-llm
 
-# 3) 分步执行（注意：单独运行 02_clean.py 会读取本地 data/raw/*.jsonl；
+# 3) LLM 对比实验（本次实际使用 DeepSeek 云端兼容 API；.env 中配置 DEEPSEEK_API_KEY）
+#    默认 --gold-only 只处理 237 条合成金标；已有 data/interim/llm_raw 缓存时不重复调用。
+python scripts/05_run_llm.py --backend openai_compatible --gold-only --limit 1  # 可选：1 条连通性测试
+python scripts/05_run_llm.py --backend openai_compatible --gold-only
+python scripts/06_evaluate.py
+python scripts/07_analyze_charts.py
+# 本地 Ollama 可用后，用相同金标范围补跑本地开源模型：
+python scripts/05_run_llm.py --backend ollama --gold-only
+
+# 4) 分步重建非 LLM 链路（注意：单独运行 02_clean.py 会读取本地 data/raw/*.jsonl；
 #    若未先采集 mohrss，真实 265 条不会从 raw 重建，但其脱敏 CSV 已在 data/processed/real/ 与 Git 中）
 python scripts/01_collect.py --source synthetic --n 240 --seed 42
 python scripts/02_clean.py
 python scripts/03_run_regex.py
 python scripts/04_make_annotations.py --n 80 --corpus real
-python scripts/05_run_llm.py --backend auto      # 安装 Ollama 后用 --backend ollama
-python scripts/06_evaluate.py
-python scripts/07_analyze_charts.py
 
-# 4) 单元测试
+# 5) 单元测试
 python -m unittest discover -s tests -v
 ```
 

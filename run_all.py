@@ -2,9 +2,10 @@
 
 用法：
     python run_all.py
-    python run_all.py --skip-llm      # 跳过本地大模型步骤（无 GPU/未装 Ollama 时）
+    python run_all.py --skip-llm      # 跳过 LLM 步骤（无 GPU/未配置 API 时）
     python run_all.py --n 240         # 合成数据条数
     python run_all.py --rebuild-clean # 即使缺少本地 mohrss.jsonl 也强制重跑清洗
+    python run_all.py --llm-all-corpora  # 05 不对 LLM 范围加 --gold-only（默认仅合成金标）
 
 说明：未脱敏的 data/raw/mohrss.jsonl 不随 Git 分发。新克隆环境若缺少该文件，
 默认跳过 02_clean.py，避免用仅合成/示例数据覆盖仓库已提交的 265 条真实清洗产物；
@@ -35,6 +36,8 @@ def main() -> int:
     ap.add_argument("--skip-llm", action="store_true")
     ap.add_argument("--rebuild-clean", action="store_true",
                     help="缺少本地 mohrss.jsonl 时也强制重跑 02_clean.py")
+    ap.add_argument("--llm-all-corpora", action="store_true",
+                    help="允许 05 对全部清洗 JD 调用 LLM；默认 --gold-only 仅处理 237 条合成金标")
     ap.add_argument("--n", type=int, default=240)
     args = ap.parse_args()
 
@@ -53,6 +56,8 @@ def main() -> int:
         cmd = [sys.executable, str(ROOT / script)]
         if script.endswith("01_collect.py"):
             cmd += ["--n", str(args.n)]
+        if script.endswith("05_run_llm.py") and not args.llm_all_corpora:
+            cmd += ["--gold-only"]
         ret = subprocess.run(cmd, cwd=ROOT)
         if ret.returncode != 0:
             print(f"步骤失败：{script}（exit {ret.returncode}）", file=sys.stderr)

@@ -108,3 +108,10 @@ PyYAML、requests、Ollama HTTP API / OpenAI 兼容 API / Hugging Face Transform
 > `https://talent.baidu.com/jobs/social-list` 为单一企业招聘 SPA，本次未作为主数据源；
 > `https://www.zhipin.com/web/geek/jobs` 的 `robots.txt`（2026-12-27 核查）禁止带查询参数的检索路径，
 > 项目未实现批量采集器，也未绕过登录、验证码或风控。
+
+## 七、云端模型服务文档
+
+[25] DeepSeek. **DeepSeek API Docs：Quick Start / JSON Output**[EB/OL]. 访问日期：2026-12-27.
+<https://api-docs.deepseek.com/zh-cn/>；<https://api-docs.deepseek.com/zh-cn/guides/json_mode>.
+本项目使用其 OpenAI 兼容端点与 `deepseek-flash` 模型完成 237 条合成金标 JD 的云端对比实验；
+服务可用性、模型名、计费与数据条款以 DeepSeek 官方当时文档和账户控制台为准。

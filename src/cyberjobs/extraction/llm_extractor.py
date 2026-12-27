@@ -302,7 +302,7 @@ def run_llm_extraction(jds_csv: Path | str = PROCESSED_DIR / "jds_clean.csv",
     n_cache = n_call = 0
     t0 = time.time()
 
-    for idx, rec in df.iterrows():
+    for pos, (idx, rec) in enumerate(df.iterrows(), start=1):
         jd_id = str(rec["jd_id"])
         cache_file = LLM_RAW_DIR / f"{jd_id}.json"
         parsed: Optional[Dict] = None
@@ -354,9 +354,9 @@ def run_llm_extraction(jds_csv: Path | str = PROCESSED_DIR / "jds_clean.csv",
                 "extractor": f"{backend.name}:{backend.model}",
             })
 
-        if (idx + 1) % 20 == 0:
+        if pos % 20 == 0 or pos == len(df):
             logger.info("LLM 抽取进度 %d/%d（新调用 %d，缓存 %d，错误 %d）",
-                        idx + 1, len(df), n_call, n_cache, len(errors))
+                        pos, len(df), n_call, n_cache, len(errors))
 
     write_csv(rows, out_csv, EXTRACTION_FIELDS)
     status = {

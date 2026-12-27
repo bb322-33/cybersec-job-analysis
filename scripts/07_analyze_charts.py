@@ -22,12 +22,13 @@ logger = get_logger("07_analyze")
 
 if __name__ == "__main__":
     # 1) 全量语料（向后兼容原有报告图表路径）
-    compute_stats(corpus="all")
+    # 描述统计固定使用覆盖全部 JD 的正则技能表；LLM 仅在合成金标评估/08 对比图中使用。
+    compute_stats(corpus="all", skill_source="regex")
     figures = make_all_figures(processed_dir=PROCESSED_DIR, figures_dir=FIGURES_DIR)
     logger.info("全量语料：生成 %d 张图表，目录 %s", len(figures), FIGURES_DIR)
 
     # 2) 真实岗位子集（市场分析主口径；样本过少时给出警告但不中断）
-    real_stats = compute_stats(corpus="real")
+    real_stats = compute_stats(corpus="real", skill_source="regex")
     if real_stats["n_jds"] == 0:
         logger.warning("真实语料为 0：请先运行 python scripts/01_collect.py --source mohrss")
     else:

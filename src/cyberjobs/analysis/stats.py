@@ -47,16 +47,24 @@ def _salary_midpoint(jds: pd.DataFrame) -> pd.Series:
 
 
 def compute_stats(processed_dir: Path | str = PROCESSED_DIR,
-                  *, corpus: str = "all") -> Dict:
+                  *, corpus: str = "all",
+                  skill_source: str = "regex") -> Dict:
     """计算统计指标。
 
     Parameters
     ----------
     corpus:
         ``"all"`` 或 ``"real"``（仅 site_mohrss 真实岗位）。
+    skill_source:
+        描述统计使用的技能表来源。默认 ``"regex"``：正则结果覆盖全部 506 条
+        清洗 JD，适合真实市场频次/共现/聚类。``"auto"`` 保持历史行为（若 LLM
+        状态成功则优先 LLM），``"llm"`` 显式使用 LLM 表。注意 gold-only LLM
+        实验只覆盖 237 条合成金标，不能用于真实语料的市场描述统计。
     """
     if corpus not in ("all", "real"):
         raise ValueError("corpus 仅支持 'all' / 'real'")
+    if skill_source not in ("regex", "llm", "auto"):
+        raise ValueError("skill_source 仅支持 'regex' / 'llm' / 'auto'")
     d_root = Path(processed_dir)
     d = d_root if corpus == "all" else d_root / "real"
     d.mkdir(parents=True, exist_ok=True)
@@ -72,11 +80,19 @@ def compute_stats(processed_dir: Path | str = PROCESSED_DIR,
     jds["salary_mid_k"] = _salary_midpoint(jds)
     jds.to_csv(d / "jds_clean.csv", index=False, encoding="utf-8-sig")
 
-    # 技能来源：LLM 成功则用 LLM，否则回退正则（stats 中显式记录）
+    # 描述统计的技能来源默认正则：它覆盖全量 JD；LLM 表可能只是 gold-only 实验产物。
     llm_status_file = d_root / "llm_run.json"
-    use_llm = False
+    llm_ok = False
     if llm_status_file.exists():
-        use_llm = json.loads(llm_status_file.read_text(encoding="utf-8")).get("status") == "ok"
+        llm_ok = json.loads(llm_status_file.read_text(encoding="utf-8")).get("status") == "ok"
+
+    if skill_source == "llm":
+        use_llm = (d_root / "extraction_llm.csv").exists()
+    elif skill_source == "auto":
+        use_llm = llm_ok and (d_root / "extraction_llm.csv").exists()
+    else:
+        use_llm = False
+
     skills_file = d_root / ("extraction_llm.csv" if use_llm else "extraction_regex.csv")
     skills_all = pd.read_csv(skills_file) if skills_file.exists() else pd.DataFrame()
     if not skills_all.empty:

@@ -1,8 +1,9 @@
 # 大模型时代网络工程 / 网络安全就业分析、岗位画像与学习路径设计
 
 《开源人工智能》课程作业配套项目：采集公开网络工程 / 网络安全招聘 JD，完成清洗脱敏、
-技能抽取（正则 Baseline + 本地开源 LLM）、标注评估（P/R/F1 与误差分析）、技能聚类统计、
-目标岗位画像（OWASP LLM Top 10 / NIST 映射）与分阶段学习路径设计。
+技能抽取（正则 Baseline + LLM 对比）、标注评估（P/R/F1 与误差分析）、技能聚类统计、
+目标岗位画像（OWASP LLM Top 10 / NIST 映射）与分阶段学习路径设计。当前已完成
+DeepSeek 云端兼容 API 在 237 条合成金标 JD 上的对比；Ollama/Qwen 本地模型仍为可选待补实验。
 
 > **数据真实性声明（务必先读）**
 >
@@ -11,9 +12,10 @@
 >    验证评估逻辑与课堂演示；其 P/R/F1 是模板金标结果，**不得声称为真实人工标注准确率**。
 > 2. 已生成 80 条真实 JD 人工标注队列 `data/processed/annotation_queue.csv`（`mohrss_` 前缀），
 >    但 `human_skills` 尚待填写；人工标注完成前不报告真实 P/R/F1/Kappa。更多数据源扩展方式见第 5 节。
-> 3. 本地开源 LLM 抽取代码已完成（Ollama / OpenAI 兼容 API / transformers 三后端），
->    但当前环境未安装 Ollama，因此 `05` 步骤会如实写入 `llm_run.json(status=skipped)`，
->    **不会伪造任何 LLM 指标**。安装并运行后，`06/07` 会自动生成 LLM 对比结果。
+> 3. LLM 抽取代码支持 Ollama / OpenAI 兼容 API / transformers 三后端。本次实际完成的是
+>    **DeepSeek 云端兼容 API（`deepseek-flash`）在 237 条合成金标 JD 上的实验**：
+>    P=0.9419、R=0.8771、F1=0.9083；这不是真实人工标注结果，也不是本地 Qwen/Ollama 结果。
+>    本地开源模型仍可按第 6 节补跑；未配置密钥或 Ollama 时 `05` 会如实写入 skipped，不会伪造指标。
 
 ---
 
@@ -22,7 +24,7 @@
 | 评分项 | 分值 | 对应实现 / 产物 |
 |---|---:|---|
 | 数据采集清洗 | 20 | `scripts/01_collect.py`（合规 HTTP、robots、限速、缓存；JSON/HTML 适配器；公开数据集导入；合成器）、`scripts/02_clean.py`（HTML/噪声清洗、6 类 PII 脱敏、薪资/经验/学历归一、精确+近似去重）；产物 `data/raw/*.jsonl`、`data/processed/jds_clean.csv`、`cleaning_report.json` |
-| 开源大模型分析与评估 | 30 | `scripts/03_run_regex.py`（156 技能词典 + 正则 baseline）、`scripts/05_run_llm.py`（Qwen2.5/Llama 本地抽取、JSON 校验、断点缓存）、`scripts/04_make_annotations.py`（分层抽样 80 条标注队列、双标 Cohen's Kappa）、`scripts/06_evaluate.py`（micro P/R/F1、分类别指标、FP/FN 误差归因+证据句）、`extraction/cluster.py`（共现矩阵 + KMeans 轮廓系数选 k） |
+| 开源大模型分析与评估 | 30 | `scripts/03_run_regex.py`（156 技能词典 + 正则 baseline）、`scripts/05_run_llm.py`（Ollama/Qwen 本地、DeepSeek/OpenAI 兼容 API、transformers；JSON 校验、断点缓存、`--gold-only` 成本控制）、`scripts/04_make_annotations.py`（分层抽样 80 条标注队列、双标 Cohen's Kappa）、`scripts/06_evaluate.py`（micro P/R/F1、分类别指标、FP/FN 误差归因+证据句）、`extraction/cluster.py`（共现矩阵 + KMeans 轮廓系数选 k）。本次已完成 DeepSeek 云端合成金标对比，本地 Qwen 为待补项 |
 | 岗位画像与任职要求 | 25 | `reports/report.md` 第 6 章：以统计结果选定 **AI 增强安全运营 / SOC 分析师** 为目标岗位，含职责、硬/能力要求、OWASP LLM Top 10(2025)、NIST CSF 2.0 / AI RMF / AI 600-1 / NICE 映射 |
 | 学习路径与阶段产出 | 25 | `reports/report.md` 第 7–8 章：4 阶段路径，每阶段附周期、材料、**可验证产出**与求职作品集规划 |
 | 拓展（可选） | ≤10 | 合规采集框架（RFC 9309 robots、每主机 3s 限速、退避重试、HTTP 缓存）、PII 脱敏、双标一致性、技能聚类轮廓系数、三种 LLM 后端、16 个单元测试、一键复现 |
@@ -83,13 +85,15 @@ python -m pip install -r requirements.txt
 
 ---
 
-## 4. 一键复现（无需 GPU / 无需联网模型）
+## 4. 一键复现（正则/统计无需 GPU；LLM 为可选步骤）
 
 ```powershell
 python run_all.py --skip-llm
 ```
 
-`run_all.py` 默认复现 03–07 的抽取、评估和图表，并在本地存在 `data/raw/mohrss.jsonl` 时重跑清洗。
+`run_all.py --skip-llm` 复现 03–07 的正则抽取、评估和图表；不带 `--skip-llm` 时，05 步骤默认追加
+`--gold-only`，即只处理 237 条合成金标 JD（已缓存则不重复调用），避免对 265 条暂无金标的真实 JD 产生费用。
+若本地存在 `data/raw/mohrss.jsonl`，运行过程中会重跑清洗。
 由于未脱敏原始 `mohrss.jsonl` 不随 Git 分发，新克隆环境缺少该文件时，脚本会**跳过 `02_clean.py`**，
 避免用仅合成/示例数据覆盖仓库已提交的 265 条真实脱敏产物。若要完整复现 raw → clean，先执行
 `python scripts/01_collect.py --source mohrss`，再运行 `python run_all.py`；确认要丢弃真实清洗子集时，
@@ -103,9 +107,9 @@ python scripts/01_collect.py --source demo-fixture                # 4 条离线�
 python scripts/02_clean.py                   # 清洗/脱敏/去重 -> 全量与 real/ 子集
 python scripts/03_run_regex.py               # 正则 baseline 技能抽取
 python scripts/04_make_annotations.py --n 80 --corpus real        # 80 条真实 JD 标注队列
-python scripts/05_run_llm.py                 # auto 探测 LLM；无环境则如实 skipped
+python scripts/05_run_llm.py --backend openai_compatible --gold-only  # 本次云端实验；无 Key 可跳过
 python scripts/06_evaluate.py                # 合成金标 P/R/F1 + 分类别 + 误差归因
-python scripts/07_analyze_charts.py          # all 9 张 + real 7 张图与两套统计
+python scripts/07_analyze_charts.py          # all 9 张 + real 7 张图与两套统计（描述统计固定用正则表）
 ```
 
 运行测试：
@@ -117,9 +121,14 @@ python -m unittest discover -s tests -v
 **最近一次复现结果（2026-12-27）**：全量原始 1158 条（人社部 914 + 合成 240 + 示例 4）→
 清洗后 **506 条**（真实 265 + 合成 237 + 示例 4），精确去重 77、近似去重 4；
 脱敏手机号 225、邮箱 89、QQ 75、座机 23。正则在全量语料产生 6716 条技能命中；
-在 265 条真实 JD 上覆盖 200 条（75.5%）、660 条命中。合成金标 237 条 JD、6858 个 jd-skill 标注上 micro
-**P=0.911 / R=0.793 / F1=0.848**；生成全量 9 张与真实 7 张图表，16 个单元测试全部通过。
-完整数字以本地重新运行后的 `data/processed/cleaning_report.json`、`data/processed/metrics.json`、
+在 265 条真实 JD 上覆盖 200 条（75.5%）、660 条命中。合成金标 237 条 JD、6858 个 jd-skill 标注上：
+
+- 正则 Baseline：micro **P=0.9111 / R=0.7931 / F1=0.8480**；
+- DeepSeek `deepseek-flash` 云端 LLM：micro **P=0.9419 / R=0.8771 / F1=0.9083**，237 条、0 错误、1555.7 秒；
+- 上述 LLM 指标是模板弱金标结果，**不是真实人工标注准确率**；本地 Qwen/Ollama 结果待补。
+
+已生成全量 9 张与真实 7 张图表，16 个单元测试全部通过。完整数字以本地重新运行后的
+`data/processed/cleaning_report.json`、`data/processed/metrics.json`、`llm_run.json`、
 `data/processed/real/stats_summary.json` 为准。
 
 ---
@@ -199,7 +208,33 @@ python scripts/01_collect.py --source targets
 
 ---
 
-## 6. 运行本地开源大模型（30 分项的关键步骤）
+## 6. 运行 LLM 抽取与对比（云端已完成；本地开源模型可选补跑）
+
+### 本次已完成：DeepSeek 云端兼容 API
+
+在项目根目录创建 `.env`（已被 `.gitignore` 忽略），写入：
+
+```env
+DEEPSEEK_API_KEY=sk-你的密钥
+```
+
+当前 `config/model.yaml` 按 DeepSeek 2026-12-27 文档配置为
+`https://api.deepseek.com` + `deepseek-flash`。建议先用 `--gold-only --limit 1` 测试，再全量跑 237 条：
+
+```powershell
+$env:PYTHONIOENCODING='utf-8'
+python scripts/05_run_llm.py --backend openai_compatible --gold-only --limit 1
+python scripts/05_run_llm.py --backend openai_compatible --gold-only
+python scripts/06_evaluate.py
+python scripts/07_analyze_charts.py
+```
+
+本次结果：237 条 JD、6393 行原始技能输出（去重后 6386 个 jd-skill 对）、229 次新调用 + 8 缓存、
+0 错误、1555.7 秒；P/R/F1 为 **0.9419 / 0.8771 / 0.9083**。原始缓存位于
+`data/interim/llm_raw/`（该目录已被 Git 忽略），汇总结果在 `data/processed/extraction_llm.csv`。
+云端结果必须标注为“云端 LLM + 合成弱金标”，不能写成本地 Qwen 或真实市场准确率。
+
+### 可选：本地开源模型
 
 **路线 A：Ollama + Qwen2.5（推荐，RTX 4060 8GB 可跑 7B Q4）**
 
@@ -214,17 +249,18 @@ python scripts/01_collect.py --source targets
 3. 运行抽取与评估（支持断点续跑，原始 JSON 缓存在 `data/interim/llm_raw/`）：
 
    ```powershell
-   python scripts/05_run_llm.py --backend ollama
+   python scripts/05_run_llm.py --backend ollama --gold-only
    python scripts/06_evaluate.py
    python scripts/07_analyze_charts.py
    ```
 
-**路线 B：OpenAI 兼容 API（DeepSeek / 通义千问等，需密钥，注意 JD 数据出域）**
+**路线 B：其他 OpenAI 兼容 API（通义千问等，需密钥，注意 JD 数据出域）**
+
+在 `.env` 中设置 `OPENAI_API_KEY`、`OPENAI_BASE_URL`、`OPENAI_MODEL`，或修改
+`config/model.yaml` 中 `openai_compatible.base_url/model`，然后运行：
 
 ```powershell
-$env:OPENAI_API_KEY = "你的密钥"     # 或 $env:DEEPSEEK_API_KEY
-# 修改 config/model.yaml 中 openai_compatible.base_url/model
-python scripts/05_run_llm.py --backend openai_compatible
+python scripts/05_run_llm.py --backend openai_compatible --gold-only
 ```
 
 **路线 C：本地 transformers 权重（完全离线）**
@@ -232,7 +268,7 @@ python scripts/05_run_llm.py --backend openai_compatible
 ```powershell
 python -m pip install torch transformers accelerate bitsandbytes
 # 在 config/model.yaml 将 backend 改为 transformers，model_path 指向本地 Qwen2.5 权重目录
-python scripts/05_run_llm.py --backend transformers
+python scripts/05_run_llm.py --backend transformers --gold-only
 ```
 
 抽取 Prompt 把 156 个标准技能按类别注入并约束只输出 JSON（见
