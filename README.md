@@ -148,8 +148,11 @@ python scripts/07_analyze_charts.py
 `reports/figures/real/`。`data/raw/mohrss.jsonl` 可能包含 JD 正文中的未脱敏联系方式，因此被 `.gitignore` 排除；
 Git 只发布清洗脱敏后的 processed 产物与公开岗位审计信息。
 
-用户提供的另外两个入口处置如下：`ncss.cn` 跳转学信网登录并带验证码，不绕过，已放弃；
-`talent.baidu.com` 是单一企业 SPA 且安全岗位少，保留为备选源，未纳入本次主样本。
+用户提供的其他入口处置如下：`ncss.cn` 跳转学信网登录并带验证码，不绕过，已放弃；
+`talent.baidu.com` 是单一企业 SPA 且安全岗位少，保留为备选源，未纳入本次主样本；
+`zhipin.com` 的 `/robots.txt` 禁止 `query/key/city/page` 等带参检索路径及宽泛的 `/*?*`，
+因此不实现 BOSS 直聘批量爬虫，也不绕过登录、验证码、风控或签名接口。若手动整理少量 JD，
+请先确认平台条款，原始 CSV 仅放本地 `data/external/`，不要提交未脱敏原始数据。
 
 ### 方式 A：导入公开数据集（扩展跨平台样本）
 

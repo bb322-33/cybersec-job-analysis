@@ -105,4 +105,6 @@ PyYAML、requests、Ollama HTTP API / OpenAI 兼容 API / Hugging Face Transform
 后续变更归原网站所有；如网站规则或访问状态变化，应以最新 `robots.txt`、用户协议和法律法规为准并停止采集。
 
 > 来源测试备注：`https://www.ncss.cn/student/joblist.html` 跳转学信网登录并出现验证码，项目未绕过认证或验证码，未采集；
-> `https://talent.baidu.com/jobs/social-list` 为单一企业招聘 SPA，本次未作为主数据源。
+> `https://talent.baidu.com/jobs/social-list` 为单一企业招聘 SPA，本次未作为主数据源；
+> `https://www.zhipin.com/web/geek/jobs` 的 `robots.txt`（2026-12-27 核查）禁止带查询参数的检索路径，
+> 项目未实现批量采集器，也未绕过登录、验证码或风控。
