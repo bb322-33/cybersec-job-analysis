@@ -1,54 +1,54 @@
 {
   "corpus": "all",
-  "generated_at": "2026-12-27T13:49:51",
-  "n_jds": 516,
+  "generated_at": "2026-12-27T14:06:38",
+  "n_jds": 506,
   "n_synthetic": 237,
-  "n_real": 279,
+  "n_real": 269,
   "sources": {
-    "site_mohrss": 275,
+    "site_mohrss": 265,
     "synthetic": 237,
     "demo_fixture": 2,
     "demo_fixture_html": 2
   },
   "skill_source": "regex_baseline",
   "n_unique_skills": 145,
-  "n_skill_mentions": 6735,
+  "n_skill_mentions": 6716,
   "role_distribution": [
     {
-      "name": "网络工程/数通",
-      "value": 84
+      "name": "其他/未分类",
+      "value": 86
     },
     {
-      "name": "IT运维/技术支持",
-      "value": 74
+      "name": "网络工程/数通",
+      "value": 73
     },
     {
       "name": "软件开发/算法/数据",
-      "value": 72
+      "value": 69
     },
     {
-      "name": "安全运营/SOC",
-      "value": 66
+      "name": "IT运维/技术支持",
+      "value": 52
     },
     {
       "name": "渗透测试/攻防",
       "value": 48
     },
     {
-      "name": "等保合规/治理",
+      "name": "安全运营/SOC",
       "value": 45
     },
     {
-      "name": "AI/数据安全(新兴)",
-      "value": 36
+      "name": "等保合规/治理",
+      "value": 35
     },
     {
       "name": "安全开发/DevSecOps",
       "value": 31
     },
     {
-      "name": "其他/未分类",
-      "value": 22
+      "name": "AI/数据安全(新兴)",
+      "value": 29
     },
     {
       "name": "安全研究/二进制",
@@ -66,7 +66,7 @@
     },
     {
       "name": "南宁市",
-      "value": 43
+      "value": 42
     },
     {
       "name": "深圳",
@@ -77,16 +77,16 @@
       "value": 32
     },
     {
-      "name": "江西省",
-      "value": 32
-    },
-    {
       "name": "杭州",
       "value": 31
     },
     {
       "name": "上海",
       "value": 31
+    },
+    {
+      "name": "江西省",
+      "value": 30
     },
     {
       "name": "沈阳市",
@@ -117,14 +117,14 @@
       "value": 13
     },
     {
-      "name": "上海市",
-      "value": 12
+      "name": "浙江省",
+      "value": 10
     }
   ],
   "education_distribution": [
     {
       "name": "本科",
-      "value": 274
+      "value": 272
     },
     {
       "name": "硕士",
@@ -132,15 +132,15 @@
     },
     {
       "name": "大专",
-      "value": 88
+      "value": 82
     },
     {
       "name": "未知",
-      "value": 36
+      "value": 35
     },
     {
       "name": "中专/高中",
-      "value": 22
+      "value": 21
     },
     {
       "name": "博士",
@@ -150,15 +150,15 @@
   "experience_distribution": [
     {
       "name": "未知",
-      "value": 173
+      "value": 168
     },
     {
       "name": "3-5年",
-      "value": 115
+      "value": 114
     },
     {
       "name": "1-3年",
-      "value": 113
+      "value": 110
     },
     {
       "name": "5-10年",
@@ -174,57 +174,57 @@
     },
     {
       "name": "10年以上",
-      "value": 12
+      "value": 11
     }
   ],
   "salary_overall": {
     "median_k_month": 10.0,
-    "mean_k_month": 12.5,
+    "mean_k_month": 12.7,
     "p25_k": 5.0,
     "p75_k": 16.5,
-    "n_with_salary": 516,
-    "n_lower_bound_only": 243,
+    "n_with_salary": 506,
+    "n_lower_bound_only": 234,
     "note": "政府站部分岗位仅公布薪资下限（X元以上），其下限值被保守地作为中点参与统计"
   },
   "salary_by_role": {
     "count": {
-      "AI/数据安全(新兴)": 36,
+      "AI/数据安全(新兴)": 29,
       "云安全": 19,
-      "等保合规/治理": 45,
+      "等保合规/治理": 35,
       "安全开发/DevSecOps": 31,
-      "IT运维/技术支持": 74,
-      "网络工程/数通": 84,
-      "other": 22,
+      "IT运维/技术支持": 52,
+      "网络工程/数通": 73,
+      "other": 86,
       "渗透测试/攻防": 48,
       "安全研究/二进制": 19,
-      "安全运营/SOC": 66,
-      "软件开发/算法/数据": 72
+      "安全运营/SOC": 45,
+      "软件开发/算法/数据": 69
     },
     "median": {
-      "AI/数据安全(新兴)": 14.5,
+      "AI/数据安全(新兴)": 15.0,
       "云安全": 17.0,
-      "等保合规/治理": 11.5,
+      "等保合规/治理": 16.5,
       "安全开发/DevSecOps": 16.5,
-      "IT运维/技术支持": 5.5,
-      "网络工程/数通": 6.0,
-      "other": 5.0,
+      "IT运维/技术支持": 5.2,
+      "网络工程/数通": 7.0,
+      "other": 5.2,
       "渗透测试/攻防": 16.5,
       "安全研究/二进制": 16.5,
-      "安全运营/SOC": 15.2,
+      "安全运营/SOC": 17.0,
       "软件开发/算法/数据": 8.0
     },
     "mean": {
-      "AI/数据安全(新兴)": 14.4,
+      "AI/数据安全(新兴)": 16.1,
       "云安全": 18.8,
-      "等保合规/治理": 14.6,
+      "等保合规/治理": 17.1,
       "安全开发/DevSecOps": 20.1,
-      "IT运维/技术支持": 6.1,
-      "网络工程/数通": 10.0,
+      "IT运维/技术支持": 5.9,
+      "网络工程/数通": 10.7,
       "other": 6.3,
       "渗透测试/攻防": 17.6,
       "安全研究/二进制": 19.9,
-      "安全运营/SOC": 16.1,
-      "软件开发/算法/数据": 8.2
+      "安全运营/SOC": 20.6,
+      "软件开发/算法/数据": 8.3
     }
   },
   "top_skills": [
@@ -235,7 +235,7 @@
     },
     {
       "skill_name": "沟通表达",
-      "doc_count": 234,
+      "doc_count": 233,
       "category": "soft"
     },
     {
@@ -245,7 +245,7 @@
     },
     {
       "skill_name": "安全运营",
-      "doc_count": 157,
+      "doc_count": 156,
       "category": "security"
     },
     {
@@ -255,7 +255,7 @@
     },
     {
       "skill_name": "团队协作",
-      "doc_count": 141,
+      "doc_count": 139,
       "category": "soft"
     },
     {
@@ -269,14 +269,14 @@
       "category": "cert"
     },
     {
-      "skill_name": "责任心",
-      "doc_count": 110,
-      "category": "soft"
-    },
-    {
       "skill_name": "等级保护2.0",
       "doc_count": 109,
       "category": "security"
+    },
+    {
+      "skill_name": "责任心",
+      "doc_count": 106,
+      "category": "soft"
     },
     {
       "skill_name": "安全基线核查",
@@ -305,7 +305,7 @@
     },
     {
       "skill_name": "学习能力",
-      "doc_count": 85,
+      "doc_count": 84,
       "category": "soft"
     },
     {
@@ -349,13 +349,8 @@
       "category": "sysops"
     },
     {
-      "skill_name": "应急响应",
-      "doc_count": 68,
-      "category": "security"
-    },
-    {
       "skill_name": "抗压能力",
-      "doc_count": 68,
+      "doc_count": 67,
       "category": "soft"
     },
     {
@@ -377,12 +372,17 @@
       "skill_name": "RAG检索增强",
       "doc_count": 61,
       "category": "devai"
+    },
+    {
+      "skill_name": "CCSK",
+      "doc_count": 61,
+      "category": "cert"
     }
   ],
   "category_distribution": [
     {
       "name": "安全通用能力",
-      "value": 1573
+      "value": 1563
     },
     {
       "name": "开发/数据/AI",
@@ -394,7 +394,7 @@
     },
     {
       "name": "软技能",
-      "value": 773
+      "value": 764
     },
     {
       "name": "认证证书",
@@ -427,18 +427,7 @@
   ],
   "skill_clusters": {
     "0": [
-      "网络安全基础",
-      "沟通表达",
-      "Python",
-      "安全运营",
-      "Linux"
-    ],
-    "1": [
-      "机器学习",
-      "深度学习",
-      "OWASP LLM Top10",
-      "Prompt工程",
-      "DLP",
+      "身份与访问管理",
       "云计算基础",
       "MySQL",
       "阿里云",
@@ -448,41 +437,45 @@
       "云安全配置管理",
       "华为云",
       "安全组与网络ACL",
-      "CEH"
+      "CEH",
+      "数据分析",
+      "Web安全",
+      "日志分析",
+      "DevSecOps"
+    ],
+    "1": [
+      "CISP",
+      "TCP/IP协议栈",
+      "学习能力",
+      "Shell脚本",
+      "抗压能力",
+      "HCIP-Security",
+      "应急响应",
+      "DNS",
+      "威胁情报",
+      "Security+",
+      "SOAR",
+      "SIEM",
+      "MITRE ATT&CK",
+      "CISP-IRE",
+      "HTTP/HTTPS"
     ],
     "2": [
-      "学习能力",
-      "威胁情报",
-      "EDR",
-      "YARA规则",
-      "C/C++",
-      "IDA Pro",
-      "二进制漏洞挖掘",
-      "汇编语言",
-      "Fuzzing",
-      "Ghidra",
-      "x64dbg",
-      "漏洞利用开发",
-      "脱壳分析"
-    ],
-    "3": [
       "文档撰写",
       "责任心",
       "CCSK",
-      "数据安全",
       "个人信息保护法",
-      "数据分类分级",
       "数据安全法",
       "CISA",
-      "隐私合规",
-      "风险评估",
       "ISO27001",
+      "风险评估",
       "安全整改",
       "等保测评",
       "NIST CSF",
-      "差距分析"
+      "差距分析",
+      "关键信息基础设施保护"
     ],
-    "4": [
+    "3": [
       "SQL",
       "攻防演练",
       "SQL注入",
@@ -499,43 +492,10 @@
       "CISP-PTE",
       "Metasploit"
     ],
-    "5": [
-      "团队协作",
-      "CISP",
-      "等级保护2.0",
-      "TCP/IP协议栈",
-      "安全审计",
-      "Shell脚本",
-      "应急响应",
-      "抗压能力",
-      "HCIP-Security",
-      "DNS",
-      "Security+",
-      "SOAR",
-      "SIEM",
-      "MITRE ATT&CK",
-      "CISP-IRE"
-    ],
-    "6": [
-      "安全基线核查",
-      "大语言模型",
-      "AI智能体",
-      "漏洞管理",
-      "RAG检索增强",
-      "Docker",
-      "Kubernetes",
-      "自动化运维",
-      "Git",
-      "LangChain",
-      "DAST",
-      "SAST",
-      "CISSP"
-    ],
-    "7": [
+    "4": [
       "防火墙技术",
       "IDS/IPS",
       "路由与交换",
-      "身份与访问管理",
       "无线网络",
       "CCNA",
       "CCNP",
@@ -546,10 +506,59 @@
       "VLAN",
       "Ansible",
       "BGP",
-      "NAT"
+      "NAT",
+      "OSPF"
+    ],
+    "5": [
+      "团队协作",
+      "等级保护2.0",
+      "安全基线核查",
+      "大语言模型",
+      "安全审计",
+      "漏洞管理",
+      "Docker",
+      "Kubernetes",
+      "自动化运维",
+      "Git",
+      "LangChain",
+      "DAST",
+      "SAST"
+    ],
+    "6": [
+      "EDR",
+      "YARA规则",
+      "C/C++",
+      "CISSP",
+      "IDA Pro",
+      "二进制漏洞挖掘",
+      "汇编语言",
+      "Fuzzing",
+      "Ghidra",
+      "x64dbg",
+      "漏洞利用开发",
+      "脱壳分析"
+    ],
+    "7": [
+      "AI智能体",
+      "RAG检索增强",
+      "数据安全",
+      "数据分类分级",
+      "隐私合规",
+      "机器学习",
+      "深度学习",
+      "OWASP LLM Top10",
+      "Prompt工程",
+      "DLP"
+    ],
+    "8": [
+      "网络安全基础",
+      "沟通表达",
+      "Python",
+      "安全运营",
+      "Linux"
     ]
   },
-  "cluster_silhouette": 0.376,
+  "cluster_silhouette": 0.401,
   "cooccurrence_top18": [
     "网络安全基础",
     "沟通表达",
@@ -559,8 +568,8 @@
     "团队协作",
     "文档撰写",
     "CISP",
-    "责任心",
     "等级保护2.0",
+    "责任心",
     "安全基线核查",
     "SQL",
     "攻防演练",

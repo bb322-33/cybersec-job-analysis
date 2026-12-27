@@ -3,7 +3,7 @@
   "by_source": {
     "demo_fixture": 2,
     "demo_fixture_html": 2,
-    "site_mohrss": 275,
+    "site_mohrss": 265,
     "synthetic": 237
   },
   "redaction": {
@@ -12,22 +12,22 @@
     "email": 89,
     "qq": 75
   },
-  "exact_duplicates": 78,
+  "exact_duplicates": 77,
   "near_duplicates": 4,
-  "salary_parsed": 516,
+  "salary_parsed": 506,
   "missing_text": 0,
   "missing_title": 0,
   "mohrss_total": 914,
-  "mohrss_relevant": 354,
-  "mohrss_filtered": 560,
+  "mohrss_relevant": 343,
+  "mohrss_filtered": 571,
   "mohrss_filter_reasons": {
-    "title_non_it": 201,
-    "title_ehs": 68,
-    "body_ehs_context": 75,
-    "no_signal": 121,
+    "title_non_it": 202,
+    "body_ehs_context": 132,
+    "no_signal": 110,
     "too_short": 25,
+    "title_ehs": 32,
     "ambiguous_insufficient": 70
   },
-  "clean_count": 516,
+  "clean_count": 506,
   "gold_skill_rows": 6858
 }

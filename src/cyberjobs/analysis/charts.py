@@ -104,8 +104,9 @@ def make_all_figures(processed_dir: Path | str = PROCESSED_DIR,
         ax.set_yticks(range(1, len(labels) + 1), labels, fontsize=9)
         for patch in bp["boxes"]:
             patch.set_facecolor("#9dbfe0")
-        ax.set_title("各岗位族月薪中位数分布（K/月，不含离群点）", fontsize=13, fontweight="bold")
-        ax.set_xlabel("月薪中位数（千元 K）")
+        ax.set_title("各岗位族月薪估计值分布（K/月；区间中点或保守下限，不含离群点）",
+                     fontsize=13, fontweight="bold")
+        ax.set_xlabel("月薪估计值（千元 K）")
         ax.grid(axis="x", alpha=0.3)
         made.append(_save(fig, "03_salary_by_role_box.png"))
 

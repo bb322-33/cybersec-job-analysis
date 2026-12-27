@@ -54,14 +54,23 @@ AMBIGUOUS_TITLE_RE = re.compile(
     r"工程师|专员|技术员|管理员|经理|主管|储备干部|管培生|信息员|维护"
 )
 
-# 正文：网络安全强信号（数字空间安全）
-CYBER_BODY_RE = re.compile(
+# 正文：网络安全**强信号**（几乎只用于数字空间安全，出现即可作为正向证据）
+CYBER_STRONG_RE = re.compile(
     r"网络安全|信息安全|网络攻击|网络攻防|渗透测试|漏洞挖掘|漏洞扫描|漏洞修复|"
-    r"Web安全|主机安全|数据安全|个人信息保护|等级保护|等保|安全运营|安全运维|"
-    r"应急响应|态势感知|威胁情报|恶意代码|木马|病毒查杀|入侵检测|入侵防御|"
-    r"防火墙|WAF|VPN|SOC|SIEM|EDR|零信任|安全审计|加密|身份认证|访问控制|"
-    r"安全基线|安全策略|安全设备|攻防演练|代码审计"
+    r"Web安全|主机安全|数据安全|个人信息保护|等级保护|等保测评|等保|安全运营|安全运维|"
+    r"态势感知|威胁情报|恶意代码|木马|病毒查杀|入侵检测|入侵防御|"
+    r"防火墙|WAF|VPN|SOC|SIEM|EDR|零信任|代码审计|安全基线|安全设备|"
+    r"网络安全工程师|信息安全工程师"
 )
+
+# 正文：**歧义词**——在工业安全生产/EHS 语境同样高频（如“生产安全事故应急响应”
+# “安全风险评估”“安全审计（财务/体系）”），不能单独作为纳入依据，需 IT 信号佐证
+CYBER_DUAL_RE = re.compile(
+    r"应急响应|风险评估|安全审计|加密|身份认证|访问控制|安全策略|攻防演练"
+)
+
+# 兼容旧名称：强信号 + 歧义词的并集（仅供外部粗略统计/测试引用）
+CYBER_BODY_RE = re.compile("|".join([p.pattern for p in (CYBER_STRONG_RE, CYBER_DUAL_RE)]))
 
 # 正文：通用 IT/网络信号
 IT_BODY_RE = re.compile(
@@ -78,7 +87,8 @@ EHS_BODY_RE = re.compile(
     r"EHS|HSE|注册安全工程师|安全生产|消防安全|消防设施|消防控制室|隐患排查|"
     r"危险源|特种作业|锅炉|压力容器|压力管道|电梯|起重|机械伤害|机械防护|LOTO|"
     r"风电|发电机组|汽轮机|仪表工|DCS|PLC|SCADA|焊工|电工|登高|输电|配电|变电|"
-    r"土木|土建|施工|质量体系|ISO45001|ISO14001|环保|职业健康|安全员证|C证"
+    r"土木|土建|施工|质量体系|ISO45001|ISO14001|环保|职业健康|职业病|劳动防护|"
+    r"安全员证|C证|动火|受限空间|三同时|安全事故|生产安全|消防设施|隐患排查治理"
 )
 
 # 标题里出现这些词时，即便有歧义也优先按 EHS 处理（除非标题同时有强 IT 信号）
@@ -107,31 +117,52 @@ def decide_relevance(title: str, jd_text: str, *, min_jd_chars: int = 30
 
     non_it = NON_IT_TITLE_RE.search(t)
     if non_it:
-        # 标题明确非 IT；仍检查正文是否有强网安短语（例如行政岗但实际是安全运营团队）
-        cyber = CYBER_BODY_RE.search(body)
-        if cyber and IT_BODY_RE.search(body):
+        # 标题明确非 IT；仅当正文出现**强**数字安全信号 + IT 信号、且无 EHS 主导时
+        # 才 override（例如标题为“商务助理”但正文实为安全运营团队岗位）
+        strong_cyber = CYBER_STRONG_RE.search(body)
+        _ehs = len(EHS_BODY_RE.findall(body))
+        _it = len(IT_BODY_RE.findall(body))
+        if strong_cyber and _it >= 1 and not (_ehs >= 3 and _it <= 1):
             return True, "body_cyber_override", [
-                f"标题含非IT词 {non_it.group(0)}，但正文含强网安信号:{cyber.group(0)}"], 0, 0
+                f"标题含非IT词 {non_it.group(0)}，但正文含强网安信号:{strong_cyber.group(0)}"], \
+                _it, _ehs
         return False, "title_non_it", [f"标题命中明确非IT信号:{non_it.group(0)}"], 0, 0
 
     if body_len < min_jd_chars:
         return False, "too_short", [f"正文少于 {min_jd_chars} 字，证据不足"], 0, 0
 
-    cyber_hits = len(CYBER_BODY_RE.findall(body))
+    strong_hits = len(CYBER_STRONG_RE.findall(body))
+    dual_hits = len(CYBER_DUAL_RE.findall(body))
     it_hits = len(IT_BODY_RE.findall(body))
     ehs_hits = len(EHS_BODY_RE.findall(body))
 
-    # 歧义标题（或无标题信号）：正文出现明确数字安全信号即可纳入
+    # EHS 主导否决：EHS 信号密集、无强数字安全信号且 IT 证据弱时，
+    # “应急响应/风险评估”等歧义词来自工业安全生产语境
+    if ehs_hits >= 2 and strong_hits == 0 and it_hits < 2:
+        return False, "body_ehs_context", [
+            f"EHS信号占优且无强网安信号（IT={it_hits}, EHS={ehs_hits}, 歧义词={dual_hits}）"], \
+            it_hits, ehs_hits
+
+    # 歧义标题（或无标题信号）：正文出现明确的数字安全强信号即可纳入
     # （如“个人信息保护合规审计师”，其正文未必出现通用 IT 词）
-    if cyber_hits >= 1:
+    if strong_hits >= 1:
+        if ehs_hits >= 4 and it_hits == 0:
+            return False, "body_ehs_context", [
+                f"虽有强网安词但EHS高度密集且无IT证据（EHS={ehs_hits}）"], it_hits, ehs_hits
         return True, "body_cyber_context", [
-            f"正文网安信号 {cyber_hits} 次、IT信号 {it_hits} 次"], it_hits, ehs_hits
+            f"正文强网安信号 {strong_hits} 次、歧义词 {dual_hits} 次、IT信号 {it_hits} 次"], \
+            it_hits, ehs_hits
 
     if EHS_TITLE_RE.search(t) and it_hits < 2:
         return False, "title_ehs", [
             f"标题属EHS/物理工种且IT证据不足（IT={it_hits}, EHS={ehs_hits}）"], it_hits, ehs_hits
 
     if AMBIGUOUS_TITLE_RE.search(t):
+        # 仅有歧义词时必须有占优的 IT 证据，避免工业“应急响应”类岗位漏网
+        if dual_hits >= 1 and it_hits >= 2 and it_hits > ehs_hits:
+            return True, "body_it_context", [
+                f"歧义词 {dual_hits} 个且IT信号占优（IT={it_hits}, EHS={ehs_hits}）"], \
+                it_hits, ehs_hits
         if ehs_hits >= 1 and it_hits < 2:
             return False, "body_ehs_context", [
                 f"EHS信号占优（IT={it_hits}, EHS={ehs_hits}）"], it_hits, ehs_hits
@@ -142,7 +173,7 @@ def decide_relevance(title: str, jd_text: str, *, min_jd_chars: int = 30
             return True, "body_it_weak", [
                 f"仅有弱IT证据（IT={it_hits}, EHS={ehs_hits}）"], it_hits, ehs_hits
         return False, "ambiguous_insufficient", [
-            f"歧义标题且证据不足（IT={it_hits}, EHS={ehs_hits}, cyber={cyber_hits}）"], \
+            f"歧义标题且证据不足（IT={it_hits}, EHS={ehs_hits}, 强网安={strong_hits}）"], \
             it_hits, ehs_hits
 
     # 标题完全无信号（罕见）：要求正文至少 3 个 IT 命中且无 EHS 主导

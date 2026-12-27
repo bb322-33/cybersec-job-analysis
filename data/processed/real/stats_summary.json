@@ -1,47 +1,47 @@
 {
   "corpus": "real",
-  "generated_at": "2026-12-27T13:49:53",
-  "n_jds": 275,
+  "generated_at": "2026-12-27T14:06:40",
+  "n_jds": 265,
   "n_synthetic": 0,
-  "n_real": 275,
+  "n_real": 265,
   "sources": {
-    "site_mohrss": 275
+    "site_mohrss": 265
   },
   "skill_source": "regex_baseline",
   "n_unique_skills": 86,
-  "n_skill_mentions": 679,
+  "n_skill_mentions": 660,
   "role_distribution": [
     {
-      "name": "IT运维/技术支持",
-      "value": 74
+      "name": "其他/未分类",
+      "value": 86
     },
     {
       "name": "软件开发/算法/数据",
-      "value": 72
+      "value": 69
+    },
+    {
+      "name": "IT运维/技术支持",
+      "value": 52
     },
     {
       "name": "网络工程/数通",
-      "value": 54
-    },
-    {
-      "name": "其他/未分类",
-      "value": 22
-    },
-    {
-      "name": "安全运营/SOC",
-      "value": 22
+      "value": 43
     },
     {
       "name": "等保合规/治理",
-      "value": 18
-    },
-    {
-      "name": "AI/数据安全(新兴)",
-      "value": 9
+      "value": 8
     },
     {
       "name": "渗透测试/攻防",
       "value": 4
+    },
+    {
+      "name": "AI/数据安全(新兴)",
+      "value": 2
+    },
+    {
+      "name": "安全运营/SOC",
+      "value": 1
     }
   ],
   "city_top15": [
@@ -51,11 +51,11 @@
     },
     {
       "name": "南宁市",
-      "value": 43
+      "value": 42
     },
     {
       "name": "江西省",
-      "value": 32
+      "value": 30
     },
     {
       "name": "沈阳市",
@@ -70,12 +70,12 @@
       "value": 13
     },
     {
-      "name": "上海市",
-      "value": 12
-    },
-    {
       "name": "浙江省",
       "value": 10
+    },
+    {
+      "name": "上海市",
+      "value": 8
     },
     {
       "name": "内蒙古自治区",
@@ -90,15 +90,15 @@
       "value": 5
     },
     {
-      "name": "江阴市",
-      "value": 5
-    },
-    {
       "name": "呼和浩特市",
       "value": 5
     },
     {
       "name": "莆田市",
+      "value": 4
+    },
+    {
+      "name": "江阴市",
       "value": 4
     },
     {
@@ -109,19 +109,19 @@
   "education_distribution": [
     {
       "name": "本科",
-      "value": 116
+      "value": 114
     },
     {
       "name": "大专",
-      "value": 75
+      "value": 69
     },
     {
       "name": "未知",
-      "value": 36
+      "value": 35
     },
     {
       "name": "中专/高中",
-      "value": 22
+      "value": 21
     },
     {
       "name": "硕士",
@@ -135,11 +135,11 @@
   "experience_distribution": [
     {
       "name": "未知",
-      "value": 171
+      "value": 166
     },
     {
       "name": "1-3年",
-      "value": 54
+      "value": 51
     },
     {
       "name": "应届/实习",
@@ -147,15 +147,15 @@
     },
     {
       "name": "3-5年",
-      "value": 20
-    },
-    {
-      "name": "10年以上",
-      "value": 3
+      "value": 19
     },
     {
       "name": "5-10年",
       "value": 3
+    },
+    {
+      "name": "10年以上",
+      "value": 2
     }
   ],
   "salary_overall": {
@@ -163,51 +163,46 @@
     "mean_k_month": 6.4,
     "p25_k": 4.0,
     "p75_k": 8.0,
-    "n_with_salary": 275,
-    "n_lower_bound_only": 243,
+    "n_with_salary": 265,
+    "n_lower_bound_only": 234,
     "note": "政府站部分岗位仅公布薪资下限（X元以上），其下限值被保守地作为中点参与统计"
   },
   "salary_by_role": {
     "count": {
-      "AI/数据安全(新兴)": 9,
-      "等保合规/治理": 18,
-      "IT运维/技术支持": 74,
-      "网络工程/数通": 54,
-      "other": 22,
+      "AI/数据安全(新兴)": 2,
+      "等保合规/治理": 8,
+      "IT运维/技术支持": 52,
+      "网络工程/数通": 43,
+      "other": 86,
       "渗透测试/攻防": 4,
-      "安全运营/SOC": 22,
-      "软件开发/算法/数据": 72
+      "安全运营/SOC": 1,
+      "软件开发/算法/数据": 69
     },
     "median": {
-      "AI/数据安全(新兴)": 7.0,
+      "AI/数据安全(新兴)": 7.5,
       "等保合规/治理": 5.5,
-      "IT运维/技术支持": 5.5,
-      "网络工程/数通": 4.1,
-      "other": 5.0,
+      "IT运维/技术支持": 5.2,
+      "网络工程/数通": 4.0,
+      "other": 5.2,
       "渗透测试/攻防": 5.0,
-      "安全运营/SOC": 5.4,
+      "安全运营/SOC": 3.0,
       "软件开发/算法/数据": 8.0
     },
     "mean": {
-      "AI/数据安全(新兴)": 7.4,
+      "AI/数据安全(新兴)": 7.5,
       "等保合规/治理": 5.9,
-      "IT运维/技术支持": 6.1,
-      "网络工程/数通": 4.8,
+      "IT运维/技术支持": 5.9,
+      "网络工程/数通": 4.7,
       "other": 6.3,
       "渗透测试/攻防": 5.8,
-      "安全运营/SOC": 6.1,
-      "软件开发/算法/数据": 8.2
+      "安全运营/SOC": 3.0,
+      "软件开发/算法/数据": 8.3
     }
   },
   "top_skills": [
     {
       "skill_name": "沟通表达",
-      "doc_count": 70,
-      "category": "soft"
-    },
-    {
-      "skill_name": "责任心",
-      "doc_count": 56,
+      "doc_count": 69,
       "category": "soft"
     },
     {
@@ -216,23 +211,28 @@
       "category": "security"
     },
     {
+      "skill_name": "责任心",
+      "doc_count": 52,
+      "category": "soft"
+    },
+    {
       "skill_name": "团队协作",
-      "doc_count": 44,
-      "category": "soft"
-    },
-    {
-      "skill_name": "抗压能力",
-      "doc_count": 26,
-      "category": "soft"
-    },
-    {
-      "skill_name": "学习能力",
-      "doc_count": 25,
+      "doc_count": 42,
       "category": "soft"
     },
     {
       "skill_name": "文档撰写",
       "doc_count": 25,
+      "category": "soft"
+    },
+    {
+      "skill_name": "抗压能力",
+      "doc_count": 25,
+      "category": "soft"
+    },
+    {
+      "skill_name": "学习能力",
+      "doc_count": 24,
       "category": "soft"
     },
     {
@@ -266,19 +266,9 @@
       "category": "devai"
     },
     {
-      "skill_name": "应急响应",
-      "doc_count": 13,
-      "category": "security"
-    },
-    {
       "skill_name": "防火墙技术",
       "doc_count": 13,
       "category": "network"
-    },
-    {
-      "skill_name": "安全运营",
-      "doc_count": 12,
-      "category": "security"
     },
     {
       "skill_name": "无线网络",
@@ -286,14 +276,19 @@
       "category": "network"
     },
     {
-      "skill_name": "等级保护2.0",
-      "doc_count": 10,
+      "skill_name": "安全运营",
+      "doc_count": 11,
       "category": "security"
     },
     {
       "skill_name": "TCP/IP协议栈",
       "doc_count": 10,
       "category": "network"
+    },
+    {
+      "skill_name": "等级保护2.0",
+      "doc_count": 10,
+      "category": "security"
     },
     {
       "skill_name": "日志分析",
@@ -311,17 +306,12 @@
       "category": "devai"
     },
     {
-      "skill_name": "深度学习",
-      "doc_count": 7,
-      "category": "devai"
-    },
-    {
       "skill_name": "渗透测试",
       "doc_count": 7,
       "category": "security"
     },
     {
-      "skill_name": "大语言模型",
+      "skill_name": "深度学习",
       "doc_count": 7,
       "category": "devai"
     },
@@ -331,13 +321,8 @@
       "category": "security"
     },
     {
-      "skill_name": "风险评估",
-      "doc_count": 6,
-      "category": "security"
-    },
-    {
-      "skill_name": "大数据技术",
-      "doc_count": 6,
+      "skill_name": "大语言模型",
+      "doc_count": 7,
       "category": "devai"
     },
     {
@@ -346,19 +331,34 @@
       "category": "devai"
     },
     {
+      "skill_name": "大数据技术",
+      "doc_count": 6,
+      "category": "devai"
+    },
+    {
+      "skill_name": "Python",
+      "doc_count": 5,
+      "category": "devai"
+    },
+    {
       "skill_name": "CCNA",
       "doc_count": 5,
       "category": "cert"
+    },
+    {
+      "skill_name": "JavaScript",
+      "doc_count": 5,
+      "category": "devai"
     }
   ],
   "category_distribution": [
     {
       "name": "软技能",
-      "value": 246
+      "value": 237
     },
     {
       "name": "安全通用能力",
-      "value": 162
+      "value": 152
     },
     {
       "name": "开发/数据/AI",
@@ -391,19 +391,41 @@
   ],
   "skill_clusters": {
     "0": [
-      "数据安全",
-      "SQL",
+      "文档撰写",
       "MySQL",
-      "数据分析",
-      "大数据技术"
+      "渗透测试",
+      "CCNA",
+      "应急响应",
+      "CCNP",
+      "CISSP",
+      "IDS/IPS",
+      "ISO27001",
+      "Linux",
+      "CISA"
     ],
     "1": [
-      "抗压能力",
-      "学习能力",
+      "数据安全"
+    ],
+    "2": [
+      "责任心"
+    ],
+    "3": [
+      "网络安全基础"
+    ],
+    "4": [
+      "路由与交换",
+      "防火墙技术"
+    ],
+    "5": [
+      "沟通表达"
+    ],
+    "6": [
+      "SQL",
       "C/C++",
-      "应急响应",
-      "安全运营",
+      "数据分析",
       "无线网络",
+      "安全运营",
+      "TCP/IP协议栈",
       "等级保护2.0",
       "日志分析",
       "机器学习",
@@ -412,53 +434,37 @@
       "深度学习",
       "身份与访问管理",
       "Java",
-      "风险评估"
+      "大数据技术"
     ],
-    "2": [
-      "沟通表达"
-    ],
-    "3": [
+    "7": [
       "团队协作"
     ],
-    "4": [
-      "网络安全基础"
+    "8": [
+      "抗压能力"
     ],
-    "5": [
-      "文档撰写",
-      "路由与交换",
-      "防火墙技术",
-      "TCP/IP协议栈",
-      "渗透测试",
-      "CCNA",
-      "CCNP",
-      "CISSP",
-      "IDS/IPS",
-      "Linux",
-      "CISA"
-    ],
-    "6": [
-      "责任心"
+    "9": [
+      "学习能力"
     ]
   },
-  "cluster_silhouette": -0.056,
+  "cluster_silhouette": -0.058,
   "cooccurrence_top18": [
     "沟通表达",
-    "责任心",
     "网络安全基础",
+    "责任心",
     "团队协作",
+    "文档撰写",
     "抗压能力",
     "学习能力",
-    "文档撰写",
     "数据安全",
     "路由与交换",
     "SQL",
     "C/C++",
     "MySQL",
     "数据分析",
-    "应急响应",
     "防火墙技术",
-    "安全运营",
     "无线网络",
+    "安全运营",
+    "TCP/IP协议栈",
     "等级保护2.0"
   ]
 }

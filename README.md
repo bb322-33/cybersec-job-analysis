@@ -6,11 +6,11 @@
 
 > **数据真实性声明（务必先读）**
 >
-> 1. 仓库当前**默认可复现的 241 条分析数据来自确定性合成器**（`source=synthetic`，公司名均带“（模拟）”）
->    与 4 条**离线虚构示例**（`data/sample_sites/`，用于演示采集适配器）。它们用于跑通流水线、
->    验证评估逻辑与课堂演示，**不是真实爬取的招聘数据，报告中不得声称为真实采集结果**。
-> 2. “不少于 200 条公开真实 JD”需要按本文档[接入真实数据](#5-接入真实jd的三种合规方式)完成
->    （公开数据集导入 / 合规站点采集 / 人工导出 CSV）。代码已就绪，数据许可与下载需使用者自行完成。
+> 1. 仓库当前采用**真实数据 + 合成金标**双口径：2026-12-27 从中国公共招聘网（人社部）合规采集原始岗位 **914 条**，经相关性审计保留 343 条，清洗去重后得到 **265 条真实相关 JD**（`source=site_mohrss`）。真实清洗结果位于 `data/processed/real/`；原始 `data/raw/mohrss.jsonl` 含未完全脱敏正文，已被 `.gitignore` 排除。另有 **237 条确定性合成 JD**（`source=synthetic`，公司名均带“（模拟）”）
+>    与 4 条**离线虚构示例**（`data/sample_sites/`，用于演示采集适配器）。合成数据用于跑通流水线、
+>    验证评估逻辑与课堂演示；其 P/R/F1 是模板金标结果，**不得声称为真实人工标注准确率**。
+> 2. 已生成 80 条真实 JD 人工标注队列 `data/processed/annotation_queue.csv`（`mohrss_` 前缀），
+>    但 `human_skills` 尚待填写；人工标注完成前不报告真实 P/R/F1/Kappa。更多数据源扩展方式见第 5 节。
 > 3. 本地开源 LLM 抽取代码已完成（Ollama / OpenAI 兼容 API / transformers 三后端），
 >    但当前环境未安装 Ollama，因此 `05` 步骤会如实写入 `llm_run.json(status=skipped)`，
 >    **不会伪造任何 LLM 指标**。安装并运行后，`06/07` 会自动生成 LLM 对比结果。
@@ -36,15 +36,15 @@ cybersec-job-analysis/
 ├── config/
 │   ├── sources.yaml            # 采集合规参数、合成数据参数、数据集/站点/目标配置
 │   ├── model.yaml              # LLM 后端与抽取参数（默认 auto 探测）
-│   └── skills_taxonomy.yaml    # 11 类 156 个标准技能 + 8 个岗位族规则（单一事实源）
+│   └── skills_taxonomy.yaml    # 11 类 156 个标准技能 + 10 个岗位族规则（单一事实源）
 ├── data/
 │   ├── raw/                    # 原始 JSONL（合成/示例/导入/采集，按来源分文件）
 │   ├── sample_sites/           # 离线虚构示例 API 与招聘页（测试采集器，无需联网）
 │   ├── external/               # 自行下载的公开数据集（不随仓库分发，含下载指引）
 │   ├── interim/llm_raw/        # LLM 原始返回缓存（断点续跑）
-│   └── processed/              # 清洗数据、金标、抽取结果、指标、统计表
+│   └── processed/              # 清洗数据、金标、抽取结果、指标、统计表（real/ 为 265 条真实子集）
 ├── src/cyberjobs/
-│   ├── collection/             # http_client / synthetic / generic_sites / dataset_import
+│   ├── collection/             # http_client / mohrss / relevance / synthetic / generic_sites / dataset_import
 │   ├── cleaning/clean.py       # 清洗、脱敏、归一化、去重、岗位族分类
 │   ├── extraction/             # skills_dict / regex_baseline / llm_extractor / cluster
 │   ├── evaluation/             # annotate（标注队列/Kappa）/ metrics（P/R/F1/误差）
@@ -92,13 +92,14 @@ python run_all.py
 等价于依次执行：
 
 ```powershell
-python scripts/01_collect.py                 # 生成 240 条合成 JD + 4 条离线示例
-python scripts/02_clean.py                   # 清洗/脱敏/去重 -> jds_clean.csv
+python scripts/01_collect.py --source synthetic --n 240 --seed 42  # 240 条合成 JD
+python scripts/01_collect.py --source demo-fixture                # 4 条离线示例
+python scripts/02_clean.py                   # 清洗/脱敏/去重 -> 全量与 real/ 子集
 python scripts/03_run_regex.py               # 正则 baseline 技能抽取
-python scripts/04_make_annotations.py --n 80  # 80 条分层标注队列 + 合成金标
+python scripts/04_make_annotations.py --n 80 --corpus real        # 80 条真实 JD 标注队列
 python scripts/05_run_llm.py                 # auto 探测 LLM；无环境则如实 skipped
-python scripts/06_evaluate.py                # P/R/F1 + 分类别 + 误差归因
-python scripts/07_analyze_charts.py          # 统计汇总 + 9 张图
+python scripts/06_evaluate.py                # 合成金标 P/R/F1 + 分类别 + 误差归因
+python scripts/07_analyze_charts.py          # all 9 张 + real 7 张图与两套统计
 ```
 
 运行测试：
@@ -107,17 +108,44 @@ python scripts/07_analyze_charts.py          # 统计汇总 + 9 张图
 python -m unittest discover -s tests -v
 ```
 
-**最近一次复现结果（seed=42）**：原始 244 条 → 清洗后 241 条（近似去重 3）；
-脱敏手机号/邮箱/QQ 各 75 处；正则抽取 6056 个技能命中、覆盖 100% JD；
-在 237 条带模板金标的 JD（6858 个 jd-skill 标注）上 micro
-**P=0.911 / R=0.793 / F1=0.848**；生成 9 张图表，16 个单元测试全部通过。
-完整数字以你本地重新运行后 `data/processed/` 与 `reports/figures/stats_summary.json` 为准。
+**最近一次复现结果（2026-12-27）**：全量原始 1158 条（人社部 914 + 合成 240 + 示例 4）→
+清洗后 **506 条**（真实 265 + 合成 237 + 示例 4），精确去重 77、近似去重 4；
+脱敏手机号 225、邮箱 89、QQ 75、座机 23。正则在全量语料产生 6716 条技能命中；
+在 265 条真实 JD 上覆盖 200 条（75.5%）、660 条命中。合成金标 237 条 JD、6858 个 jd-skill 标注上 micro
+**P=0.911 / R=0.793 / F1=0.848**；生成全量 9 张与真实 7 张图表，16 个单元测试全部通过。
+完整数字以本地重新运行后的 `data/processed/cleaning_report.json`、`data/processed/metrics.json`、
+`data/processed/real/stats_summary.json` 为准。
 
 ---
 
-## 5. 接入真实 JD 的三种合规方式
+## 5. 真实 JD 数据源与扩展方式
 
-### 方式 A：导入公开数据集（推荐先做，最快凑齐 200+ 真实 JD）
+### 已实现：中国公共招聘网（人社部）合规采集
+
+项目已内置 `collection/mohrss.py` 与独立相关性审计器 `collection/relevance.py`。2026-12-27 核实：
+
+- 入口：`http://job.mohrss.gov.cn`（当前环境 `https` 连接超时，使用可访问的 `http`）；
+- `/robots.txt` 返回 HTTP 200 且正文为空，即无禁止抓取规则；采集器仍保持每主机约 3 秒限速、缓存和退避；
+- 不登录、不绕过验证码；不采集求职者信息；职位记录中的联系人、电话、详细地址字段刻意不写入；
+- 采集结果：原始 914 条 → 相关性通过 343 条 → 清洗去重后 265 条真实相关 JD。
+
+```powershell
+$env:PYTHONIOENCODING='utf-8'
+python scripts/01_collect.py --source mohrss
+python scripts/02_clean.py
+python scripts/03_run_regex.py
+python scripts/04_make_annotations.py --n 80 --corpus real
+python scripts/07_analyze_charts.py
+```
+
+审计表为 `data/processed/mohrss_relevance_audit.csv`，真实语料产物在 `data/processed/real/` 与
+`reports/figures/real/`。`data/raw/mohrss.jsonl` 可能包含 JD 正文中的未脱敏联系方式，因此被 `.gitignore` 排除；
+Git 只发布清洗脱敏后的 processed 产物与公开岗位审计信息。
+
+用户提供的另外两个入口处置如下：`ncss.cn` 跳转学信网登录并带验证码，不绕过，已放弃；
+`talent.baidu.com` 是单一企业 SPA 且安全岗位少，保留为备选源，未纳入本次主样本。
+
+### 方式 A：导入公开数据集（扩展跨平台样本）
 
 1. 阅读 [`data/external/README.md`](data/external/README.md)，手动下载，例如：
    - ModelScope `mungeryang/boss_zhipin`（BOSS 直聘互联网岗位描述 CSV，Apache-2.0，第三方发布，
@@ -214,31 +242,36 @@ python scripts/05_run_llm.py --backend transformers
   **不能替代人工标注集**。
 - **误差归因**：FN 细分为隐性语义缺口 / 显性漏抽 / 金标无表面形式；FP 细分为边界歧义、
   归一化分歧、无依据幻觉；每条误差附文本证据上下文（见 `error_analysis_*.csv` 的 `context` 列）。
-- **聚类**：技能 × JD 二值矩阵 → KMeans，在 k=4..10 中按 cosine 轮廓系数选 k，
-  并输出 Top18 技能共现矩阵。
-- **合规与伦理**：默认 UA 标明课程研究用途与联系方式占位；PII 清洗覆盖身份证、手机号、
-  座机、邮箱、QQ、微信；联系方式均为生成器注入的虚构样本（邮箱使用保留域名 `example.com`）。
+- **聚类**：技能 × JD 二值矩阵 → 层次/KMeans 聚类，在 k=4..10 中按 cosine 轮廓系数选 k，
+  并输出 Top18 技能共现矩阵；全量语料 silhouette=0.401，真实稀疏语料 silhouette=-0.058，报告将后者仅作探索性结果。
+- **合规与伦理**：默认 UA 标明课程研究用途；PII 清洗覆盖身份证、手机号、座机、邮箱、QQ、微信；
+  合成数据联系方式使用保留域名 `example.com`，真实数据中的联系方式在清洗阶段脱敏且 raw 文件不入库 Git。
 
 ---
 
-## 8. 托管到开源仓库（需自行安装 Git 并确认）
+## 8. Git 本地版本管理与可选远程托管
 
-当前环境未安装 Git。安装 <https://git-scm.com/download/win> 后：
+当前 Windows 环境已安装 Git for Windows，仓库位于 `D:\projects\cybersec-job-analysis`，主分支为 `main`，
+并已完成本地提交。若新终端提示找不到 `git`，可使用完整路径：
 
 ```powershell
-cd D:\projects\cybersec-job-analysis
-git init
-git add .
-git commit -m "课程项目：JD 采集清洗、正则+本地LLM抽取评估、岗位画像与学习路径"
-# 在 GitHub / Gitee 新建空仓库后：
+& "$env:LOCALAPPDATA\Programs\Git\cmd\git.exe" status --short
+& "$env:LOCALAPPDATA\Programs\Git\cmd\git.exe" add -A
+& "$env:LOCALAPPDATA\Programs\Git\cmd\git.exe" commit -m "更新真实人社部数据口径与报告"
+```
+
+若需要推送到 GitHub/Gitee，必须由使用者本人确认远程仓库与许可后再执行；本项目当前**只授权本地提交，未配置 remote、未推送**：
+
+```powershell
 git remote add origin <你的仓库 URL>
 git branch -M main
 git push -u origin main
 ```
 
-`.gitignore` 已排除虚拟环境、日志、HTTP 缓存、LLM 原始缓存、`data/external/*`（保留说明文件）、
-模型权重与 `.env`。**推送前请再次确认 `data/raw`、`data/processed` 中不含真实个人信息或
-禁止再分发的第三方数据集原始文件**；课程数据建议仅以脱敏后的 `jds_clean.csv` 与统计产物入仓。
+`.gitignore` 已排除虚拟环境、日志、HTTP 缓存、LLM 原始缓存、`data/raw/*`（保留 `.gitkeep`）、
+`data/external/*`（保留说明文件）、模型权重与 `.env`。**推送前请再次确认不提交 `data/raw/mohrss.jsonl`
+等含未脱敏正文的原始文件，也不提交禁止再分发的第三方数据集原始文件**；课程仓库发布清洗脱敏后的
+`data/processed` 与统计产物即可。
 
 ---
 

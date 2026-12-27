@@ -95,3 +95,14 @@ LLM09 错误信息（Misinformation）、LLM10 无界消耗（Unbounded Consumpt
 Python 3.10+；pandas、NumPy、matplotlib、scikit-learn、jieba、BeautifulSoup4/lxml、
 PyYAML、requests、Ollama HTTP API / OpenAI 兼容 API / Hugging Face Transformers（可选）。
 依赖版本见项目根目录 `requirements.txt`，各组件版权归原作者所有。
+
+## 六、本项目实际采集的公开招聘来源
+
+[24] 人力资源和社会保障部. **中国公共招聘网**[EB/OL]. <http://job.mohrss.gov.cn/>.
+访问与采集日期：2026-12-27。项目仅采集公开职位列表/职位信息用于课程研究，不采集求职者信息；
+当日核查 `http://job.mohrss.gov.cn/robots.txt` 返回 HTTP 200 且正文为空（无禁止抓取规则），
+采集器仍采用约 3 秒/主机限速、本地缓存、失败退避与 PII 最小化/脱敏。该来源的著作权、使用条款与
+后续变更归原网站所有；如网站规则或访问状态变化，应以最新 `robots.txt`、用户协议和法律法规为准并停止采集。
+
+> 来源测试备注：`https://www.ncss.cn/student/joblist.html` 跳转学信网登录并出现验证码，项目未绕过认证或验证码，未采集；
+> `https://talent.baidu.com/jobs/social-list` 为单一企业招聘 SPA，本次未作为主数据源。

@@ -340,8 +340,6 @@ mohrss_77683086,网络安全基础,security,信息安全,446,450,regex_v1
 mohrss_77683086,沟通表达,soft,沟通协调,491,495,regex_v1
 mohrss_77683086,软考信息安全工程师,cert,软考,528,530,regex_v1
 mohrss_81856738,网络安全基础,security,信息安全,54,58,regex_v1
-mohrss_81847979,应急响应,security,应急响应,196,200,regex_v1
-mohrss_81847979,风险评估,security,风险分析,537,541,regex_v1
 mohrss_77683904,风险评估,security,风险评估,222,226,regex_v1
 mohrss_77683904,沟通表达,soft,沟通协调,505,509,regex_v1
 mohrss_77683904,抗压能力,soft,抗压,524,526,regex_v1
@@ -430,19 +428,7 @@ mohrss_81983171,等级保护2.0,security,等保,222,224,regex_v1
 mohrss_81983171,责任心,soft,责任心,308,311,regex_v1
 mohrss_81983171,应急响应,security,应急响应,596,600,regex_v1
 mohrss_81983171,沟通表达,soft,沟通能力,635,639,regex_v1
-mohrss_81500425,应急响应,security,应急响应,109,113,regex_v1
-mohrss_81947217,责任心,soft,责任心,513,516,regex_v1
-mohrss_81947217,应急响应,security,应急响应,517,521,regex_v1
-mohrss_81947217,团队协作,soft,团队协作,557,561,regex_v1
-mohrss_81883767,应急响应,security,应急响应,31,35,regex_v1
-mohrss_81883767,沟通表达,soft,沟通能力,204,208,regex_v1
-mohrss_81883767,责任心,soft,责任心,234,237,regex_v1
-mohrss_81883767,团队协作,soft,团队协作,253,257,regex_v1
-mohrss_81858304,应急响应,security,应急响应,63,67,regex_v1
-mohrss_81858303,应急响应,security,应急响应,63,67,regex_v1
 mohrss_81556051,应急响应,security,应急响应,84,88,regex_v1
-mohrss_82016558,应急响应,security,应急响应,308,312,regex_v1
-mohrss_81989120,应急响应,security,应急响应,681,685,regex_v1
 mohrss_82001734,路由与交换,network,路由器,13,16,regex_v1
 mohrss_82001734,防火墙技术,network,防火墙,17,20,regex_v1
 mohrss_82001734,Windows Server,sysops,AD域,173,176,regex_v1
@@ -518,9 +504,6 @@ mohrss_81660441,抗压能力,soft,抗压,119,121,regex_v1
 mohrss_81660441,责任心,soft,责任心,128,131,regex_v1
 mohrss_81660441,数据分析,devai,数据分析,321,325,regex_v1
 mohrss_81660441,安全运营,security,安全运营,357,361,regex_v1
-mohrss_81220429,安全运营,security,安全运营,101,105,regex_v1
-mohrss_81220429,责任心,soft,责任心,498,501,regex_v1
-mohrss_81220429,学习能力,soft,学习能力,508,512,regex_v1
 mohrss_81881189,安全运营,security,安全运营,389,393,regex_v1
 mohrss_81630898,安全运营,security,安全运营,431,435,regex_v1
 mohrss_81851410,安全运营,security,安全运营,114,118,regex_v1
@@ -737,8 +720,6 @@ mohrss_69317059,学习能力,soft,学习能力,175,179,regex_v1
 mohrss_69317059,沟通表达,soft,沟通能力,193,197,regex_v1
 mohrss_69317059,团队协作,soft,团队协作,203,207,regex_v1
 mohrss_69317059,责任心,soft,责任心,229,232,regex_v1
-mohrss_81864946,责任心,soft,责任心,516,519,regex_v1
-mohrss_81864946,抗压能力,soft,抗压,521,523,regex_v1
 mohrss_82003699,文档撰写,soft,技术文档,65,69,regex_v1
 mohrss_81480221,学习能力,soft,学习能力,121,125,regex_v1
 mohrss_81480221,责任心,soft,责任心,127,130,regex_v1

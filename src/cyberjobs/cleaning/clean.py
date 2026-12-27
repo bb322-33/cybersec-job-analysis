@@ -215,16 +215,23 @@ def classify_role(title: str, text: str = "") -> str:
     t = (title or "").lower()
     body = (text[:1200] if text else "").lower()
     best_code, best_score = "other", 0
+    best_title_score = 0
     for rule in _ROLE_RULES:
-        score = 0
+        title_score, body_score = 0, 0
         for kw in rule["keywords"]:
             k = kw.lower()
             if k in t:
-                score += 5 * min(3, t.count(k))
+                title_score += 5 * min(3, t.count(k))
             if k in body:
-                score += min(3, body.count(k))
+                body_score += min(3, body.count(k))
+        score = title_score + body_score
         if score > best_score:
             best_code, best_score = rule["code"], score
+            best_title_score = title_score
+    # 标题没有任何岗位族信号时，仅凭正文顺带提到的词容易误分类
+    # （如“IT主管”JD 中提到“审计/安全”字样）；要求至少 3 个正文命中证据
+    if best_title_score == 0 and best_score < 3:
+        return "other"
     return best_code
 
 
