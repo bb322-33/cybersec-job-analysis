@@ -21,12 +21,14 @@ ollama:
     num_predict: 2048
 
 openai_compatible:
-  # 例：DeepSeek https://api.deepseek.com/v1 ; 通义 https://dashscope.aliyuncs.com/compatible-mode/v1
-  base_url: "https://api.deepseek.com/v1"
-  model: "deepseek-chat"
-  api_key_env: "OPENAI_API_KEY"   # 也兼容 DEEPSEEK_API_KEY
-  timeout_sec: 120
+  # 2026-12-27 按 DeepSeek 当前官方文档核对：OpenAI 兼容 base_url 为 https://api.deepseek.com
+  # 通义千问等其他兼容服务示例：https://dashscope.aliyuncs.com/compatible-mode/v1
+  base_url: "https://api.deepseek.com"
+  model: "deepseek-flash"
+  api_key_env: "OPENAI_API_KEY"   # 也兼容 DEEPSEEK_API_KEY；.env 中配置 DEEPSEEK_API_KEY 时会自动切换
+  timeout_sec: 180
   temperature: 0.1
+  max_tokens: 4096
   json_mode: true
 
 transformers:

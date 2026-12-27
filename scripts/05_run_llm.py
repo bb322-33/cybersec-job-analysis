@@ -32,6 +32,8 @@ def main() -> int:
     ap.add_argument("--backend", default="",
                     choices=["", "auto", "ollama", "openai_compatible", "transformers", "none"])
     ap.add_argument("--limit", type=int, default=0, help="只跑前 N 条（调试用，0=全部）")
+    ap.add_argument("--gold-only", action="store_true",
+                    help="只跑合成金标覆盖的 JD（当前为 237 条），用于云端 API 对比实验以控制成本")
     ap.add_argument("--force", action="store_true", help="忽略缓存强制重新请求")
     args = ap.parse_args()
 
@@ -39,7 +41,8 @@ def main() -> int:
     if args.backend:
         cfg["backend"] = args.backend
 
-    run_llm_extraction(limit=args.limit, force=args.force, config=cfg)
+    run_llm_extraction(limit=args.limit, force=args.force,
+                       gold_only=args.gold_only, config=cfg)
     return 0
 
 

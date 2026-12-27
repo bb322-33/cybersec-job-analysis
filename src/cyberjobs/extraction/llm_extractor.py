@@ -154,6 +154,7 @@ class OpenAICompatibleBackend(BaseBackend):
             or os.environ.get("OPENAI_API_KEY") or os.environ.get("DEEPSEEK_API_KEY")
         self.timeout = cfg.get("timeout_sec", 120)
         self.temperature = cfg.get("temperature", 0.1)
+        self.max_tokens = cfg.get("max_tokens")
         self.json_mode = cfg.get("json_mode", True)
 
     def available(self) -> Tuple[bool, str]:
@@ -166,6 +167,8 @@ class OpenAICompatibleBackend(BaseBackend):
         headers = {"Authorization": f"Bearer {self.api_key}", "Content-Type": "application/json"}
         payload: Dict[str, Any] = {"model": self.model, "messages": messages,
                                    "temperature": self.temperature}
+        if self.max_tokens:
+            payload["max_tokens"] = int(self.max_tokens)
         if self.json_mode:
             payload["response_format"] = {"type": "json_object"}
         try:
@@ -263,6 +266,7 @@ def run_llm_extraction(jds_csv: Path | str = PROCESSED_DIR / "jds_clean.csv",
                        status_path: Path | str = PROCESSED_DIR / "llm_run.json",
                        limit: int = 0,
                        force: bool = False,
+                       gold_only: bool = False,
                        config: Optional[Dict[str, Any]] = None) -> pd.DataFrame:
     cfg = config or model_config()
     ext_cfg = cfg.get("extraction", {})
@@ -280,6 +284,16 @@ def run_llm_extraction(jds_csv: Path | str = PROCESSED_DIR / "jds_clean.csv",
 
     df = pd.read_csv(jds_csv)
     df["jd_text"] = df["jd_text"].fillna("")
+    if gold_only:
+        gold_path = PROCESSED_DIR / "gold_annotations.csv"
+        if not gold_path.exists():
+            gold_path = PROCESSED_DIR / "synthetic_gold_skills.csv"
+        if not gold_path.exists():
+            raise FileNotFoundError("--gold-only 需要 gold_annotations.csv 或 synthetic_gold_skills.csv")
+        gold_ids = set(pd.read_csv(gold_path)["jd_id"].astype(str))
+        before = len(df)
+        df = df[df["jd_id"].astype(str).isin(gold_ids)].copy()
+        logger.info("金标范围过滤：%d -> %d 条 JD", before, len(df))
     if limit and limit > 0:
         df = df.head(limit)
 
@@ -349,6 +363,7 @@ def run_llm_extraction(jds_csv: Path | str = PROCESSED_DIR / "jds_clean.csv",
         "status": "ok",
         "backend": backend.name,
         "model": backend.model,
+        "gold_only": bool(gold_only),
         "n_jds": int(len(df)),
         "n_skill_rows": len(rows),
         "n_new_calls": n_call,
